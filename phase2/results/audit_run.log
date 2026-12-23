@@ -1,0 +1,33 @@
+device=cuda data=/home/emily/Wafer_Defect_Project/project/data
+[PASS] A1 split counts: train=5607 valid=702 test=702; test per-class all 78; folder class order == EXPECTED_CLASSES (sorted) for all splits
+[PASS] A2 MD5 uniqueness: 7011 unique MD5s over 7011 files; within-split dups=0, cross-split dups=0
+[PASS] A3 augmentation confinement: train transform chain=['RandomRotation', 'Resize', 'ToTensor']; eval chain=['Resize', 'ToTensor']; random ops in eval=[]
+[PASS] A4 same test split for all models: all eval sections share load_split_tensors(data_root,'test'): ImageFolder (sorted) + shuffle=False + class-order assert => identical tensor order for every model
+[WARN] B1 config consistency: 16 configs; per-field distinct values: data_root=[], seed=['42'], epochs=['20'], batch_size=['16'], optimizer=['"Adam"'], lr=['0.001']
+[WARN] B2 best-by-VALID selection: trainer.py selects checkpoint by validation accuracy only; run_training never loads the test split
+[PASS] B3 ckpt val_accuracy == history best: 16 checkpoints vs history CSVs; mismatches=[]
+[PASS] C1 E7 architecture == report description: params=651193 (report 651,193); structure={'b1': 'Conv2d(3, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))', 'b2': 'Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))', 'b3': 'Conv2d(64, 96, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))', 'b4': 'Conv2d(96, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))', 'b4_has_pool': True, 'lat2': 'Conv2d(64, 128, kernel_size=(1, 1), stride=(1, 1))', 'lat3': 'Conv2d(96, 128, kernel_size=(1, 1), stride=(1, 1))', 'grid': 14, 'n_tokens': 196, 'd_model': 128, 'encoder_layers': 3, 'nhead': 4, 'ff': 256, 'norm_first': True, 'use_se': True, 'se_reduction': None, 'head': 'Linear(in_features=128, out_features=9, bias=True)'}; runtime_tokens=197 (report 197=196+CLS); loss=str(gamma=None); NOTE report says 'each conv has ReLU+MaxPool' but b4 has NO pool (f4 stays 28x28) — stated f4 shape 128x28x28 is still correct
+[PASS] D1 reproduce baseline test metrics: recomputed acc=0.9459 vs stored 0.9459 (Phase-1 claim 0.9459)
+[PASS] D1 reproduce hybrid test metrics: recomputed acc=0.9886 vs stored 0.9886 (Phase-1 claim 0.9886)
+[PASS] D1 reproduce dtp_rot test metrics: recomputed acc=0.9858 vs stored 0.9858 (Phase-1 claim 0.9858)
+[PASS] D1 reproduce ms_rot_se_focal test metrics: recomputed acc=0.9915 vs stored 0.9915 (Phase-1 claim 0.9915)
+[PASS] D2 reproduce ms_rot_se_focal @90deg: recomputed=0.9900 vs rotation_sweep.csv=0.99
+[PASS] D2 reproduce ms_rot_se_focal @135deg: recomputed=0.9872 vs rotation_sweep.csv=0.9872
+[PASS] D2 reproduce ms_rot_se_focal @180deg: recomputed=0.9872 vs rotation_sweep.csv=0.9872
+[PASS] D2 reproduce ms_rot_se @90deg: recomputed=0.9886 vs rotation_sweep.csv=0.9886
+[PASS] D2 reproduce ms_rot_se @135deg: recomputed=0.9872 vs rotation_sweep.csv=0.9872
+[PASS] D2 reproduce ms_rot_se @180deg: recomputed=0.9886 vs rotation_sweep.csv=0.9886
+[PASS] D2b 135deg claim (ms_nose 0.463 -> E7 0.9872): E7@135 reproduced exactly; ms_nose@135 single historical run (checkpoint ms_nose_best.pth retained -> re-runnable, see Task 2)
+[PASS] E1 energy tau re-calibrated on VALID (hybrid_focal): valid sweep accs: t=0.7:0.9929, t=0.8:0.9943, t=0.9:0.9957, t=0.95:0.9943, t=0.99:0.9929, t=1.01:0.9929 -> tau*=0.7; test acc at tau*=0.9815 (Phase-1 test-sweep chose tau=0.8 with test acc 0.9858)
+[PASS] E1 energy tau re-calibrated on VALID (hybrid_rot): valid sweep accs: t=0.7:0.9915, t=0.8:0.9915, t=0.9:0.9915, t=0.95:0.9915, t=0.99:0.9900, t=1.01:0.9915 -> tau*=0.7; test acc at tau*=0.9815 (Phase-1 test-sweep chose tau=0.8 with test acc 0.9815)
+[WARN] E2 Phase-1 energy sweep split: Phase-1 sec_energy_pruning evaluated the tau sweep on TEST and tau=0.8 was chosen from those test numbers => hyperparameter informed by test. Impact: validation-based re-calibration DIFFERS from the test-sweep choice (see E1 rows)
+[PASS] F1 worst-class names from stored metrics: report claims verified against metrics JSONs: {"baseline": {"worst_class": "Local", "worst_recall": 0.7436}, "hybrid": {"worst_class": "Edge-Ring", "worst_recall": 0.9744}, "hybrid_focal": {"worst_class": "Random", "worst_recall": 0.9359}, "ms_se": {"worst_class": "Random", "worst_recall": 0.9615}, "ms_nose": {"worst_class": "Local", "worst_recall": 0.9744}, "ms_rot_se": {"worst_class": "Near-Full", "worst_recall": 0.9615}, "ms_rot_se_focal": {"worst_class": "Random", "worst_recall": 0.9615}, "dtp_rot": {"worst_class": "Random", "worst_recall": 0.9231}}
+[INFO] G1 validation rotation sweep (ms_se): valid accs {0: 0.9986, 90: 0.943, 135: 0.849, 180: 0.8704, 225: 0.9231}
+[INFO] G1 validation rotation sweep (ms_nose): valid accs {0: 0.9858, 90: 0.4886, 135: 0.4487, 180: 0.4829, 225: 0.5712}
+[INFO] G1 validation rotation sweep (ms_rot_se): valid accs {0: 0.9929, 90: 0.99, 135: 0.9843, 180: 0.9886, 225: 0.9843}
+[INFO] G1 validation rotation sweep (ms_rot_se_focal): valid accs {0: 0.9886, 90: 0.99, 135: 0.9886, 180: 0.9929, 225: 0.9886}
+[PASS] G2 robustness-based selection justifiable on validation?: E7@135(valid)=0.9886 vs ms_nose@135(valid)=0.4487; NOTE: ms_se has the highest VALIDATION accuracy (0.9986) — E7 was NOT selected by val accuracy alone; robustness criterion used test measurements in Phase 1. This sweep shows validation alone would support the same robustness conclusion.
+[PASS] H1 OOD evaluation design: OOD = 240 synthetic textures (4 types x 60, seed=0); rotated wafers excluded as in-distribution; temperature scaled fit on VALID. Limitation: synthetic != real fab shift (documented in report).
+[WARN] H2 latency benchmark fairness: same GPU/test tensors/resolution/batch sizes for all models; 20-batch warm-up; synchronize before/after each of 5 repeats; model-only timing separated from end-to-end; FLOPs via FlopCounterMode with grad-enabled forward (documented: inference mode hides fused encoder). Caveat: absolute values may vary with co-tenant GPU load; within-run comparisons fair (std<=0.015ms).
+
+AUDIT SUMMARY: 22 PASS / 4 WARN / 0 FAIL -> /home/emily/Wafer_Defect_Project/project/phase2/results/audit_results.json

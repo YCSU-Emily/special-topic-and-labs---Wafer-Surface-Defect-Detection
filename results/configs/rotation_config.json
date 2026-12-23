@@ -1,0 +1,31 @@
+{
+  "model_name": "rotation",
+  "model_type": "cnn",
+  "channels": [
+    16,
+    32,
+    64
+  ],
+  "retention": 1.0,
+  "augment_rotation": true,
+  "rotation_degrees": 180,
+  "epochs": 20,
+  "batch_size": 16,
+  "lr": 0.001,
+  "seed": 42,
+  "optimizer": "Adam",
+  "loss": "CrossEntropyLoss",
+  "input_resolution": [
+    224,
+    224
+  ],
+  "device": "cuda",
+  "timestamp": "2026-12-23 18:03:39 CST",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "num_parameters": 24169,
+  "best_epoch": 20,
+  "best_val_accuracy": 0.9501424501424501,
+  "checkpoint": "/home/emily/Wafer_Defect_Project/project/models/rotation_best.pth"
+}

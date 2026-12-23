@@ -1,0 +1,57 @@
+{
+  "ckpt": "dtp_v31_probe_best.pth",
+  "model_type": "dtp_v31",
+  "probe_best_val": 0.9601139601139601,
+  "policies": [
+    {
+      "policy": "('fixed', 50)",
+      "acc": 0.9316,
+      "mean_tokens": 50.0,
+      "min_tokens": 50,
+      "max_tokens": 50,
+      "worst_class_recall": 0.6795
+    },
+    {
+      "policy": "('fixed', 98)",
+      "acc": 0.9316,
+      "mean_tokens": 98.0,
+      "min_tokens": 98,
+      "max_tokens": 98,
+      "worst_class_recall": 0.7436
+    },
+    {
+      "policy": "('fixed', 147)",
+      "acc": 0.9573,
+      "mean_tokens": 147.0,
+      "min_tokens": 147,
+      "max_tokens": 147,
+      "worst_class_recall": 0.8077
+    },
+    {
+      "policy": "('fixed', 196)",
+      "acc": 0.953,
+      "mean_tokens": 196.0,
+      "min_tokens": 196,
+      "max_tokens": 196,
+      "worst_class_recall": 0.7692
+    },
+    {
+      "policy": "('dynamic',)",
+      "acc": 0.953,
+      "mean_tokens": 196.0,
+      "min_tokens": 196,
+      "max_tokens": 196,
+      "worst_class_recall": 0.7692
+    }
+  ],
+  "latency_bs1_ms": {
+    "dynamic": [
+      0.972,
+      0.003
+    ],
+    "full196": [
+      0.948,
+      0.007
+    ]
+  }
+}

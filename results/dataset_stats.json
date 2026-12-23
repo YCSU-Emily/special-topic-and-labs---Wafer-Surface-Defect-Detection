@@ -1,0 +1,44 @@
+{
+  "train": {
+    "per_class": {
+      "Center": 623,
+      "Donut": 623,
+      "Edge-Loc": 623,
+      "Edge-Ring": 623,
+      "Local": 623,
+      "Near-Full": 623,
+      "Normal": 623,
+      "Random": 623,
+      "Scratch": 623
+    },
+    "total": 5607
+  },
+  "valid": {
+    "per_class": {
+      "Center": 78,
+      "Donut": 78,
+      "Edge-Loc": 78,
+      "Edge-Ring": 78,
+      "Local": 78,
+      "Near-Full": 78,
+      "Normal": 78,
+      "Random": 78,
+      "Scratch": 78
+    },
+    "total": 702
+  },
+  "test": {
+    "per_class": {
+      "Center": 78,
+      "Donut": 78,
+      "Edge-Loc": 78,
+      "Edge-Ring": 78,
+      "Local": 78,
+      "Near-Full": 78,
+      "Normal": 78,
+      "Random": 78,
+      "Scratch": 78
+    },
+    "total": 702
+  }
+}

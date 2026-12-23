@@ -1,0 +1,59 @@
+equivariant checkpoints found: ['c2_hybrid', 'c4_hybrid', 'c4_hybrid_ws', 'c4_plain']
+[metrics] c2_hybrid: acc=0.9858 f1m=0.9858 worst=Random (0.9487)
+[invariance] c2_hybrid: 180deg max|dlogit|=2.86e-06
+[rot] c2_hybrid   0deg: acc=0.9858
+[rot] c2_hybrid  15deg: acc=0.9815
+[rot] c2_hybrid  30deg: acc=0.9829
+[rot] c2_hybrid  45deg: acc=0.9801
+[rot] c2_hybrid  90deg: acc=0.9786
+[rot] c2_hybrid 135deg: acc=0.9858
+[rot] c2_hybrid 180deg: acc=0.9858
+[rot] c2_hybrid 225deg: acc=0.9801
+[rot] c2_hybrid 270deg: acc=0.9786
+[rot] c2_hybrid 315deg: acc=0.9858
+[bench] c2_hybrid: FLOPs=768.0M bs1=0.8133ms bs16=0.0586ms
+[metrics] c4_hybrid: acc=0.9858 f1m=0.9858 worst=Edge-Loc (0.9615)
+[invariance] c4_hybrid: 90deg max|dlogit|=1.91e-06, 180deg max|dlogit|=1.91e-06, 270deg max|dlogit|=1.91e-06
+[rot] c4_hybrid   0deg: acc=0.9858
+[rot] c4_hybrid  15deg: acc=0.9729
+[rot] c4_hybrid  30deg: acc=0.9558
+[rot] c4_hybrid  45deg: acc=0.9601
+[rot] c4_hybrid  90deg: acc=0.9858
+[rot] c4_hybrid 135deg: acc=0.9601
+[rot] c4_hybrid 180deg: acc=0.9858
+[rot] c4_hybrid 225deg: acc=0.9601
+[rot] c4_hybrid 270deg: acc=0.9858
+[rot] c4_hybrid 315deg: acc=0.9601
+[bench] c4_hybrid: FLOPs=2382.2M bs1=0.8117ms bs16=0.0884ms
+[metrics] c4_hybrid_ws: acc=0.9601 f1m=0.9600 worst=Edge-Loc (0.8718)
+[invariance] c4_hybrid_ws: 90deg max|dlogit|=1.91e-06, 180deg max|dlogit|=1.91e-06, 270deg max|dlogit|=1.91e-06
+[rot] c4_hybrid_ws   0deg: acc=0.9601
+[rot] c4_hybrid_ws  15deg: acc=0.8846
+[rot] c4_hybrid_ws  30deg: acc=0.7963
+[rot] c4_hybrid_ws  45deg: acc=0.7521
+[rot] c4_hybrid_ws  90deg: acc=0.9601
+[rot] c4_hybrid_ws 135deg: acc=0.7507
+[rot] c4_hybrid_ws 180deg: acc=0.9601
+[rot] c4_hybrid_ws 225deg: acc=0.7521
+[rot] c4_hybrid_ws 270deg: acc=0.9601
+[rot] c4_hybrid_ws 315deg: acc=0.7507
+[bench] c4_hybrid_ws: FLOPs=2382.2M bs1=1.0295ms bs16=0.0901ms
+[metrics] c4_plain: acc=0.9815 f1m=0.9816 worst=Donut (0.9359)
+[invariance] c4_plain: 90deg max|dlogit|=3.81e-06, 180deg max|dlogit|=3.81e-06, 270deg max|dlogit|=3.81e-06
+[rot] c4_plain   0deg: acc=0.9815
+[rot] c4_plain  15deg: acc=0.9786
+[rot] c4_plain  30deg: acc=0.9231
+[rot] c4_plain  45deg: acc=0.8689
+[rot] c4_plain  90deg: acc=0.9815
+[rot] c4_plain 135deg: acc=0.8689
+[rot] c4_plain 180deg: acc=0.9815
+[rot] c4_plain 225deg: acc=0.8689
+[rot] c4_plain 270deg: acc=0.9815
+[rot] c4_plain 315deg: acc=0.8689
+[bench] c4_plain: FLOPs=2152.3M bs1=0.3318ms bs16=0.0623ms
+saved /home/emily/Wafer_Defect_Project/project/phase2/results/equivariant_metrics.csv
+saved /home/emily/Wafer_Defect_Project/project/phase2/results/equivariant_rotation.csv
+saved /home/emily/Wafer_Defect_Project/project/phase2/results/equivariant_per_class.csv
+saved /home/emily/Wafer_Defect_Project/project/phase2/results/equivariant_vs_phase1.csv
+
+Equivariant evaluation done.

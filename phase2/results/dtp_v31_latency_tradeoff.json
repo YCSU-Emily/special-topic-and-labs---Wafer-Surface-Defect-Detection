@@ -1,0 +1,19 @@
+{
+  "fixed_50": {
+    "latency_ms_per_image": 0.9381,
+    "speedup_vs_full_x": 1.014
+  },
+  "fixed_98": {
+    "latency_ms_per_image": 0.9515,
+    "speedup_vs_full_x": 1.0
+  },
+  "fixed_147": {
+    "latency_ms_per_image": 0.9328,
+    "speedup_vs_full_x": 1.02
+  },
+  "fixed_196": {
+    "latency_ms_per_image": 0.9514,
+    "speedup_vs_full_x": 1.0
+  },
+  "protocol": "bs=1 loop, 200 test images, 5 repeats, synchronize, warm-up 20 (Phase-1 methodology); GPU otherwise idle"
+}

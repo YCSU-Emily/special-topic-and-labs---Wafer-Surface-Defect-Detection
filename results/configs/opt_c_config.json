@@ -1,0 +1,29 @@
+{
+  "model_name": "opt_c",
+  "channels": [
+    8,
+    24,
+    48
+  ],
+  "augment_rotation": false,
+  "rotation_degrees": null,
+  "epochs": 20,
+  "batch_size": 16,
+  "lr": 0.001,
+  "seed": 42,
+  "optimizer": "Adam",
+  "loss": "CrossEntropyLoss",
+  "input_resolution": [
+    224,
+    224
+  ],
+  "device": "cuda",
+  "timestamp": "2026-12-23 18:01:07 CST",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "num_parameters": 12833,
+  "best_epoch": 13,
+  "best_val_accuracy": 0.9273504273504274,
+  "checkpoint": "/home/emily/Wafer_Defect_Project/project/models/opt_c_best.pth"
+}

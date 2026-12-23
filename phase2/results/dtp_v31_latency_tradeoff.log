@@ -1,0 +1,5 @@
+fixed_50: 0.9381 ms/img
+fixed_98: 0.9515 ms/img
+fixed_147: 0.9328 ms/img
+fixed_196: 0.9514 ms/img
+saved dtp_v31_latency_tradeoff.json

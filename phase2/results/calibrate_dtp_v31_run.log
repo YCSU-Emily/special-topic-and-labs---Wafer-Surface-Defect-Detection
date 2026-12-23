@@ -1,0 +1,11 @@
+loaded /home/emily/Wafer_Defect_Project/project/phase2/models/dtp_v31_best.pth (val_acc=0.9886039886039886)
+[valid] fixed_50    : acc=0.9687 tokens=50.0 (min 50, max 50)
+[valid] fixed_98    : acc=0.9644 tokens=98.0 (min 98, max 98)
+[valid] fixed_147   : acc=0.9558 tokens=147.0 (min 147, max 147)
+[valid] fixed_196   : acc=0.9886 tokens=196.0 (min 196, max 196)
+[valid] dynamic     : acc=0.9886 tokens=196.0 (min 196, max 196)
+chosen policy (validation rule): fixed_196
+[budget] mean probs {'k=50': 0.0, 'k=98': 0.0001, 'k=147': 0.0, 'k=196': 0.9998} argmax {'k=50': 0, 'k=98': 0, 'k=147': 0, 'k=196': 702}
+[test] fixed_196: acc=0.9843 tokens=196.0 (-0.0%)
+[latency] chosen=0.8982 dynamic=0.9413 full=0.8963 ms/img speedup_chosen=0.998x
+saved dtp_v31_calibration.json + dtp_v31_test.json

@@ -1,0 +1,322 @@
+=== research eval start Wed 23 Dec 19:48:52 CST 2026 ===
+[metrics] stn: acc=0.9416 f1m=0.9415 worst=0.8590 (Edge-Loc)
+[metrics] ms_se: acc=0.9886 f1m=0.9886 worst=0.9615 (Random)
+[metrics] ms_nose: acc=0.9915 f1m=0.9915 worst=0.9744 (Local)
+[metrics] ms_rot_se: acc=0.9886 f1m=0.9886 worst=0.9615 (Near-Full)
+[metrics] hybrid_focal: acc=0.9858 f1m=0.9857 worst=0.9359 (Random)
+[metrics] ms_rot_se_focal: acc=0.9915 f1m=0.9915 worst=0.9615 (Random)
+[rot] stn   0° bilinear: acc=0.9416
+[rot] stn  15° bilinear: acc=0.9373
+[rot] stn  30° bilinear: acc=0.9202
+[rot] stn  45° bilinear: acc=0.9259
+[rot] stn  90° bilinear: acc=0.9145
+[rot] stn 135° bilinear: acc=0.9060
+[rot] stn 180° bilinear: acc=0.9031
+[rot] stn 225° bilinear: acc=0.9074
+[rot] stn 270° bilinear: acc=0.9430
+[rot] stn 315° bilinear: acc=0.9160
+[rot] ms_se   0° bilinear: acc=0.9886
+[rot] ms_se  15° bilinear: acc=0.9843
+[rot] ms_se  30° bilinear: acc=0.9715
+[rot] ms_se  45° bilinear: acc=0.9658
+[rot] ms_se  90° bilinear: acc=0.9316
+[rot] ms_se 135° bilinear: acc=0.8462
+[rot] ms_se 180° bilinear: acc=0.8704
+[rot] ms_se 225° bilinear: acc=0.9259
+[rot] ms_se 270° bilinear: acc=0.9501
+[rot] ms_se 315° bilinear: acc=0.9801
+[rot] ms_nose   0° bilinear: acc=0.9915
+[rot] ms_nose  15° bilinear: acc=0.9758
+[rot] ms_nose  30° bilinear: acc=0.9231
+[rot] ms_nose  45° bilinear: acc=0.6268
+[rot] ms_nose  90° bilinear: acc=0.5028
+[rot] ms_nose 135° bilinear: acc=0.4630
+[rot] ms_nose 180° bilinear: acc=0.4744
+[rot] ms_nose 225° bilinear: acc=0.5783
+[rot] ms_nose 270° bilinear: acc=0.9630
+[rot] ms_nose 315° bilinear: acc=0.9416
+[rot] ms_rot_se   0° bilinear: acc=0.9886
+[rot] ms_rot_se  15° bilinear: acc=0.9915
+[rot] ms_rot_se  30° bilinear: acc=0.9915
+[rot] ms_rot_se  45° bilinear: acc=0.9872
+[rot] ms_rot_se  90° bilinear: acc=0.9886
+[rot] ms_rot_se 135° bilinear: acc=0.9872
+[rot] ms_rot_se 180° bilinear: acc=0.9886
+[rot] ms_rot_se 225° bilinear: acc=0.9900
+[rot] ms_rot_se 270° bilinear: acc=0.9929
+[rot] ms_rot_se 315° bilinear: acc=0.9915
+[rot] hybrid_focal   0° bilinear: acc=0.9858
+[rot] hybrid_focal  15° bilinear: acc=0.9815
+[rot] hybrid_focal  30° bilinear: acc=0.9758
+[rot] hybrid_focal  45° bilinear: acc=0.9573
+[rot] hybrid_focal  90° bilinear: acc=0.9530
+[rot] hybrid_focal 135° bilinear: acc=0.9288
+[rot] hybrid_focal 180° bilinear: acc=0.9217
+[rot] hybrid_focal 225° bilinear: acc=0.9330
+[rot] hybrid_focal 270° bilinear: acc=0.9473
+[rot] hybrid_focal 315° bilinear: acc=0.9729
+[rot] ms_rot_se_focal   0° bilinear: acc=0.9915
+[rot] ms_rot_se_focal  15° bilinear: acc=0.9900
+[rot] ms_rot_se_focal  30° bilinear: acc=0.9858
+[rot] ms_rot_se_focal  45° bilinear: acc=0.9872
+[rot] ms_rot_se_focal  90° bilinear: acc=0.9900
+[rot] ms_rot_se_focal 135° bilinear: acc=0.9872
+[rot] ms_rot_se_focal 180° bilinear: acc=0.9872
+[rot] ms_rot_se_focal 225° bilinear: acc=0.9886
+[rot] ms_rot_se_focal 270° bilinear: acc=0.9886
+[rot] ms_rot_se_focal 315° bilinear: acc=0.9872
+[noise] stn sigma=0.0: acc=0.9416
+[noise] stn sigma=0.05: acc=0.9345
+[noise] stn sigma=0.1: acc=0.9288
+[noise] stn sigma=0.2: acc=0.8490
+[noise] ms_se sigma=0.0: acc=0.9886
+[noise] ms_se sigma=0.05: acc=0.9872
+[noise] ms_se sigma=0.1: acc=0.9858
+[noise] ms_se sigma=0.2: acc=0.9858
+[noise] ms_nose sigma=0.0: acc=0.9915
+[noise] ms_nose sigma=0.05: acc=0.9900
+[noise] ms_nose sigma=0.1: acc=0.9843
+[noise] ms_nose sigma=0.2: acc=0.9715
+[noise] ms_rot_se sigma=0.0: acc=0.9886
+[noise] ms_rot_se sigma=0.05: acc=0.9900
+[noise] ms_rot_se sigma=0.1: acc=0.9843
+[noise] ms_rot_se sigma=0.2: acc=0.9758
+[noise] hybrid_focal sigma=0.0: acc=0.9858
+[noise] hybrid_focal sigma=0.05: acc=0.9872
+[noise] hybrid_focal sigma=0.1: acc=0.9858
+[noise] hybrid_focal sigma=0.2: acc=0.9701
+[noise] ms_rot_se_focal sigma=0.0: acc=0.9915
+[noise] ms_rot_se_focal sigma=0.05: acc=0.9915
+[noise] ms_rot_se_focal sigma=0.1: acc=0.9915
+[noise] ms_rot_se_focal sigma=0.2: acc=0.9900
+[energy] SKIP stn: not a hybrid checkpoint
+[energy] SKIP ms_se: not a hybrid checkpoint
+[energy] SKIP ms_nose: not a hybrid checkpoint
+[energy] SKIP ms_rot_se: not a hybrid checkpoint
+[energy] hybrid_focal tau=0.7: acc=0.9815 tokens=127.5 (min 108, max 136)
+[energy] hybrid_focal tau=0.8: acc=0.9858 tokens=149.1 (min 136, max 156)
+[energy] hybrid_focal tau=0.9: acc=0.9858 tokens=171.7 (min 164, max 176)
+[energy] hybrid_focal tau=0.95: acc=0.9858 tokens=183.5 (min 179, max 186)
+[energy] hybrid_focal tau=0.99: acc=0.9858 tokens=193.7 (min 192, max 194)
+[energy] hybrid_focal tau=1.01: acc=0.9858 tokens=196.0 (min 196, max 196)
+[energy] SKIP ms_rot_se_focal: not a hybrid checkpoint
+[uncert] stn: T=0.90 acc=0.9416 ECE 0.0236->0.0263 OOD-AUROC(msp)=0.5967 (ent)=0.4009 MCacc=None
+Traceback (most recent call last):
+  File "/home/emily/Wafer_Defect_Project/project/src/research_eval.py", line 475, in <module>
+    main()
+  File "/home/emily/Wafer_Defect_Project/project/src/research_eval.py", line 400, in main
+    results["uncertainty"] = sec_uncertainty(args.models,
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/emily/Wafer_Defect_Project/project/src/research_eval.py", line 312, in sec_uncertainty
+    accs += (p.argmax(1).cpu() ==
+             ^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+=== research eval done Wed 23 Dec 19:49:36 CST 2026 ===
+=== research eval chain start Wed 23 Dec 19:52:10 CST 2026 ===
+[metrics] stn: acc=0.9416 f1m=0.9415 worst=0.8590 (Edge-Loc)
+[metrics] ms_se: acc=0.9886 f1m=0.9886 worst=0.9615 (Random)
+[metrics] ms_nose: acc=0.9915 f1m=0.9915 worst=0.9744 (Local)
+[metrics] ms_rot_se: acc=0.9886 f1m=0.9886 worst=0.9615 (Near-Full)
+[metrics] hybrid_focal: acc=0.9858 f1m=0.9857 worst=0.9359 (Random)
+[metrics] dtp_rot: acc=0.9858 f1m=0.9857 worst=0.9231 (Random)
+[metrics] ms_rot_se_focal: acc=0.9915 f1m=0.9915 worst=0.9615 (Random)
+[rot] stn   0° bilinear: acc=0.9416
+[rot] stn  15° bilinear: acc=0.9373
+[rot] stn  30° bilinear: acc=0.9202
+[rot] stn  45° bilinear: acc=0.9259
+[rot] stn  90° bilinear: acc=0.9145
+[rot] stn 135° bilinear: acc=0.9060
+[rot] stn 180° bilinear: acc=0.9031
+[rot] stn 225° bilinear: acc=0.9074
+[rot] stn 270° bilinear: acc=0.9430
+[rot] stn 315° bilinear: acc=0.9160
+[rot] ms_se   0° bilinear: acc=0.9886
+[rot] ms_se  15° bilinear: acc=0.9843
+[rot] ms_se  30° bilinear: acc=0.9715
+[rot] ms_se  45° bilinear: acc=0.9658
+[rot] ms_se  90° bilinear: acc=0.9316
+[rot] ms_se 135° bilinear: acc=0.8462
+[rot] ms_se 180° bilinear: acc=0.8704
+[rot] ms_se 225° bilinear: acc=0.9259
+[rot] ms_se 270° bilinear: acc=0.9501
+[rot] ms_se 315° bilinear: acc=0.9801
+[rot] ms_nose   0° bilinear: acc=0.9915
+[rot] ms_nose  15° bilinear: acc=0.9758
+[rot] ms_nose  30° bilinear: acc=0.9231
+[rot] ms_nose  45° bilinear: acc=0.6268
+[rot] ms_nose  90° bilinear: acc=0.5028
+[rot] ms_nose 135° bilinear: acc=0.4630
+[rot] ms_nose 180° bilinear: acc=0.4744
+[rot] ms_nose 225° bilinear: acc=0.5783
+[rot] ms_nose 270° bilinear: acc=0.9630
+[rot] ms_nose 315° bilinear: acc=0.9416
+[rot] ms_rot_se   0° bilinear: acc=0.9886
+[rot] ms_rot_se  15° bilinear: acc=0.9915
+[rot] ms_rot_se  30° bilinear: acc=0.9915
+[rot] ms_rot_se  45° bilinear: acc=0.9872
+[rot] ms_rot_se  90° bilinear: acc=0.9886
+[rot] ms_rot_se 135° bilinear: acc=0.9872
+[rot] ms_rot_se 180° bilinear: acc=0.9886
+[rot] ms_rot_se 225° bilinear: acc=0.9900
+[rot] ms_rot_se 270° bilinear: acc=0.9929
+[rot] ms_rot_se 315° bilinear: acc=0.9915
+[rot] hybrid_focal   0° bilinear: acc=0.9858
+[rot] hybrid_focal  15° bilinear: acc=0.9815
+[rot] hybrid_focal  30° bilinear: acc=0.9758
+[rot] hybrid_focal  45° bilinear: acc=0.9573
+[rot] hybrid_focal  90° bilinear: acc=0.9530
+[rot] hybrid_focal 135° bilinear: acc=0.9288
+[rot] hybrid_focal 180° bilinear: acc=0.9217
+[rot] hybrid_focal 225° bilinear: acc=0.9330
+[rot] hybrid_focal 270° bilinear: acc=0.9473
+[rot] hybrid_focal 315° bilinear: acc=0.9729
+[rot] dtp_rot   0° bilinear: acc=0.9858
+[rot] dtp_rot  15° bilinear: acc=0.9900
+[rot] dtp_rot  30° bilinear: acc=0.9858
+[rot] dtp_rot  45° bilinear: acc=0.9872
+[rot] dtp_rot  90° bilinear: acc=0.9872
+[rot] dtp_rot 135° bilinear: acc=0.9886
+[rot] dtp_rot 180° bilinear: acc=0.9872
+[rot] dtp_rot 225° bilinear: acc=0.9872
+[rot] dtp_rot 270° bilinear: acc=0.9900
+[rot] dtp_rot 315° bilinear: acc=0.9872
+[rot] ms_rot_se_focal   0° bilinear: acc=0.9915
+[rot] ms_rot_se_focal  15° bilinear: acc=0.9900
+[rot] ms_rot_se_focal  30° bilinear: acc=0.9858
+[rot] ms_rot_se_focal  45° bilinear: acc=0.9872
+[rot] ms_rot_se_focal  90° bilinear: acc=0.9900
+[rot] ms_rot_se_focal 135° bilinear: acc=0.9872
+[rot] ms_rot_se_focal 180° bilinear: acc=0.9872
+[rot] ms_rot_se_focal 225° bilinear: acc=0.9886
+[rot] ms_rot_se_focal 270° bilinear: acc=0.9886
+[rot] ms_rot_se_focal 315° bilinear: acc=0.9872
+[noise] stn sigma=0.0: acc=0.9416
+[noise] stn sigma=0.05: acc=0.9345
+[noise] stn sigma=0.1: acc=0.9288
+[noise] stn sigma=0.2: acc=0.8490
+[noise] ms_se sigma=0.0: acc=0.9886
+[noise] ms_se sigma=0.05: acc=0.9872
+[noise] ms_se sigma=0.1: acc=0.9858
+[noise] ms_se sigma=0.2: acc=0.9858
+[noise] ms_nose sigma=0.0: acc=0.9915
+[noise] ms_nose sigma=0.05: acc=0.9900
+[noise] ms_nose sigma=0.1: acc=0.9843
+[noise] ms_nose sigma=0.2: acc=0.9715
+[noise] ms_rot_se sigma=0.0: acc=0.9886
+[noise] ms_rot_se sigma=0.05: acc=0.9900
+[noise] ms_rot_se sigma=0.1: acc=0.9843
+[noise] ms_rot_se sigma=0.2: acc=0.9758
+[noise] hybrid_focal sigma=0.0: acc=0.9858
+[noise] hybrid_focal sigma=0.05: acc=0.9872
+[noise] hybrid_focal sigma=0.1: acc=0.9858
+[noise] hybrid_focal sigma=0.2: acc=0.9701
+[noise] dtp_rot sigma=0.0: acc=0.9858
+[noise] dtp_rot sigma=0.05: acc=0.9872
+[noise] dtp_rot sigma=0.1: acc=0.9843
+[noise] dtp_rot sigma=0.2: acc=0.9744
+[noise] ms_rot_se_focal sigma=0.0: acc=0.9915
+[noise] ms_rot_se_focal sigma=0.05: acc=0.9915
+[noise] ms_rot_se_focal sigma=0.1: acc=0.9900
+[noise] ms_rot_se_focal sigma=0.2: acc=0.9900
+[energy] SKIP stn: not a hybrid checkpoint
+[energy] SKIP ms_se: not a hybrid checkpoint
+[energy] SKIP ms_nose: not a hybrid checkpoint
+[energy] SKIP ms_rot_se: not a hybrid checkpoint
+[energy] hybrid_focal tau=0.7: acc=0.9815 tokens=127.5 (min 108, max 136)
+[energy] hybrid_focal tau=0.8: acc=0.9858 tokens=149.1 (min 136, max 156)
+[energy] hybrid_focal tau=0.9: acc=0.9858 tokens=171.7 (min 164, max 176)
+[energy] hybrid_focal tau=0.95: acc=0.9858 tokens=183.5 (min 179, max 186)
+[energy] hybrid_focal tau=0.99: acc=0.9858 tokens=193.7 (min 192, max 194)
+[energy] hybrid_focal tau=1.01: acc=0.9858 tokens=196.0 (min 196, max 196)
+[energy] SKIP dtp_rot: not a hybrid checkpoint
+[energy] SKIP ms_rot_se_focal: not a hybrid checkpoint
+[uncert] stn: T=0.90 acc=0.9416 ECE 0.0236->0.0263 OOD-AUROC(msp)=0.5967 (ent)=0.4009 MCacc=None
+[uncert] ms_se: T=0.80 acc=0.9886 ECE 0.0063->0.0074 OOD-AUROC(msp)=0.9686 (ent)=0.0310 MCacc=0.9881765842437744
+[uncert] ms_nose: T=1.10 acc=0.9915 ECE 0.0054->0.0078 OOD-AUROC(msp)=0.8482 (ent)=0.1513 MCacc=0.9893874526023865
+[uncert] ms_rot_se: T=0.90 acc=0.9886 ECE 0.0095->0.0067 OOD-AUROC(msp)=0.9601 (ent)=0.0373 MCacc=0.9886752963066101
+[uncert] hybrid_focal: T=0.20 acc=0.9858 ECE 0.0576->0.0139 OOD-AUROC(msp)=0.9394 (ent)=0.0605 MCacc=0.9859687089920044
+[uncert] dtp_rot: T=1.00 acc=0.9858 ECE 0.0097->0.0097 OOD-AUROC(msp)=0.9852 (ent)=0.0144 MCacc=0.9859687089920044
+[uncert] ms_rot_se_focal: T=0.40 acc=0.9915 ECE 0.0895->0.0114 OOD-AUROC(msp)=0.8173 (ent)=0.1804 MCacc=0.9894586205482483
+[mem] stn: 120.9 MB
+[mem] ms_se: 205.5 MB
+[mem] ms_nose: 205.5 MB
+[mem] ms_rot_se: 205.5 MB
+[mem] hybrid_focal: 205.5 MB
+[mem] dtp_rot: 205.5 MB
+[mem] ms_rot_se_focal: 205.5 MB
+saved /home/emily/Wafer_Defect_Project/project/results/research_metrics.csv
+saved /home/emily/Wafer_Defect_Project/project/results/rotation_sweep.csv
+saved /home/emily/Wafer_Defect_Project/project/results/noise_robustness.csv
+saved /home/emily/Wafer_Defect_Project/project/results/energy_pruning.csv
+saved /home/emily/Wafer_Defect_Project/project/results/peak_memory.csv
+
+Research evaluation done.
+=== calibrate dtp Wed 23 Dec 19:52:48 CST 2026 ===
+calibrating on valid (702 images), budget <= 98 tokens
+best valid config: {'theta': 1.0, 'acc': 0.7136752136752137, 'mean_kept': 25.0}
+saved calibrated checkpoint: /home/emily/Wafer_Defect_Project/project/models/dtp_rot_calibrated.pth
+{
+  "model": "dtp_rot",
+  "calibration_split": "valid (test never used for selection)",
+  "theta": 1.0,
+  "valid_acc_at_theta": 0.7137,
+  "valid_mean_tokens_at_theta": 25.0,
+  "budget_fraction": 0.5,
+  "adaptive": {
+    "test_accuracy": 0.7236,
+    "test_f1_macro": 0.6843,
+    "mean_tokens_kept": 25.0,
+    "min_tokens_kept": 25,
+    "max_tokens_kept": 25,
+    "per_class_mean_tokens_kept": {
+      "Center": 25.0,
+      "Donut": 25.0,
+      "Edge-Loc": 25.0,
+      "Edge-Ring": 25.0,
+      "Local": 25.0,
+      "Near-Full": 25.0,
+      "Normal": 25.0,
+      "Random": 25.0,
+      "Scratch": 25.0
+    },
+    "worst_class_recall": 0.0641
+  },
+  "fixed_50pct_same_scorer": {
+    "test_accuracy": 0.7607,
+    "test_f1_macro": 0.7303,
+    "tokens_kept": 98,
+    "worst_class_recall": 0.0769
+  }
+}
+saved results/dtp_calibration.json, results/dtp_results.csv, plot
+=== benchmark research models Wed 23 Dec 19:52:57 CST 2026 ===
+{
+  "torch_version": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "cudnn_version": 92400,
+  "gpu_name": "NVIDIA GeForce RTX 5090",
+  "gpu_memory_GB": 33.7,
+  "gpu_SMs": 170,
+  "compute_capability": "12.0",
+  "nvidia_smi": "NVIDIA GeForce RTX 5090, 580.196.07, 50, 59.46 W"
+}
+Loaded 702 test images at (3, 224, 224) on cuda
+[bench] stn                bs= 1: 0.2699 ms/img, 3705.7 FPS, FLOPs=432.2M
+[bench] stn                bs=16: 0.0585 ms/img, 17082.3 FPS, FLOPs=432.2M
+[bench] ms_se              bs= 1: 0.6621 ms/img, 1510.3 FPS, FLOPs=1361.0M
+[bench] ms_se              bs=16: 0.0924 ms/img, 10819.4 FPS, FLOPs=1361.0M
+[bench] ms_nose            bs= 1: 0.5996 ms/img, 1667.9 FPS, FLOPs=1361.0M
+[bench] ms_nose            bs=16: 0.0917 ms/img, 10904.9 FPS, FLOPs=1361.0M
+[bench] ms_rot_se          bs= 1: 0.6509 ms/img, 1536.4 FPS, FLOPs=1361.0M
+[bench] ms_rot_se          bs=16: 0.0922 ms/img, 10848.9 FPS, FLOPs=1361.0M
+[bench] hybrid_focal       bs= 1: 0.5499 ms/img, 1818.4 FPS, FLOPs=1290.3M
+[bench] hybrid_focal       bs=16: 0.0840 ms/img, 11902.2 FPS, FLOPs=1290.3M
+[bench] dtp_rot            bs= 1: 0.6974 ms/img, 1433.8 FPS, FLOPs=1293.5M
+[bench] dtp_rot            bs=16: 0.0941 ms/img, 10621.5 FPS, FLOPs=1293.5M
+[bench] dtp_rot_calibrated bs= 1: 0.7518 ms/img, 1330.1 FPS, FLOPs=1164.8M
+[bench] dtp_rot_calibrated bs=16: 0.0933 ms/img, 10722.1 FPS, FLOPs=1164.8M
+[bench] ms_rot_se_focal    bs= 1: 0.6447 ms/img, 1551.2 FPS, FLOPs=1361.0M
+[bench] ms_rot_se_focal    bs=16: 0.0924 ms/img, 10819.6 FPS, FLOPs=1361.0M
+
+Saved results/research_gpu_benchmark.json, results/research_latency.csv + plot.
+=== research eval chain done Wed 23 Dec 19:53:25 CST 2026 ===

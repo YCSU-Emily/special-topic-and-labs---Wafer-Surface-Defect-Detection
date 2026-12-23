@@ -1,0 +1,33 @@
+{
+  "model": "dtp_rot",
+  "calibration_split": "valid (test never used for selection)",
+  "theta": 1.0,
+  "valid_acc_at_theta": 0.7137,
+  "valid_mean_tokens_at_theta": 25.0,
+  "budget_fraction": 0.5,
+  "adaptive": {
+    "test_accuracy": 0.7236,
+    "test_f1_macro": 0.6843,
+    "mean_tokens_kept": 25.0,
+    "min_tokens_kept": 25,
+    "max_tokens_kept": 25,
+    "per_class_mean_tokens_kept": {
+      "Center": 25.0,
+      "Donut": 25.0,
+      "Edge-Loc": 25.0,
+      "Edge-Ring": 25.0,
+      "Local": 25.0,
+      "Near-Full": 25.0,
+      "Normal": 25.0,
+      "Random": 25.0,
+      "Scratch": 25.0
+    },
+    "worst_class_recall": 0.0641
+  },
+  "fixed_50pct_same_scorer": {
+    "test_accuracy": 0.7607,
+    "test_f1_macro": 0.7303,
+    "tokens_kept": 98,
+    "worst_class_recall": 0.0769
+  }
+}

@@ -1,0 +1,8 @@
+model,peak_gpu_memory_MB_inference
+stn,120.9
+ms_se,205.5
+ms_nose,205.5
+ms_rot_se,205.5
+hybrid_focal,205.5
+dtp_rot,205.5
+ms_rot_se_focal,205.5

@@ -1,0 +1,87 @@
+{
+  "model": "dtp_v31",
+  "val_policy_comparison": {
+    "fixed_50": {
+      "acc": 0.9687,
+      "mean_tokens": 50.0,
+      "min_tokens": 50,
+      "max_tokens": 50
+    },
+    "fixed_98": {
+      "acc": 0.9644,
+      "mean_tokens": 98.0,
+      "min_tokens": 98,
+      "max_tokens": 98
+    },
+    "fixed_147": {
+      "acc": 0.9558,
+      "mean_tokens": 147.0,
+      "min_tokens": 147,
+      "max_tokens": 147
+    },
+    "fixed_196": {
+      "acc": 0.9886,
+      "mean_tokens": 196.0,
+      "min_tokens": 196,
+      "max_tokens": 196
+    },
+    "dynamic": {
+      "acc": 0.9886,
+      "mean_tokens": 196.0,
+      "min_tokens": 196,
+      "max_tokens": 196
+    }
+  },
+  "chosen_policy": "fixed_196",
+  "rule": "max valid acc; tie<0.001 -> fewer tokens",
+  "budget_predictor_analysis": {
+    "note": "mean predicted probability per budget choice on validation (dynamic policy); argmax histogram shows the selected k",
+    "mean_prob_per_choice": {
+      "k=50": 0.0,
+      "k=98": 0.0001,
+      "k=147": 0.0,
+      "k=196": 0.9998
+    },
+    "argmax_choice_hist": {
+      "k=50": 0,
+      "k=98": 0,
+      "k=147": 0,
+      "k=196": 702
+    },
+    "n_images": 702
+  },
+  "test": {
+    "policy": "fixed_196",
+    "accuracy": 0.9843,
+    "f1_macro": 0.9843,
+    "mean_tokens_kept": 196.0,
+    "min_tokens": 196,
+    "max_tokens": 196,
+    "per_class_tokens": {
+      "Center": 196.0,
+      "Donut": 196.0,
+      "Edge-Loc": 196.0,
+      "Edge-Ring": 196.0,
+      "Local": 196.0,
+      "Near-Full": 196.0,
+      "Normal": 196.0,
+      "Random": 196.0,
+      "Scratch": 196.0
+    },
+    "token_reduction_pct": 0.0
+  },
+  "latency_bs1": {
+    "chosen_ms_per_image": 0.8982,
+    "dynamic_ms_per_image": 0.9413,
+    "full196_ms_per_image": 0.8963,
+    "speedup_chosen_x": 0.998,
+    "speedup_dynamic_x": 0.952,
+    "speedup_achieved": false,
+    "protocol": "bs=1 loop, 200 images, 5 repeats, synchronize, warm-up 20 (Phase-1 methodology)"
+  },
+  "phase1_reference": {
+    "e5_full_test_acc": 0.9858,
+    "e5_adaptive_v2_test_acc": 0.7236,
+    "e5f_fixed50_test_acc": 0.7607
+  }
+}

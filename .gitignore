@@ -1,0 +1,52 @@
+# ============================================================
+# Wafer Surface Defect Detection — .gitignore
+# Research artifacts (CSV/JSON/PNG/MD/checkpoints) are KEPT.
+# ============================================================
+
+# ---- Dataset (external 348 MB tree; set up locally, see README) ----
+data
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- Virtual environments / conda ----
+.venv/
+venv/
+env/
+condaenv/
+
+# ---- Caches & temp files ----
+.cache/
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# ---- TensorBoard / event files ----
+runs/
+lightning_logs/
+*.tfevents*
+
+# ---- Secrets / credentials ----
+# NOTE: do NOT add a bare "*token*" pattern — src/token_pruning.py and
+# results/token_pruning_*.csv are research artifacts and must stay tracked.
+.env
+.env.*
+*.pem
+*.key
+.netrc
+*_credentials*
+*secret*
+id_rsa*
+id_ed25519*
+
+# ---- Model weights: TRACKED (all .pth < 4 MB; total ~70 MB) ----
+# If Git LFS is adopted instead, replace the two lines below with:
+#   *.pth filter=lfs diff=lfs merge=lfs -text
+# and run: git lfs install && git lfs track "*.pth"
+# (do NOT ignore *.pth — model checkpoints are research artifacts)

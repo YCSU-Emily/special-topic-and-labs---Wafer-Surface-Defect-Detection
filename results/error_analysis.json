@@ -1,0 +1,503 @@
+{
+  "stn": {
+    "top_misclassifications": [
+      {
+        "true": "Donut",
+        "pred": "Center",
+        "count": 9
+      },
+      {
+        "true": "Edge-Loc",
+        "pred": "Edge-Ring",
+        "count": 9
+      },
+      {
+        "true": "Random",
+        "pred": "Near-Full",
+        "count": 8
+      },
+      {
+        "true": "Edge-Ring",
+        "pred": "Edge-Loc",
+        "count": 6
+      },
+      {
+        "true": "Local",
+        "pred": "Scratch",
+        "count": 4
+      },
+      {
+        "true": "Center",
+        "pred": "Donut",
+        "count": 1
+      },
+      {
+        "true": "Center",
+        "pred": "Scratch",
+        "count": 1
+      },
+      {
+        "true": "Edge-Loc",
+        "pred": "Center",
+        "count": 1
+      },
+      {
+        "true": "Edge-Loc",
+        "pred": "Scratch",
+        "count": 1
+      },
+      {
+        "true": "Local",
+        "pred": "Center",
+        "count": 1
+      }
+    ],
+    "focus_classes": {
+      "Local": {
+        "support": 78,
+        "correct": 73,
+        "missed": 5,
+        "false_positives": 0,
+        "recall": 0.9358974358974359,
+        "precision": 1.0,
+        "f1": 0.9668874172185431
+      },
+      "Edge-Loc": {
+        "support": 78,
+        "correct": 67,
+        "missed": 11,
+        "false_positives": 6,
+        "recall": 0.8589743589743589,
+        "precision": 0.9178082191780822,
+        "f1": 0.8874172185430463
+      },
+      "Donut": {
+        "support": 78,
+        "correct": 69,
+        "missed": 9,
+        "false_positives": 1,
+        "recall": 0.8846153846153846,
+        "precision": 0.9857142857142858,
+        "f1": 0.9324324324324325
+      },
+      "Scratch": {
+        "support": 78,
+        "correct": 78,
+        "missed": 0,
+        "false_positives": 6,
+        "recall": 1.0,
+        "precision": 0.9285714285714286,
+        "f1": 0.9629629629629629
+      }
+    },
+    "total_errors": 41
+  },
+  "ms_se": {
+    "top_misclassifications": [
+      {
+        "true": "Near-Full",
+        "pred": "Random",
+        "count": 2
+      },
+      {
+        "true": "Random",
+        "pred": "Near-Full",
+        "count": 2
+      },
+      {
+        "true": "Edge-Loc",
+        "pred": "Edge-Ring",
+        "count": 1
+      },
+      {
+        "true": "Edge-Loc",
+        "pred": "Scratch",
+        "count": 1
+      },
+      {
+        "true": "Random",
+        "pred": "Scratch",
+        "count": 1
+      },
+      {
+        "true": "Scratch",
+        "pred": "Local",
+        "count": 1
+      }
+    ],
+    "focus_classes": {
+      "Local": {
+        "support": 78,
+        "correct": 78,
+        "missed": 0,
+        "false_positives": 1,
+        "recall": 1.0,
+        "precision": 0.9873417721518988,
+        "f1": 0.9936305732484076
+      },
+      "Edge-Loc": {
+        "support": 78,
+        "correct": 76,
+        "missed": 2,
+        "false_positives": 0,
+        "recall": 0.9743589743589743,
+        "precision": 1.0,
+        "f1": 0.987012987012987
+      },
+      "Donut": {
+        "support": 78,
+        "correct": 78,
+        "missed": 0,
+        "false_positives": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "Scratch": {
+        "support": 78,
+        "correct": 77,
+        "missed": 1,
+        "false_positives": 2,
+        "recall": 0.9871794871794872,
+        "precision": 0.9746835443037974,
+        "f1": 0.9808917197452229
+      }
+    },
+    "total_errors": 8
+  },
+  "ms_nose": {
+    "top_misclassifications": [
+      {
+        "true": "Local",
+        "pred": "Scratch",
+        "count": 2
+      },
+      {
+        "true": "Random",
+        "pred": "Near-Full",
+        "count": 2
+      },
+      {
+        "true": "Edge-Ring",
+        "pred": "Edge-Loc",
+        "count": 1
+      },
+      {
+        "true": "Near-Full",
+        "pred": "Random",
+        "count": 1
+      }
+    ],
+    "focus_classes": {
+      "Local": {
+        "support": 78,
+        "correct": 76,
+        "missed": 2,
+        "false_positives": 0,
+        "recall": 0.9743589743589743,
+        "precision": 1.0,
+        "f1": 0.987012987012987
+      },
+      "Edge-Loc": {
+        "support": 78,
+        "correct": 78,
+        "missed": 0,
+        "false_positives": 1,
+        "recall": 1.0,
+        "precision": 0.9873417721518988,
+        "f1": 0.9936305732484076
+      },
+      "Donut": {
+        "support": 78,
+        "correct": 78,
+        "missed": 0,
+        "false_positives": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "Scratch": {
+        "support": 78,
+        "correct": 78,
+        "missed": 0,
+        "false_positives": 2,
+        "recall": 1.0,
+        "precision": 0.975,
+        "f1": 0.9873417721518988
+      }
+    },
+    "total_errors": 6
+  },
+  "ms_rot_se": {
+    "top_misclassifications": [
+      {
+        "true": "Near-Full",
+        "pred": "Random",
+        "count": 3
+      },
+      {
+        "true": "Random",
+        "pred": "Near-Full",
+        "count": 2
+      },
+      {
+        "true": "Center",
+        "pred": "Donut",
+        "count": 1
+      },
+      {
+        "true": "Edge-Loc",
+        "pred": "Edge-Ring",
+        "count": 1
+      },
+      {
+        "true": "Local",
+        "pred": "Scratch",
+        "count": 1
+      }
+    ],
+    "focus_classes": {
+      "Local": {
+        "support": 78,
+        "correct": 77,
+        "missed": 1,
+        "false_positives": 0,
+        "recall": 0.9871794871794872,
+        "precision": 1.0,
+        "f1": 0.9935483870967742
+      },
+      "Edge-Loc": {
+        "support": 78,
+        "correct": 77,
+        "missed": 1,
+        "false_positives": 0,
+        "recall": 0.9871794871794872,
+        "precision": 1.0,
+        "f1": 0.9935483870967742
+      },
+      "Donut": {
+        "support": 78,
+        "correct": 78,
+        "missed": 0,
+        "false_positives": 1,
+        "recall": 1.0,
+        "precision": 0.9873417721518988,
+        "f1": 0.9936305732484076
+      },
+      "Scratch": {
+        "support": 78,
+        "correct": 78,
+        "missed": 0,
+        "false_positives": 1,
+        "recall": 1.0,
+        "precision": 0.9873417721518988,
+        "f1": 0.9936305732484076
+      }
+    },
+    "total_errors": 8
+  },
+  "hybrid_focal": {
+    "top_misclassifications": [
+      {
+        "true": "Random",
+        "pred": "Near-Full",
+        "count": 5
+      },
+      {
+        "true": "Local",
+        "pred": "Scratch",
+        "count": 2
+      },
+      {
+        "true": "Edge-Loc",
+        "pred": "Edge-Ring",
+        "count": 1
+      },
+      {
+        "true": "Near-Full",
+        "pred": "Random",
+        "count": 1
+      },
+      {
+        "true": "Scratch",
+        "pred": "Edge-Loc",
+        "count": 1
+      }
+    ],
+    "focus_classes": {
+      "Local": {
+        "support": 78,
+        "correct": 76,
+        "missed": 2,
+        "false_positives": 0,
+        "recall": 0.9743589743589743,
+        "precision": 1.0,
+        "f1": 0.987012987012987
+      },
+      "Edge-Loc": {
+        "support": 78,
+        "correct": 77,
+        "missed": 1,
+        "false_positives": 1,
+        "recall": 0.9871794871794872,
+        "precision": 0.9871794871794872,
+        "f1": 0.9871794871794872
+      },
+      "Donut": {
+        "support": 78,
+        "correct": 78,
+        "missed": 0,
+        "false_positives": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "Scratch": {
+        "support": 78,
+        "correct": 77,
+        "missed": 1,
+        "false_positives": 2,
+        "recall": 0.9871794871794872,
+        "precision": 0.9746835443037974,
+        "f1": 0.9808917197452229
+      }
+    },
+    "total_errors": 10
+  },
+  "dtp_rot": {
+    "top_misclassifications": [
+      {
+        "true": "Random",
+        "pred": "Near-Full",
+        "count": 5
+      },
+      {
+        "true": "Center",
+        "pred": "Normal",
+        "count": 1
+      },
+      {
+        "true": "Edge-Loc",
+        "pred": "Edge-Ring",
+        "count": 1
+      },
+      {
+        "true": "Edge-Loc",
+        "pred": "Scratch",
+        "count": 1
+      },
+      {
+        "true": "Local",
+        "pred": "Scratch",
+        "count": 1
+      },
+      {
+        "true": "Random",
+        "pred": "Scratch",
+        "count": 1
+      }
+    ],
+    "focus_classes": {
+      "Local": {
+        "support": 78,
+        "correct": 77,
+        "missed": 1,
+        "false_positives": 0,
+        "recall": 0.9871794871794872,
+        "precision": 1.0,
+        "f1": 0.9935483870967742
+      },
+      "Edge-Loc": {
+        "support": 78,
+        "correct": 76,
+        "missed": 2,
+        "false_positives": 0,
+        "recall": 0.9743589743589743,
+        "precision": 1.0,
+        "f1": 0.987012987012987
+      },
+      "Donut": {
+        "support": 78,
+        "correct": 78,
+        "missed": 0,
+        "false_positives": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "Scratch": {
+        "support": 78,
+        "correct": 78,
+        "missed": 0,
+        "false_positives": 3,
+        "recall": 1.0,
+        "precision": 0.9629629629629629,
+        "f1": 0.9811320754716981
+      }
+    },
+    "total_errors": 10
+  },
+  "ms_rot_se_focal": {
+    "top_misclassifications": [
+      {
+        "true": "Random",
+        "pred": "Near-Full",
+        "count": 3
+      },
+      {
+        "true": "Edge-Loc",
+        "pred": "Scratch",
+        "count": 1
+      },
+      {
+        "true": "Local",
+        "pred": "Scratch",
+        "count": 1
+      },
+      {
+        "true": "Scratch",
+        "pred": "Local",
+        "count": 1
+      }
+    ],
+    "focus_classes": {
+      "Local": {
+        "support": 78,
+        "correct": 77,
+        "missed": 1,
+        "false_positives": 1,
+        "recall": 0.9871794871794872,
+        "precision": 0.9871794871794872,
+        "f1": 0.9871794871794872
+      },
+      "Edge-Loc": {
+        "support": 78,
+        "correct": 77,
+        "missed": 1,
+        "false_positives": 0,
+        "recall": 0.9871794871794872,
+        "precision": 1.0,
+        "f1": 0.9935483870967742
+      },
+      "Donut": {
+        "support": 78,
+        "correct": 78,
+        "missed": 0,
+        "false_positives": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "Scratch": {
+        "support": 78,
+        "correct": 77,
+        "missed": 1,
+        "false_positives": 2,
+        "recall": 0.9871794871794872,
+        "precision": 0.9746835443037974,
+        "f1": 0.9808917197452229
+      }
+    },
+    "total_errors": 6
+  }
+}

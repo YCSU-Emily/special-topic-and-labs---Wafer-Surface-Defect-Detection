@@ -1,0 +1,19 @@
+exp,model,description,params,test_accuracy,f1_macro,worst_class_recall,worst_class,flops,latency_bs1_ms,latency_bs16_ms
+E0,baseline,原始 Baseline CNN,24169,0.9459,0.9449,0.7436,Local,274564224,0.1033,0.0205
+E1,hybrid,原始 CNN-Transformer Hybrid,626217,0.9886,0.9886,0.9744,Edge-Ring,1290313472,0.5573,0.0841
+E2,hybrid_rot,Hybrid + Rotation Aug,626217,0.9815,0.9814,0.9359,Scratch,1290313472,0.5596,0.0834
+E3,ms_se,Hybrid + Multi-Scale + SE,651193,0.9886,0.9886,0.9615,Random,1360969472,0.6621,0.0924
+E3b,ms_nose,Hybrid + Multi-Scale（無 SE，消融）,646953,0.9915,0.9915,0.9744,Local,1360961280,0.5996,0.0917
+E3c,ms_rot_se,Hybrid + Multi-Scale + SE + Rotation,651193,0.9886,0.9886,0.9615,Near-Full,1360969472,0.6509,0.0922
+E4,stn,STN Rotation-Equivariant CNN,892873,0.9416,0.9415,0.859,Edge-Loc,432171616,0.2699,0.0585
+E5,dtp_rot,Hybrid + Dynamic Token Pruning (learnable),634538,0.9858,0.9857,0.9231,Random,1293549824,0.6974,0.0941
+E6,hybrid_focal,Hybrid + Focal Loss (class-aware),626217,0.9858,0.9857,0.9359,Random,1290313472,0.5499,0.084
+E7,ms_rot_se_focal,Proposed: MS+SE+Rotation+Focal,651193,0.9915,0.9915,0.9615,Random,1360969472,0.6447,0.0924
+E5e,hybrid_focal_energy_tau0.7,training-free energy-adaptive pruning,,0.9815,0.9814,,,,,
+E5e,hybrid_focal_energy_tau0.8,training-free energy-adaptive pruning,,0.9858,0.9857,,,,,
+E5e,hybrid_focal_energy_tau0.9,training-free energy-adaptive pruning,,0.9858,0.9857,,,,,
+E5e,hybrid_focal_energy_tau0.95,training-free energy-adaptive pruning,,0.9858,0.9857,,,,,
+E5e,hybrid_focal_energy_tau0.99,training-free energy-adaptive pruning,,0.9858,0.9857,,,,,
+E5e,hybrid_focal_energy_tau1.01,training-free energy-adaptive pruning,,0.9858,0.9857,,,,,
+E5a,dtp_rot_adaptive,"learnable dynamic pruning, theta=1.000 (valid-calib)",,0.7236,0.6843,0.0641,,,,
+E5f,dtp_rot_fixed50,"fixed 50% top-k, same scorer (control)",,0.7607,0.7303,0.0769,,,,

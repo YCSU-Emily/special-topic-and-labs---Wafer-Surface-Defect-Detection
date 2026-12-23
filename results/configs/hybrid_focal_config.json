@@ -1,0 +1,32 @@
+{
+  "model_name": "hybrid_focal",
+  "model_type": "hybrid",
+  "channels": [
+    16,
+    32,
+    64
+  ],
+  "retention": 1.0,
+  "augment_rotation": false,
+  "rotation_degrees": null,
+  "epochs": 20,
+  "batch_size": 16,
+  "lr": 0.001,
+  "seed": 42,
+  "optimizer": "Adam",
+  "loss": "FocalLoss(gamma=2)",
+  "model_kwargs": {},
+  "input_resolution": [
+    224,
+    224
+  ],
+  "device": "cuda",
+  "timestamp": "2026-12-23 19:36:17 CST",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "num_parameters": 626217,
+  "best_epoch": 18,
+  "best_val_accuracy": 0.9928774928774928,
+  "checkpoint": "/home/emily/Wafer_Defect_Project/project/models/hybrid_focal_best.pth"
+}

@@ -1,0 +1,70 @@
+=== dtp v3.1 probe (8 epochs) start Wed 23 Dec 22:16:55 CST 2026 ===
+train=5607 steps/epoch=351 total_train_steps=2808
+
+===== dtp_v31_probe (seed 42, 8 ep) =====
+[dtp_v31_probe] epoch  1/8  train_loss=0.9979  val_acc=0.8134  (9.9s)
+Traceback (most recent call last):
+  File "/home/emily/Wafer_Defect_Project/project/phase2/src/train_dtp_v3.py", line 57, in <module>
+    main()
+  File "/home/emily/Wafer_Defect_Project/project/phase2/src/train_dtp_v3.py", line 49, in main
+    trainer_p2.run_training(
+  File "/home/emily/Wafer_Defect_Project/project/phase2/src/trainer_p2.py", line 127, in run_training
+    pred = model(x)
+           ^^^^^^^^
+  File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/emily/Wafer_Defect_Project/project/src/research_models.py", line 297, in forward
+    x = self._prune(x)
+        ^^^^^^^^^^^^^^
+  File "/home/emily/Wafer_Defect_Project/project/phase2/src/dtp_v31.py", line 81, in _prune
+    kth = torch.stack([srt[kk - 1] for kk in self.budget_choices],
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/emily/Wafer_Defect_Project/project/phase2/src/dtp_v31.py", line 81, in <listcomp>
+    kth = torch.stack([srt[kk - 1] for kk in self.budget_choices],
+                       ~~~^^^^^^^^
+IndexError: index 49 is out of bounds for dimension 0 with size 7
+=== dtp v3.1 probe done Wed 23 Dec 22:17:17 CST 2026 ===
+=== dtp v3.1 probe (8 epochs) start Wed 23 Dec 22:25:07 CST 2026 ===
+train=5607 steps/epoch=351 total_train_steps=2808
+
+===== dtp_v31_probe (seed 42, 8 ep) =====
+[dtp_v31_probe] epoch  1/8  train_loss=0.9979  val_acc=0.8134  (10.3s)
+[dtp_v31_probe] epoch  2/8  train_loss=0.2844  val_acc=0.8091  (10.1s)
+[dtp_v31_probe] epoch  3/8  train_loss=0.2409  val_acc=0.8604  (10.6s)
+[dtp_v31_probe] epoch  4/8  train_loss=0.2212  val_acc=0.8604  (9.5s)
+[dtp_v31_probe] epoch  5/8  train_loss=0.2437  val_acc=0.8604  (9.8s)
+[dtp_v31_probe] epoch  6/8  train_loss=0.2850  val_acc=0.7721  (9.7s)
+[dtp_v31_probe] epoch  7/8  train_loss=0.3937  val_acc=0.7293  (9.6s)
+[dtp_v31_probe] epoch  8/8  train_loss=0.3679  val_acc=0.9601  (9.8s)
+[dtp_v31_probe] done. best val_acc=0.9601 @ epoch 8  params=634686  -> /home/emily/Wafer_Defect_Project/project/phase2/models/dtp_v31_probe_best.pth
+=== dtp v3.1 probe done Wed 23 Dec 22:26:29 CST 2026 ===
+=== dtp v3.1 full training (20 epochs) start Wed 23 Dec 23:09:11 CST 2026 ===
+train=5607 steps/epoch=351 total_train_steps=7020
+
+===== dtp_v31 (seed 42, 20 ep) =====
+[dtp_v31] epoch  1/20  train_loss=0.9979  val_acc=0.8134  (11.6s)
+[dtp_v31] epoch  2/20  train_loss=0.2834  val_acc=0.7892  (10.7s)
+[dtp_v31] epoch  3/20  train_loss=0.2475  val_acc=0.8632  (12.1s)
+[dtp_v31] epoch  4/20  train_loss=0.1629  val_acc=0.8305  (11.7s)
+[dtp_v31] epoch  5/20  train_loss=0.1480  val_acc=0.8533  (11.9s)
+[dtp_v31] epoch  6/20  train_loss=0.1932  val_acc=0.8291  (12.4s)
+[dtp_v31] epoch  7/20  train_loss=0.1580  val_acc=0.9459  (12.1s)
+[dtp_v31] epoch  8/20  train_loss=0.1679  val_acc=0.8476  (11.2s)
+[dtp_v31] epoch  9/20  train_loss=0.1310  val_acc=0.9772  (10.8s)
+[dtp_v31] epoch 10/20  train_loss=0.1257  val_acc=0.9672  (10.7s)
+[dtp_v31] epoch 11/20  train_loss=0.1571  val_acc=0.9786  (9.8s)
+[dtp_v31] epoch 12/20  train_loss=0.0939  val_acc=0.9758  (10.4s)
+[dtp_v31] epoch 13/20  train_loss=0.0945  val_acc=0.9886  (10.7s)
+[dtp_v31] epoch 14/20  train_loss=0.0994  val_acc=0.9872  (11.3s)
+[dtp_v31] epoch 15/20  train_loss=0.0694  val_acc=0.9858  (10.5s)
+[dtp_v31] epoch 16/20  train_loss=0.0859  val_acc=0.9886  (10.7s)
+[dtp_v31] epoch 17/20  train_loss=0.1157  val_acc=0.9644  (10.7s)
+[dtp_v31] epoch 18/20  train_loss=0.0754  val_acc=0.9801  (10.5s)
+[dtp_v31] epoch 19/20  train_loss=0.0799  val_acc=0.9886  (10.6s)
+[dtp_v31] epoch 20/20  train_loss=0.0706  val_acc=0.9872  (10.7s)
+[dtp_v31] done. best val_acc=0.9886 @ epoch 13  params=634686  -> /home/emily/Wafer_Defect_Project/project/phase2/models/dtp_v31_best.pth
+=== dtp v3.1 full training done Wed 23 Dec 23:12:54 CST 2026 ===

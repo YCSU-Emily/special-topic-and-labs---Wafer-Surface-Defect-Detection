@@ -1,0 +1,35 @@
+{
+  "model_name": "dtp_rot",
+  "model_type": "dtp",
+  "channels": [
+    16,
+    32,
+    64
+  ],
+  "retention": 1.0,
+  "augment_rotation": true,
+  "rotation_degrees": 180,
+  "epochs": 20,
+  "batch_size": 16,
+  "lr": 0.001,
+  "seed": 42,
+  "optimizer": "Adam",
+  "loss": "CrossEntropyLoss",
+  "model_kwargs": {
+    "k_train_ratio": 0.5,
+    "min_keep": 25
+  },
+  "input_resolution": [
+    224,
+    224
+  ],
+  "device": "cuda",
+  "timestamp": "2026-12-23 19:38:30 CST",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "num_parameters": 634538,
+  "best_epoch": 8,
+  "best_val_accuracy": 0.5270655270655271,
+  "checkpoint": "/home/emily/Wafer_Defect_Project/project/models/dtp_rot_best.pth"
+}

@@ -1,0 +1,209 @@
+
+===== LOCO fold: hold out Center =====
+  [Center] epoch  1/20 val_acc=0.8910
+  [Center] epoch  2/20 val_acc=0.8013
+  [Center] epoch  3/20 val_acc=0.9167
+  [Center] epoch  4/20 val_acc=0.8734
+  [Center] epoch  5/20 val_acc=0.9519
+  [Center] epoch  6/20 val_acc=0.9696
+  [Center] epoch  7/20 val_acc=0.9696
+  [Center] epoch  8/20 val_acc=0.9728
+  [Center] epoch  9/20 val_acc=0.9728
+  [Center] epoch 10/20 val_acc=0.9391
+  [Center] epoch 11/20 val_acc=0.9904
+  [Center] epoch 12/20 val_acc=0.9728
+  [Center] epoch 13/20 val_acc=0.9487
+  [Center] epoch 14/20 val_acc=0.9583
+  [Center] epoch 15/20 val_acc=0.9712
+  [Center] epoch 16/20 val_acc=0.9712
+  [Center] epoch 17/20 val_acc=0.9888
+  [Center] epoch 18/20 val_acc=0.9615
+  [Center] epoch 19/20 val_acc=0.9696
+  [Center] epoch 20/20 val_acc=0.9824
+[fold] Center: AUROC msp=0.215 ent=0.223 en=0.047 (3.2 min)
+
+===== LOCO fold: hold out Donut =====
+  [Donut] epoch  1/20 val_acc=0.8686
+  [Donut] epoch  2/20 val_acc=0.9151
+  [Donut] epoch  3/20 val_acc=0.9503
+  [Donut] epoch  4/20 val_acc=0.9103
+  [Donut] epoch  5/20 val_acc=0.8830
+  [Donut] epoch  6/20 val_acc=0.9792
+  [Donut] epoch  7/20 val_acc=0.9744
+  [Donut] epoch  8/20 val_acc=0.9744
+  [Donut] epoch  9/20 val_acc=0.9199
+  [Donut] epoch 10/20 val_acc=0.9824
+  [Donut] epoch 11/20 val_acc=0.9744
+  [Donut] epoch 12/20 val_acc=0.9119
+  [Donut] epoch 13/20 val_acc=0.9808
+  [Donut] epoch 14/20 val_acc=0.9728
+  [Donut] epoch 15/20 val_acc=0.9551
+  [Donut] epoch 16/20 val_acc=0.9728
+  [Donut] epoch 17/20 val_acc=0.9808
+  [Donut] epoch 18/20 val_acc=0.9776
+  [Donut] epoch 19/20 val_acc=0.9808
+  [Donut] epoch 20/20 val_acc=0.9904
+[fold] Donut: AUROC msp=0.374 ent=0.381 en=0.271 (3.1 min)
+
+===== LOCO fold: hold out Edge-Loc =====
+  [Edge-Loc] epoch  1/20 val_acc=0.9375
+  [Edge-Loc] epoch  2/20 val_acc=0.9247
+  [Edge-Loc] epoch  3/20 val_acc=0.9712
+  [Edge-Loc] epoch  4/20 val_acc=0.9103
+  [Edge-Loc] epoch  5/20 val_acc=0.9792
+  [Edge-Loc] epoch  6/20 val_acc=0.9824
+  [Edge-Loc] epoch  7/20 val_acc=0.9696
+  [Edge-Loc] epoch  8/20 val_acc=0.9840
+  [Edge-Loc] epoch  9/20 val_acc=0.9663
+  [Edge-Loc] epoch 10/20 val_acc=0.9744
+  [Edge-Loc] epoch 11/20 val_acc=0.9968
+  [Edge-Loc] epoch 12/20 val_acc=0.9888
+  [Edge-Loc] epoch 13/20 val_acc=0.9904
+  [Edge-Loc] epoch 14/20 val_acc=0.9038
+  [Edge-Loc] epoch 15/20 val_acc=0.9679
+  [Edge-Loc] epoch 16/20 val_acc=0.9952
+  [Edge-Loc] epoch 17/20 val_acc=0.9776
+  [Edge-Loc] epoch 18/20 val_acc=0.9599
+  [Edge-Loc] epoch 19/20 val_acc=0.9904
+  [Edge-Loc] epoch 20/20 val_acc=0.9792
+[fold] Edge-Loc: AUROC msp=0.504 ent=0.536 en=0.384 (3.1 min)
+
+===== LOCO fold: hold out Edge-Ring =====
+  [Edge-Ring] epoch  1/20 val_acc=0.9279
+  [Edge-Ring] epoch  2/20 val_acc=0.9760
+  [Edge-Ring] epoch  3/20 val_acc=0.8910
+  [Edge-Ring] epoch  4/20 val_acc=0.9744
+  [Edge-Ring] epoch  5/20 val_acc=0.8702
+  [Edge-Ring] epoch  6/20 val_acc=0.9423
+  [Edge-Ring] epoch  7/20 val_acc=0.9535
+  [Edge-Ring] epoch  8/20 val_acc=0.9728
+  [Edge-Ring] epoch  9/20 val_acc=0.9792
+  [Edge-Ring] epoch 10/20 val_acc=0.9647
+  [Edge-Ring] epoch 11/20 val_acc=0.9663
+  [Edge-Ring] epoch 12/20 val_acc=0.9728
+  [Edge-Ring] epoch 13/20 val_acc=0.9631
+  [Edge-Ring] epoch 14/20 val_acc=0.9776
+  [Edge-Ring] epoch 15/20 val_acc=0.9760
+  [Edge-Ring] epoch 16/20 val_acc=0.9728
+  [Edge-Ring] epoch 17/20 val_acc=0.9119
+  [Edge-Ring] epoch 18/20 val_acc=0.9920
+  [Edge-Ring] epoch 19/20 val_acc=0.9872
+  [Edge-Ring] epoch 20/20 val_acc=0.9920
+[fold] Edge-Ring: AUROC msp=0.354 ent=0.415 en=0.667 (3.2 min)
+
+===== LOCO fold: hold out Local =====
+  [Local] epoch  1/20 val_acc=0.8958
+  [Local] epoch  2/20 val_acc=0.8942
+  [Local] epoch  3/20 val_acc=0.9231
+  [Local] epoch  4/20 val_acc=0.9263
+  [Local] epoch  5/20 val_acc=0.9760
+  [Local] epoch  6/20 val_acc=0.9615
+  [Local] epoch  7/20 val_acc=0.8942
+  [Local] epoch  8/20 val_acc=0.8846
+  [Local] epoch  9/20 val_acc=0.9631
+  [Local] epoch 10/20 val_acc=0.9760
+  [Local] epoch 11/20 val_acc=0.9744
+  [Local] epoch 12/20 val_acc=0.9808
+  [Local] epoch 13/20 val_acc=0.9583
+  [Local] epoch 14/20 val_acc=0.9920
+  [Local] epoch 15/20 val_acc=0.9647
+  [Local] epoch 16/20 val_acc=0.9728
+  [Local] epoch 17/20 val_acc=0.9808
+  [Local] epoch 18/20 val_acc=0.9856
+  [Local] epoch 19/20 val_acc=0.9776
+  [Local] epoch 20/20 val_acc=0.9888
+[fold] Local: AUROC msp=0.721 ent=0.705 en=0.827 (3.4 min)
+
+===== LOCO fold: hold out Near-Full =====
+  [Near-Full] epoch  1/20 val_acc=0.8221
+  [Near-Full] epoch  2/20 val_acc=0.8478
+  [Near-Full] epoch  3/20 val_acc=0.9455
+  [Near-Full] epoch  4/20 val_acc=0.9311
+  [Near-Full] epoch  5/20 val_acc=0.9631
+  [Near-Full] epoch  6/20 val_acc=0.9407
+  [Near-Full] epoch  7/20 val_acc=0.7804
+  [Near-Full] epoch  8/20 val_acc=0.9679
+  [Near-Full] epoch  9/20 val_acc=0.9663
+  [Near-Full] epoch 10/20 val_acc=0.9599
+  [Near-Full] epoch 11/20 val_acc=0.9583
+  [Near-Full] epoch 12/20 val_acc=0.9679
+  [Near-Full] epoch 13/20 val_acc=0.9359
+  [Near-Full] epoch 14/20 val_acc=0.9471
+  [Near-Full] epoch 15/20 val_acc=0.9728
+  [Near-Full] epoch 16/20 val_acc=0.9728
+  [Near-Full] epoch 17/20 val_acc=0.9679
+  [Near-Full] epoch 18/20 val_acc=0.9519
+  [Near-Full] epoch 19/20 val_acc=0.9856
+  [Near-Full] epoch 20/20 val_acc=0.9712
+[fold] Near-Full: AUROC msp=0.194 ent=0.182 en=0.559 (3.4 min)
+
+===== LOCO fold: hold out Normal =====
+  [Normal] epoch  1/20 val_acc=0.8349
+  [Normal] epoch  2/20 val_acc=0.8269
+  [Normal] epoch  3/20 val_acc=0.9647
+  [Normal] epoch  4/20 val_acc=0.7564
+  [Normal] epoch  5/20 val_acc=0.9631
+  [Normal] epoch  6/20 val_acc=0.9728
+  [Normal] epoch  7/20 val_acc=0.9840
+  [Normal] epoch  8/20 val_acc=0.9744
+  [Normal] epoch  9/20 val_acc=0.9856
+  [Normal] epoch 10/20 val_acc=0.9728
+  [Normal] epoch 11/20 val_acc=0.9471
+  [Normal] epoch 12/20 val_acc=0.9888
+  [Normal] epoch 13/20 val_acc=0.9872
+  [Normal] epoch 14/20 val_acc=0.9744
+  [Normal] epoch 15/20 val_acc=0.9808
+  [Normal] epoch 16/20 val_acc=0.9712
+  [Normal] epoch 17/20 val_acc=0.9728
+  [Normal] epoch 18/20 val_acc=0.9808
+  [Normal] epoch 19/20 val_acc=0.9904
+  [Normal] epoch 20/20 val_acc=0.9872
+[fold] Normal: AUROC msp=0.984 ent=0.991 en=0.773 (3.3 min)
+
+===== LOCO fold: hold out Random =====
+  [Random] epoch  1/20 val_acc=0.8413
+  [Random] epoch  2/20 val_acc=0.9343
+  [Random] epoch  3/20 val_acc=0.9760
+  [Random] epoch  4/20 val_acc=0.9840
+  [Random] epoch  5/20 val_acc=0.9808
+  [Random] epoch  6/20 val_acc=0.9151
+  [Random] epoch  7/20 val_acc=0.9840
+  [Random] epoch  8/20 val_acc=0.8558
+  [Random] epoch  9/20 val_acc=0.9583
+  [Random] epoch 10/20 val_acc=0.9856
+  [Random] epoch 11/20 val_acc=0.9856
+  [Random] epoch 12/20 val_acc=0.9904
+  [Random] epoch 13/20 val_acc=0.9856
+  [Random] epoch 14/20 val_acc=0.9824
+  [Random] epoch 15/20 val_acc=0.9904
+  [Random] epoch 16/20 val_acc=0.9824
+  [Random] epoch 17/20 val_acc=0.9840
+  [Random] epoch 18/20 val_acc=0.9551
+  [Random] epoch 19/20 val_acc=0.9792
+  [Random] epoch 20/20 val_acc=0.9679
+[fold] Random: AUROC msp=0.771 ent=0.809 en=0.911 (3.3 min)
+
+===== LOCO fold: hold out Scratch =====
+  [Scratch] epoch  1/20 val_acc=0.9054
+  [Scratch] epoch  2/20 val_acc=0.9087
+  [Scratch] epoch  3/20 val_acc=0.9663
+  [Scratch] epoch  4/20 val_acc=0.8590
+  [Scratch] epoch  5/20 val_acc=0.9679
+  [Scratch] epoch  6/20 val_acc=0.9343
+  [Scratch] epoch  7/20 val_acc=0.9696
+  [Scratch] epoch  8/20 val_acc=0.9888
+  [Scratch] epoch  9/20 val_acc=0.9888
+  [Scratch] epoch 10/20 val_acc=0.9583
+  [Scratch] epoch 11/20 val_acc=0.8413
+  [Scratch] epoch 12/20 val_acc=0.9679
+  [Scratch] epoch 13/20 val_acc=0.9904
+  [Scratch] epoch 14/20 val_acc=0.9631
+  [Scratch] epoch 15/20 val_acc=0.9744
+  [Scratch] epoch 16/20 val_acc=0.9888
+  [Scratch] epoch 17/20 val_acc=0.9631
+  [Scratch] epoch 18/20 val_acc=0.9840
+  [Scratch] epoch 19/20 val_acc=0.9776
+  [Scratch] epoch 20/20 val_acc=0.9824
+[fold] Scratch: AUROC msp=0.944 ent=0.943 en=0.935 (3.4 min)
+
+LOCO done: {"auroc_maxprob": 0.5623, "auroc_entropy": 0.5761, "auroc_energy": 0.5971} {"fpr95_maxprob": 0.7195, "fpr95_entropy": 0.7265, "fpr95_energy": 0.6893}

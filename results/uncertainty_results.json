@@ -1,0 +1,79 @@
+{
+  "stn": {
+    "temperature": 0.9,
+    "accuracy": 0.9416,
+    "ece_before_scaling": 0.0236,
+    "ece_after_scaling": 0.0263,
+    "ood_auroc_maxprob": 0.5967,
+    "ood_auroc_negentropy": 0.4009,
+    "mc_dropout_mean_acc": null,
+    "mc_dropout_mean_conf": null,
+    "n_ood": 240
+  },
+  "ms_se": {
+    "temperature": 0.8,
+    "accuracy": 0.9886,
+    "ece_before_scaling": 0.0063,
+    "ece_after_scaling": 0.0074,
+    "ood_auroc_maxprob": 0.9686,
+    "ood_auroc_negentropy": 0.031,
+    "mc_dropout_mean_acc": 0.9882,
+    "mc_dropout_mean_conf": -0.0401,
+    "n_ood": 240
+  },
+  "ms_nose": {
+    "temperature": 1.1,
+    "accuracy": 0.9915,
+    "ece_before_scaling": 0.0054,
+    "ece_after_scaling": 0.0078,
+    "ood_auroc_maxprob": 0.8482,
+    "ood_auroc_negentropy": 0.1513,
+    "mc_dropout_mean_acc": 0.9894,
+    "mc_dropout_mean_conf": -0.0517,
+    "n_ood": 240
+  },
+  "ms_rot_se": {
+    "temperature": 0.9,
+    "accuracy": 0.9886,
+    "ece_before_scaling": 0.0095,
+    "ece_after_scaling": 0.0067,
+    "ood_auroc_maxprob": 0.9601,
+    "ood_auroc_negentropy": 0.0373,
+    "mc_dropout_mean_acc": 0.9887,
+    "mc_dropout_mean_conf": -0.0697,
+    "n_ood": 240
+  },
+  "hybrid_focal": {
+    "temperature": 0.2,
+    "accuracy": 0.9858,
+    "ece_before_scaling": 0.0576,
+    "ece_after_scaling": 0.0139,
+    "ood_auroc_maxprob": 0.9394,
+    "ood_auroc_negentropy": 0.0605,
+    "mc_dropout_mean_acc": 0.986,
+    "mc_dropout_mean_conf": -0.2842,
+    "n_ood": 240
+  },
+  "dtp_rot": {
+    "temperature": 1.0,
+    "accuracy": 0.9858,
+    "ece_before_scaling": 0.0097,
+    "ece_after_scaling": 0.0097,
+    "ood_auroc_maxprob": 0.9852,
+    "ood_auroc_negentropy": 0.0144,
+    "mc_dropout_mean_acc": 0.986,
+    "mc_dropout_mean_conf": -0.0551,
+    "n_ood": 240
+  },
+  "ms_rot_se_focal": {
+    "temperature": 0.4,
+    "accuracy": 0.9915,
+    "ece_before_scaling": 0.0895,
+    "ece_after_scaling": 0.0114,
+    "ood_auroc_maxprob": 0.8173,
+    "ood_auroc_negentropy": 0.1804,
+    "mc_dropout_mean_acc": 0.9895,
+    "mc_dropout_mean_conf": -0.3523,
+    "n_ood": 240
+  }
+}

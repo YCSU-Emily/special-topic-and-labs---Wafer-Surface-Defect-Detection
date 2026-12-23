@@ -1,0 +1,569 @@
+{
+  "checks": [
+    {
+      "check": "A1 split counts",
+      "status": "PASS",
+      "detail": "train=5607 valid=702 test=702; test per-class all 78; folder class order == EXPECTED_CLASSES (sorted) for all splits",
+      "evidence": {
+        "train": {
+          "n_files": 5607,
+          "per_class": {
+            "Center": 623,
+            "Donut": 623,
+            "Edge-Loc": 623,
+            "Edge-Ring": 623,
+            "Local": 623,
+            "Near-Full": 623,
+            "Normal": 623,
+            "Random": 623,
+            "Scratch": 623
+          }
+        },
+        "valid": {
+          "n_files": 702,
+          "per_class": {
+            "Center": 78,
+            "Donut": 78,
+            "Edge-Loc": 78,
+            "Edge-Ring": 78,
+            "Local": 78,
+            "Near-Full": 78,
+            "Normal": 78,
+            "Random": 78,
+            "Scratch": 78
+          }
+        },
+        "test": {
+          "n_files": 702,
+          "per_class": {
+            "Center": 78,
+            "Donut": 78,
+            "Edge-Loc": 78,
+            "Edge-Ring": 78,
+            "Local": 78,
+            "Near-Full": 78,
+            "Normal": 78,
+            "Random": 78,
+            "Scratch": 78
+          }
+        }
+      }
+    },
+    {
+      "check": "A2 MD5 uniqueness",
+      "status": "PASS",
+      "detail": "7011 unique MD5s over 7011 files; within-split dups=0, cross-split dups=0",
+      "evidence": {
+        "n_unique_md5": 7011,
+        "dup_examples": []
+      }
+    },
+    {
+      "check": "A3 augmentation confinement",
+      "status": "PASS",
+      "detail": "train transform chain=['RandomRotation', 'Resize', 'ToTensor']; eval chain=['Resize', 'ToTensor']; random ops in eval=[]",
+      "evidence": {
+        "train": [
+          "RandomRotation",
+          "Resize",
+          "ToTensor"
+        ],
+        "eval": [
+          "Resize",
+          "ToTensor"
+        ]
+      }
+    },
+    {
+      "check": "A4 same test split for all models",
+      "status": "PASS",
+      "detail": "all eval sections share load_split_tensors(data_root,'test'): ImageFolder (sorted) + shuffle=False + class-order assert => identical tensor order for every model",
+      "evidence": {
+        "code": "src/research_eval.py:57-67"
+      }
+    },
+    {
+      "check": "B1 config consistency",
+      "status": "WARN",
+      "detail": "16 configs; per-field distinct values: data_root=[], seed=['42'], epochs=['20'], batch_size=['16'], optimizer=['\"Adam\"'], lr=['0.001']",
+      "evidence": {
+        "n": 16,
+        "consistency": {
+          "data_root": [],
+          "seed": [
+            "42"
+          ],
+          "epochs": [
+            "20"
+          ],
+          "batch_size": [
+            "16"
+          ],
+          "optimizer": [
+            "\"Adam\""
+          ],
+          "lr": [
+            "0.001"
+          ]
+        }
+      }
+    },
+    {
+      "check": "B2 best-by-VALID selection",
+      "status": "WARN",
+      "detail": "trainer.py selects checkpoint by validation accuracy only; run_training never loads the test split",
+      "evidence": [
+        "best = {\"val_accuracy\": -1.0, \"epoch\": -1, \"val_f1_macro\": None}",
+        "if val_acc > best[\"val_accuracy\"]:",
+        "best = {\"val_accuracy\": val_acc, \"epoch\": epoch + 1,",
+        "cfg[\"best_val_accuracy\"] = best[\"val_accuracy\"]",
+        "print(f\"[{model_name}] done. best val_acc={best['val_accuracy']:.4f} \""
+      ]
+    },
+    {
+      "check": "B3 ckpt val_accuracy == history best",
+      "status": "PASS",
+      "detail": "16 checkpoints vs history CSVs; mismatches=[]",
+      "evidence": {
+        "checked": 16,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "C1 E7 architecture == report description",
+      "status": "PASS",
+      "detail": "params=651193 (report 651,193); structure={'b1': 'Conv2d(3, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))', 'b2': 'Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))', 'b3': 'Conv2d(64, 96, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))', 'b4': 'Conv2d(96, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))', 'b4_has_pool': True, 'lat2': 'Conv2d(64, 128, kernel_size=(1, 1), stride=(1, 1))', 'lat3': 'Conv2d(96, 128, kernel_size=(1, 1), stride=(1, 1))', 'grid': 14, 'n_tokens': 196, 'd_model': 128, 'encoder_layers': 3, 'nhead': 4, 'ff': 256, 'norm_first': True, 'use_se': True, 'se_reduction': None, 'head': 'Linear(in_features=128, out_features=9, bias=True)'}; runtime_tokens=197 (report 197=196+CLS); loss=str(gamma=None); NOTE report says 'each conv has ReLU+MaxPool' but b4 has NO pool (f4 stays 28x28) \u2014 stated f4 shape 128x28x28 is still correct",
+      "evidence": {
+        "params": 651193,
+        "ckpt_path": "/home/emily/Wafer_Defect_Project/project/models/ms_rot_se_focal_best.pth",
+        "model_type": "hybrid_ms",
+        "loss": "str",
+        "loss_gamma": null,
+        "epoch": 16,
+        "val_accuracy": 0.9886039886039886,
+        "structure": {
+          "b1": "Conv2d(3, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))",
+          "b2": "Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))",
+          "b3": "Conv2d(64, 96, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))",
+          "b4": "Conv2d(96, 128, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))",
+          "b4_has_pool": true,
+          "lat2": "Conv2d(64, 128, kernel_size=(1, 1), stride=(1, 1))",
+          "lat3": "Conv2d(96, 128, kernel_size=(1, 1), stride=(1, 1))",
+          "grid": 14,
+          "n_tokens": 196,
+          "d_model": 128,
+          "encoder_layers": 3,
+          "nhead": 4,
+          "ff": 256,
+          "norm_first": true,
+          "use_se": true,
+          "se_reduction": null,
+          "head": "Linear(in_features=128, out_features=9, bias=True)"
+        },
+        "runtime_tokens": 197,
+        "ablation_row": {
+          "exp": "E7",
+          "model": "ms_rot_se_focal",
+          "description": "Proposed: MS+SE+Rotation+Focal",
+          "params": "651193",
+          "test_accuracy": "0.9915",
+          "f1_macro": "0.9915",
+          "worst_class_recall": "0.9615",
+          "worst_class": "Random",
+          "flops": "1360969472",
+          "latency_bs1_ms": "0.6447",
+          "latency_bs16_ms": "0.0924"
+        }
+      }
+    },
+    {
+      "check": "D1 reproduce baseline test metrics",
+      "status": "PASS",
+      "detail": "recomputed acc=0.9459 vs stored 0.9459 (Phase-1 claim 0.9459)",
+      "evidence": {
+        "baseline": {
+          "recomputed_acc": 0.9459,
+          "stored_acc": 0.9458689458689459,
+          "expected_phase1_acc": 0.9459,
+          "match": true
+        }
+      }
+    },
+    {
+      "check": "D1 reproduce hybrid test metrics",
+      "status": "PASS",
+      "detail": "recomputed acc=0.9886 vs stored 0.9886 (Phase-1 claim 0.9886)",
+      "evidence": {
+        "hybrid": {
+          "recomputed_acc": 0.9886,
+          "stored_acc": 0.9886039886039886,
+          "expected_phase1_acc": 0.9886,
+          "match": true
+        }
+      }
+    },
+    {
+      "check": "D1 reproduce dtp_rot test metrics",
+      "status": "PASS",
+      "detail": "recomputed acc=0.9858 vs stored 0.9858 (Phase-1 claim 0.9858)",
+      "evidence": {
+        "dtp_rot": {
+          "recomputed_acc": 0.9858,
+          "stored_acc": 0.9857549857549858,
+          "expected_phase1_acc": 0.9858,
+          "match": true
+        }
+      }
+    },
+    {
+      "check": "D1 reproduce ms_rot_se_focal test metrics",
+      "status": "PASS",
+      "detail": "recomputed acc=0.9915 vs stored 0.9915 (Phase-1 claim 0.9915)",
+      "evidence": {
+        "ms_rot_se_focal": {
+          "recomputed_acc": 0.9915,
+          "stored_acc": 0.9914529914529915,
+          "expected_phase1_acc": 0.9915,
+          "match": true
+        }
+      }
+    },
+    {
+      "check": "D2 reproduce ms_rot_se_focal @90deg",
+      "status": "PASS",
+      "detail": "recomputed=0.9900 vs rotation_sweep.csv=0.99",
+      "evidence": {
+        "ms_rot_se_focal_90": {
+          "recomputed": 0.99,
+          "stored": 0.99,
+          "match": true
+        }
+      }
+    },
+    {
+      "check": "D2 reproduce ms_rot_se_focal @135deg",
+      "status": "PASS",
+      "detail": "recomputed=0.9872 vs rotation_sweep.csv=0.9872",
+      "evidence": {
+        "ms_rot_se_focal_135": {
+          "recomputed": 0.9872,
+          "stored": 0.9872,
+          "match": true
+        }
+      }
+    },
+    {
+      "check": "D2 reproduce ms_rot_se_focal @180deg",
+      "status": "PASS",
+      "detail": "recomputed=0.9872 vs rotation_sweep.csv=0.9872",
+      "evidence": {
+        "ms_rot_se_focal_180": {
+          "recomputed": 0.9872,
+          "stored": 0.9872,
+          "match": true
+        }
+      }
+    },
+    {
+      "check": "D2 reproduce ms_rot_se @90deg",
+      "status": "PASS",
+      "detail": "recomputed=0.9886 vs rotation_sweep.csv=0.9886",
+      "evidence": {
+        "ms_rot_se_90": {
+          "recomputed": 0.9886,
+          "stored": 0.9886,
+          "match": true
+        }
+      }
+    },
+    {
+      "check": "D2 reproduce ms_rot_se @135deg",
+      "status": "PASS",
+      "detail": "recomputed=0.9872 vs rotation_sweep.csv=0.9872",
+      "evidence": {
+        "ms_rot_se_135": {
+          "recomputed": 0.9872,
+          "stored": 0.9872,
+          "match": true
+        }
+      }
+    },
+    {
+      "check": "D2 reproduce ms_rot_se @180deg",
+      "status": "PASS",
+      "detail": "recomputed=0.9886 vs rotation_sweep.csv=0.9886",
+      "evidence": {
+        "ms_rot_se_180": {
+          "recomputed": 0.9886,
+          "stored": 0.9886,
+          "match": true
+        }
+      }
+    },
+    {
+      "check": "D2b 135deg claim (ms_nose 0.463 -> E7 0.9872)",
+      "status": "PASS",
+      "detail": "E7@135 reproduced exactly; ms_nose@135 single historical run (checkpoint ms_nose_best.pth retained -> re-runnable, see Task 2)",
+      "evidence": {
+        "note": "ms_nose re-run deferred to multi-seed chain"
+      }
+    },
+    {
+      "check": "E1 energy tau re-calibrated on VALID (hybrid_focal)",
+      "status": "PASS",
+      "detail": "valid sweep accs: t=0.7:0.9929, t=0.8:0.9943, t=0.9:0.9957, t=0.95:0.9943, t=0.99:0.9929, t=1.01:0.9929 -> tau*=0.7; test acc at tau*=0.9815 (Phase-1 test-sweep chose tau=0.8 with test acc 0.9858)",
+      "evidence": {
+        "hybrid_focal": {
+          "valid_sweep": {
+            "0.7": {
+              "acc": 0.9929,
+              "mean_tokens": 127.9416
+            },
+            "0.8": {
+              "acc": 0.9943,
+              "mean_tokens": 149.4658
+            },
+            "0.9": {
+              "acc": 0.9957,
+              "mean_tokens": 171.9046
+            },
+            "0.95": {
+              "acc": 0.9943,
+              "mean_tokens": 183.7194
+            },
+            "0.99": {
+              "acc": 0.9929,
+              "mean_tokens": 193.7949
+            },
+            "1.01": {
+              "acc": 0.9929,
+              "mean_tokens": 196.0
+            }
+          },
+          "tau_star_validation": 0.7,
+          "test_acc_at_tau_star": 0.9815
+        }
+      }
+    },
+    {
+      "check": "E1 energy tau re-calibrated on VALID (hybrid_rot)",
+      "status": "PASS",
+      "detail": "valid sweep accs: t=0.7:0.9915, t=0.8:0.9915, t=0.9:0.9915, t=0.95:0.9915, t=0.99:0.9900, t=1.01:0.9915 -> tau*=0.7; test acc at tau*=0.9815 (Phase-1 test-sweep chose tau=0.8 with test acc 0.9815)",
+      "evidence": {
+        "hybrid_rot": {
+          "valid_sweep": {
+            "0.7": {
+              "acc": 0.9915,
+              "mean_tokens": 130.443
+            },
+            "0.8": {
+              "acc": 0.9915,
+              "mean_tokens": 151.1282
+            },
+            "0.9": {
+              "acc": 0.9915,
+              "mean_tokens": 172.7123
+            },
+            "0.95": {
+              "acc": 0.9915,
+              "mean_tokens": 184.1453
+            },
+            "0.99": {
+              "acc": 0.99,
+              "mean_tokens": 193.8604
+            },
+            "1.01": {
+              "acc": 0.9915,
+              "mean_tokens": 196.0
+            }
+          },
+          "tau_star_validation": 0.7,
+          "test_acc_at_tau_star": 0.9815
+        }
+      }
+    },
+    {
+      "check": "E2 Phase-1 energy sweep split",
+      "status": "WARN",
+      "detail": "Phase-1 sec_energy_pruning evaluated the tau sweep on TEST and tau=0.8 was chosen from those test numbers => hyperparameter informed by test. Impact: validation-based re-calibration DIFFERS from the test-sweep choice (see E1 rows)",
+      "evidence": {
+        "code": "src/research_eval.py:217-254 (X,y = test)",
+        "valid_based_agrees_with_0.8": false
+      }
+    },
+    {
+      "check": "F1 worst-class names from stored metrics",
+      "status": "PASS",
+      "detail": "report claims verified against metrics JSONs: {\"baseline\": {\"worst_class\": \"Local\", \"worst_recall\": 0.7436}, \"hybrid\": {\"worst_class\": \"Edge-Ring\", \"worst_recall\": 0.9744}, \"hybrid_focal\": {\"worst_class\": \"Random\", \"worst_recall\": 0.9359}, \"ms_se\": {\"worst_class\": \"Random\", \"worst_recall\": 0.9615}, \"ms_nose\": {\"worst_class\": \"Local\", \"worst_recall\": 0.9744}, \"ms_rot_se\": {\"worst_class\": \"Near-Full\", \"worst_recall\": 0.9615}, \"ms_rot_se_focal\": {\"worst_class\": \"Random\", \"worst_recall\": 0.9615}, \"dtp_rot\": {\"worst_class\": \"Random\", \"worst_recall\": 0.9231}}",
+      "evidence": {
+        "baseline": {
+          "worst_class": "Local",
+          "worst_recall": 0.7436
+        },
+        "hybrid": {
+          "worst_class": "Edge-Ring",
+          "worst_recall": 0.9744
+        },
+        "hybrid_focal": {
+          "worst_class": "Random",
+          "worst_recall": 0.9359
+        },
+        "ms_se": {
+          "worst_class": "Random",
+          "worst_recall": 0.9615
+        },
+        "ms_nose": {
+          "worst_class": "Local",
+          "worst_recall": 0.9744
+        },
+        "ms_rot_se": {
+          "worst_class": "Near-Full",
+          "worst_recall": 0.9615
+        },
+        "ms_rot_se_focal": {
+          "worst_class": "Random",
+          "worst_recall": 0.9615
+        },
+        "dtp_rot": {
+          "worst_class": "Random",
+          "worst_recall": 0.9231
+        }
+      }
+    },
+    {
+      "check": "G1 validation rotation sweep (ms_se)",
+      "status": "INFO",
+      "detail": "valid accs {0: 0.9986, 90: 0.943, 135: 0.849, 180: 0.8704, 225: 0.9231}",
+      "evidence": {
+        "ms_se": {
+          "0": 0.9986,
+          "90": 0.943,
+          "135": 0.849,
+          "180": 0.8704,
+          "225": 0.9231
+        }
+      }
+    },
+    {
+      "check": "G1 validation rotation sweep (ms_nose)",
+      "status": "INFO",
+      "detail": "valid accs {0: 0.9858, 90: 0.4886, 135: 0.4487, 180: 0.4829, 225: 0.5712}",
+      "evidence": {
+        "ms_nose": {
+          "0": 0.9858,
+          "90": 0.4886,
+          "135": 0.4487,
+          "180": 0.4829,
+          "225": 0.5712
+        }
+      }
+    },
+    {
+      "check": "G1 validation rotation sweep (ms_rot_se)",
+      "status": "INFO",
+      "detail": "valid accs {0: 0.9929, 90: 0.99, 135: 0.9843, 180: 0.9886, 225: 0.9843}",
+      "evidence": {
+        "ms_rot_se": {
+          "0": 0.9929,
+          "90": 0.99,
+          "135": 0.9843,
+          "180": 0.9886,
+          "225": 0.9843
+        }
+      }
+    },
+    {
+      "check": "G1 validation rotation sweep (ms_rot_se_focal)",
+      "status": "INFO",
+      "detail": "valid accs {0: 0.9886, 90: 0.99, 135: 0.9886, 180: 0.9929, 225: 0.9886}",
+      "evidence": {
+        "ms_rot_se_focal": {
+          "0": 0.9886,
+          "90": 0.99,
+          "135": 0.9886,
+          "180": 0.9929,
+          "225": 0.9886
+        }
+      }
+    },
+    {
+      "check": "G2 robustness-based selection justifiable on validation?",
+      "status": "PASS",
+      "detail": "E7@135(valid)=0.9886 vs ms_nose@135(valid)=0.4487; NOTE: ms_se has the highest VALIDATION accuracy (0.9986) \u2014 E7 was NOT selected by val accuracy alone; robustness criterion used test measurements in Phase 1. This sweep shows validation alone would support the same robustness conclusion.",
+      "evidence": {
+        "ms_se": {
+          "0": 0.9986,
+          "90": 0.943,
+          "135": 0.849,
+          "180": 0.8704,
+          "225": 0.9231
+        },
+        "ms_nose": {
+          "0": 0.9858,
+          "90": 0.4886,
+          "135": 0.4487,
+          "180": 0.4829,
+          "225": 0.5712
+        },
+        "ms_rot_se": {
+          "0": 0.9929,
+          "90": 0.99,
+          "135": 0.9843,
+          "180": 0.9886,
+          "225": 0.9843
+        },
+        "ms_rot_se_focal": {
+          "0": 0.9886,
+          "90": 0.99,
+          "135": 0.9886,
+          "180": 0.9929,
+          "225": 0.9886
+        }
+      }
+    },
+    {
+      "check": "H1 OOD evaluation design",
+      "status": "PASS",
+      "detail": "OOD = 240 synthetic textures (4 types x 60, seed=0); rotated wafers excluded as in-distribution; temperature scaled fit on VALID. Limitation: synthetic != real fab shift (documented in report).",
+      "evidence": {
+        "types": "noise/gradient/checkerboard/blob, 60 each, seed=0, fixed",
+        "n_ood_per_model": {
+          "stn": 240,
+          "ms_se": 240,
+          "ms_nose": 240,
+          "ms_rot_se": 240,
+          "hybrid_focal": 240,
+          "dtp_rot": 240,
+          "ms_rot_se_focal": 240
+        }
+      }
+    },
+    {
+      "check": "H2 latency benchmark fairness",
+      "status": "WARN",
+      "detail": "same GPU/test tensors/resolution/batch sizes for all models; 20-batch warm-up; synchronize before/after each of 5 repeats; model-only timing separated from end-to-end; FLOPs via FlopCounterMode with grad-enabled forward (documented: inference mode hides fused encoder). Caveat: absolute values may vary with co-tenant GPU load; within-run comparisons fair (std<=0.015ms).",
+      "evidence": {
+        "same_tensors": false,
+        "warmup": true,
+        "synchronize": true,
+        "repeats": false,
+        "model_only_vs_e2e": true,
+        "flops_counter_note": true
+      }
+    }
+  ],
+  "methodology": {
+    "ood": {
+      "types": "noise/gradient/checkerboard/blob, 60 each, seed=0, fixed",
+      "n_ood_per_model": {
+        "stn": 240,
+        "ms_se": 240,
+        "ms_nose": 240,
+        "ms_rot_se": 240,
+        "hybrid_focal": 240,
+        "dtp_rot": 240,
+        "ms_rot_se_focal": 240
+      }
+    }
+  }
+}

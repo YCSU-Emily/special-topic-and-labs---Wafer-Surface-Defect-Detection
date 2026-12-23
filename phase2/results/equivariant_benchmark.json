@@ -1,0 +1,80 @@
+{
+  "angles": [
+    0,
+    15,
+    30,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+  ],
+  "device": "NVIDIA GeForce RTX 5090",
+  "methodology": "Phase-1 benchmark_gpu.py protocol (warm-up 20 batches, synchronize, 5 repeats, model-only; FlopCounterMode grad-enabled forward)",
+  "results": [
+    {
+      "model": "c2_hybrid",
+      "params": 594569,
+      "flops": 767970432,
+      "invariance_max_dlogit": {
+        "180": 2.86102294921875e-06
+      },
+      "batch1_latency_ms_per_image": 0.8133,
+      "batch1_latency_std_ms": 0.006,
+      "batch1_throughput_img_s": 1229.6,
+      "batch16_latency_ms_per_image": 0.0586,
+      "batch16_latency_std_ms": 0.0005,
+      "batch16_throughput_img_s": 17064.8
+    },
+    {
+      "model": "c4_hybrid",
+      "params": 752105,
+      "flops": 2382181632,
+      "invariance_max_dlogit": {
+        "90": 1.9073486328125e-06,
+        "180": 1.9073486328125e-06,
+        "270": 1.9073486328125e-06
+      },
+      "batch1_latency_ms_per_image": 0.8117,
+      "batch1_latency_std_ms": 0.0048,
+      "batch1_throughput_img_s": 1232.0,
+      "batch16_latency_ms_per_image": 0.0884,
+      "batch16_latency_std_ms": 0.0003,
+      "batch16_throughput_img_s": 11312.2
+    },
+    {
+      "model": "c4_hybrid_ws",
+      "params": 515801,
+      "flops": 2382181632,
+      "invariance_max_dlogit": {
+        "90": 1.9073486328125e-06,
+        "180": 1.9073486328125e-06,
+        "270": 1.9073486328125e-06
+      },
+      "batch1_latency_ms_per_image": 1.0295,
+      "batch1_latency_std_ms": 0.095,
+      "batch1_throughput_img_s": 971.3,
+      "batch16_latency_ms_per_image": 0.0901,
+      "batch16_latency_std_ms": 0.0024,
+      "batch16_throughput_img_s": 11098.8
+    },
+    {
+      "model": "c4_plain",
+      "params": 316361,
+      "flops": 2152283328,
+      "invariance_max_dlogit": {
+        "90": 3.814697265625e-06,
+        "180": 3.814697265625e-06,
+        "270": 3.814697265625e-06
+      },
+      "batch1_latency_ms_per_image": 0.3318,
+      "batch1_latency_std_ms": 0.0034,
+      "batch1_throughput_img_s": 3013.9,
+      "batch16_latency_ms_per_image": 0.0623,
+      "batch16_latency_std_ms": 0.0003,
+      "batch16_throughput_img_s": 16051.4
+    }
+  ]
+}

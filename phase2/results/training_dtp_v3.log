@@ -1,0 +1,49 @@
+=== dtp v3 training start Wed 23 Dec 22:07:05 CST 2026 ===
+train=5607 steps/epoch=351 total_train_steps=7020
+
+===== dtp_v3 (seed 42) =====
+[dtp_v3] epoch  1/20  train_loss=0.8326  val_acc=0.8704  (21.9s)
+[dtp_v3] epoch  2/20  train_loss=0.2891  val_acc=0.7635  (20.0s)
+[dtp_v3] epoch  3/20  train_loss=0.2376  val_acc=0.8291  (19.5s)
+[dtp_v3] epoch  4/20  train_loss=0.1739  val_acc=0.8832  (19.8s)
+[dtp_v3] epoch  5/20  train_loss=0.1668  val_acc=0.8860  (19.8s)
+[dtp_v3] epoch  6/20  train_loss=1.9541  val_acc=0.3419  (20.7s)
+[dtp_v3] epoch  7/20  train_loss=1.5657  val_acc=0.3034  (20.7s)
+[dtp_v3] epoch  8/20  train_loss=1.7691  val_acc=0.3718  (11.4s)
+[dtp_v3] epoch  9/20  train_loss=1.2612  val_acc=0.4815  (9.5s)
+[dtp_v3] epoch 10/20  train_loss=1.0381  val_acc=0.4359  (10.1s)
+[dtp_v3] epoch 11/20  train_loss=0.8269  val_acc=0.5741  (9.6s)
+[dtp_v3] epoch 12/20  train_loss=0.7067  val_acc=0.5584  (9.8s)
+[dtp_v3] epoch 13/20  train_loss=1.0726  val_acc=0.3276  (9.8s)
+[dtp_v3] epoch 14/20  train_loss=0.8346  val_acc=0.6923  (10.3s)
+[dtp_v3] epoch 15/20  train_loss=0.7835  val_acc=0.6125  (10.6s)
+[dtp_v3] epoch 16/20  train_loss=0.7407  val_acc=0.5783  (10.2s)
+[dtp_v3] epoch 17/20  train_loss=0.8003  val_acc=0.6681  (10.6s)
+[dtp_v3] epoch 18/20  train_loss=2.1135  val_acc=0.1140  (10.5s)
+[dtp_v3] epoch 19/20  train_loss=1.5301  val_acc=0.3091  (9.7s)
+[dtp_v3] epoch 20/20  train_loss=1.2534  val_acc=0.4829  (9.7s)
+[dtp_v3] done. best val_acc=0.8860 @ epoch 5  params=634686  -> /home/emily/Wafer_Defect_Project/project/phase2/models/dtp_v3_best.pth
+
+===== dtp_v3_gumbel (seed 42) =====
+[dtp_v3_gumbel] epoch  1/20  train_loss=0.8326  val_acc=0.8704  (9.2s)
+[dtp_v3_gumbel] epoch  2/20  train_loss=0.2891  val_acc=0.7635  (9.3s)
+[dtp_v3_gumbel] epoch  3/20  train_loss=0.2376  val_acc=0.8291  (9.5s)
+[dtp_v3_gumbel] epoch  4/20  train_loss=0.1739  val_acc=0.8832  (9.8s)
+[dtp_v3_gumbel] epoch  5/20  train_loss=0.1668  val_acc=0.8860  (9.7s)
+[dtp_v3_gumbel] epoch  6/20  train_loss=2.2594  val_acc=0.2393  (11.7s)
+[dtp_v3_gumbel] epoch  7/20  train_loss=2.1027  val_acc=0.1254  (10.3s)
+[dtp_v3_gumbel] epoch  8/20  train_loss=1.9391  val_acc=0.1111  (10.0s)
+[dtp_v3_gumbel] epoch  9/20  train_loss=1.6275  val_acc=0.1496  (9.9s)
+[dtp_v3_gumbel] epoch 10/20  train_loss=1.3635  val_acc=0.1866  (10.0s)
+[dtp_v3_gumbel] epoch 11/20  train_loss=1.2805  val_acc=0.1111  (10.1s)
+[dtp_v3_gumbel] epoch 12/20  train_loss=1.5946  val_acc=0.1709  (10.5s)
+[dtp_v3_gumbel] epoch 13/20  train_loss=2.0224  val_acc=0.1111  (10.5s)
+[dtp_v3_gumbel] epoch 14/20  train_loss=2.3219  val_acc=0.1111  (10.5s)
+[dtp_v3_gumbel] epoch 15/20  train_loss=2.3112  val_acc=0.1111  (10.5s)
+[dtp_v3_gumbel] epoch 16/20  train_loss=2.2956  val_acc=0.1111  (10.7s)
+[dtp_v3_gumbel] epoch 17/20  train_loss=2.2585  val_acc=0.1111  (10.6s)
+[dtp_v3_gumbel] epoch 18/20  train_loss=2.2795  val_acc=0.1111  (10.6s)
+[dtp_v3_gumbel] epoch 19/20  train_loss=2.0513  val_acc=0.2094  (9.5s)
+[dtp_v3_gumbel] epoch 20/20  train_loss=2.2582  val_acc=0.1111  (9.4s)
+[dtp_v3_gumbel] done. best val_acc=0.8860 @ epoch 5  params=634686  -> /home/emily/Wafer_Defect_Project/project/phase2/models/dtp_v3_gumbel_best.pth
+=== dtp v3 training done Wed 23 Dec 22:15:06 CST 2026 ===

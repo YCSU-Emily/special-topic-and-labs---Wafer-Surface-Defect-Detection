@@ -1,0 +1,32 @@
+{
+  "model_name": "stn",
+  "model_type": "stn",
+  "channels": [
+    16,
+    32,
+    64
+  ],
+  "retention": 1.0,
+  "augment_rotation": false,
+  "rotation_degrees": null,
+  "epochs": 20,
+  "batch_size": 16,
+  "lr": 0.001,
+  "seed": 42,
+  "optimizer": "Adam",
+  "loss": "CrossEntropyLoss",
+  "model_kwargs": {},
+  "input_resolution": [
+    224,
+    224
+  ],
+  "device": "cuda",
+  "timestamp": "2026-12-23 19:25:54 CST",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "num_parameters": 892873,
+  "best_epoch": 6,
+  "best_val_accuracy": 0.9487179487179487,
+  "checkpoint": "/home/emily/Wafer_Defect_Project/project/models/stn_best.pth"
+}

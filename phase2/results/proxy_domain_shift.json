@@ -1,0 +1,191 @@
+{
+  "note": "PROXY imaging-condition shifts (NOT real cross-fab); deterministic (noise seed 123); deltas vs clean per model",
+  "deltas_vs_clean": {
+    "baseline": {
+      "blur_s0.5": {
+        "acc": 0.9459,
+        "acc_delta_vs_clean": 0.0,
+        "f1m_delta_vs_clean": 0.0002,
+        "worst_recall_delta_vs_clean": -0.0128
+      },
+      "blur_s1.0": {
+        "acc": 0.916,
+        "acc_delta_vs_clean": -0.0299,
+        "f1m_delta_vs_clean": -0.0322,
+        "worst_recall_delta_vs_clean": -0.1795
+      },
+      "blur_s2.0": {
+        "acc": 0.6325,
+        "acc_delta_vs_clean": -0.3134,
+        "f1m_delta_vs_clean": -0.3871,
+        "worst_recall_delta_vs_clean": -0.7436
+      },
+      "contrast_x0.7": {
+        "acc": 0.7721,
+        "acc_delta_vs_clean": -0.1738,
+        "f1m_delta_vs_clean": -0.1788,
+        "worst_recall_delta_vs_clean": -0.3205
+      },
+      "contrast_x0.5": {
+        "acc": 0.2251,
+        "acc_delta_vs_clean": -0.7208,
+        "f1m_delta_vs_clean": -0.7705,
+        "worst_recall_delta_vs_clean": -0.7436
+      },
+      "brightness_-0.15": {
+        "acc": 0.8419,
+        "acc_delta_vs_clean": -0.104,
+        "f1m_delta_vs_clean": -0.1052,
+        "worst_recall_delta_vs_clean": -0.2308
+      },
+      "brightness_+0.15": {
+        "acc": 0.688,
+        "acc_delta_vs_clean": -0.2579,
+        "f1m_delta_vs_clean": -0.2786,
+        "worst_recall_delta_vs_clean": -0.4615
+      },
+      "noise_s0.05": {
+        "acc": 0.9487,
+        "acc_delta_vs_clean": 0.0028,
+        "f1m_delta_vs_clean": 0.0029,
+        "worst_recall_delta_vs_clean": 0.0128
+      },
+      "noise_s0.1": {
+        "acc": 0.943,
+        "acc_delta_vs_clean": -0.0029,
+        "f1m_delta_vs_clean": -0.0028,
+        "worst_recall_delta_vs_clean": 0.0256
+      },
+      "noise_s0.2": {
+        "acc": 0.8547,
+        "acc_delta_vs_clean": -0.0912,
+        "f1m_delta_vs_clean": -0.0919,
+        "worst_recall_delta_vs_clean": -0.2436
+      }
+    },
+    "hybrid": {
+      "blur_s0.5": {
+        "acc": 0.9886,
+        "acc_delta_vs_clean": 0.0,
+        "f1m_delta_vs_clean": 0.0,
+        "worst_recall_delta_vs_clean": 0.0
+      },
+      "blur_s1.0": {
+        "acc": 0.9858,
+        "acc_delta_vs_clean": -0.0028,
+        "f1m_delta_vs_clean": -0.0028,
+        "worst_recall_delta_vs_clean": -0.0257
+      },
+      "blur_s2.0": {
+        "acc": 0.9843,
+        "acc_delta_vs_clean": -0.0043,
+        "f1m_delta_vs_clean": -0.0043,
+        "worst_recall_delta_vs_clean": -0.0641
+      },
+      "contrast_x0.7": {
+        "acc": 0.9858,
+        "acc_delta_vs_clean": -0.0028,
+        "f1m_delta_vs_clean": -0.0028,
+        "worst_recall_delta_vs_clean": 0.0
+      },
+      "contrast_x0.5": {
+        "acc": 0.386,
+        "acc_delta_vs_clean": -0.6026,
+        "f1m_delta_vs_clean": -0.6547,
+        "worst_recall_delta_vs_clean": -0.9744
+      },
+      "brightness_-0.15": {
+        "acc": 0.99,
+        "acc_delta_vs_clean": 0.0014,
+        "f1m_delta_vs_clean": 0.0014,
+        "worst_recall_delta_vs_clean": 0.0
+      },
+      "brightness_+0.15": {
+        "acc": 0.9872,
+        "acc_delta_vs_clean": -0.0014,
+        "f1m_delta_vs_clean": -0.0014,
+        "worst_recall_delta_vs_clean": 0.0
+      },
+      "noise_s0.05": {
+        "acc": 0.9886,
+        "acc_delta_vs_clean": 0.0,
+        "f1m_delta_vs_clean": 0.0,
+        "worst_recall_delta_vs_clean": 0.0
+      },
+      "noise_s0.1": {
+        "acc": 0.9872,
+        "acc_delta_vs_clean": -0.0014,
+        "f1m_delta_vs_clean": -0.0014,
+        "worst_recall_delta_vs_clean": -0.0129
+      },
+      "noise_s0.2": {
+        "acc": 0.9858,
+        "acc_delta_vs_clean": -0.0028,
+        "f1m_delta_vs_clean": -0.0028,
+        "worst_recall_delta_vs_clean": -0.0129
+      }
+    },
+    "ms_rot_se_focal": {
+      "blur_s0.5": {
+        "acc": 0.99,
+        "acc_delta_vs_clean": -0.0015,
+        "f1m_delta_vs_clean": -0.0015,
+        "worst_recall_delta_vs_clean": -0.0128
+      },
+      "blur_s1.0": {
+        "acc": 0.9872,
+        "acc_delta_vs_clean": -0.0043,
+        "f1m_delta_vs_clean": -0.0043,
+        "worst_recall_delta_vs_clean": -0.0256
+      },
+      "blur_s2.0": {
+        "acc": 0.9231,
+        "acc_delta_vs_clean": -0.0684,
+        "f1m_delta_vs_clean": -0.0718,
+        "worst_recall_delta_vs_clean": -0.3589
+      },
+      "contrast_x0.7": {
+        "acc": 0.8746,
+        "acc_delta_vs_clean": -0.1169,
+        "f1m_delta_vs_clean": -0.1518,
+        "worst_recall_delta_vs_clean": -0.9615
+      },
+      "contrast_x0.5": {
+        "acc": 0.5228,
+        "acc_delta_vs_clean": -0.4687,
+        "f1m_delta_vs_clean": -0.5204,
+        "worst_recall_delta_vs_clean": -0.9615
+      },
+      "brightness_-0.15": {
+        "acc": 0.9929,
+        "acc_delta_vs_clean": 0.0014,
+        "f1m_delta_vs_clean": 0.0014,
+        "worst_recall_delta_vs_clean": 0.0129
+      },
+      "brightness_+0.15": {
+        "acc": 0.9929,
+        "acc_delta_vs_clean": 0.0014,
+        "f1m_delta_vs_clean": 0.0014,
+        "worst_recall_delta_vs_clean": 0.0129
+      },
+      "noise_s0.05": {
+        "acc": 0.9915,
+        "acc_delta_vs_clean": 0.0,
+        "f1m_delta_vs_clean": 0.0,
+        "worst_recall_delta_vs_clean": 0.0
+      },
+      "noise_s0.1": {
+        "acc": 0.99,
+        "acc_delta_vs_clean": -0.0015,
+        "f1m_delta_vs_clean": -0.0015,
+        "worst_recall_delta_vs_clean": -0.0128
+      },
+      "noise_s0.2": {
+        "acc": 0.9858,
+        "acc_delta_vs_clean": -0.0057,
+        "f1m_delta_vs_clean": -0.0058,
+        "worst_recall_delta_vs_clean": -0.0128
+      }
+    }
+  }
+}

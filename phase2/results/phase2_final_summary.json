@@ -1,0 +1,153 @@
+{
+  "generated_from": "actual experiment outputs only (see phase2_final_results.csv evidence column)",
+  "task1_audit": {
+    "n_checks": 30,
+    "pass": 22,
+    "warn": 4,
+    "fail": 0,
+    "report": "phase2/reports/research_audit_zh_TW.md"
+  },
+  "task2_statistical_reliability": {
+    "n_seeds": 5,
+    "E1_hybrid": {
+      "acc_mean": 0.9869,
+      "acc_std_seed": 0.0023,
+      "ci95_seed": [
+        0.984,
+        0.9898
+      ]
+    },
+    "E7": {
+      "acc_mean": 0.9897,
+      "acc_std_seed": 0.004,
+      "ci95_seed": [
+        0.9848,
+        0.9947
+      ]
+    },
+    "paired_E7_minus_E1": {
+      "delta_mean": 0.0028,
+      "ci95_seed": [
+        -0.0025,
+        0.0082
+      ],
+      "P_delta_le_0": 0.1193
+    },
+    "conclusion": "E7-E1 = +0.28pp, CI includes 0 => NOT statistically significant at 95% on 702 test images; rotation-robustness claim remains overwhelmingly significant"
+  },
+  "task3_equivariance": {
+    "test_accuracy": {
+      "c2_hybrid": 0.9858,
+      "c4_hybrid": 0.9858,
+      "c4_hybrid_ws": 0.9601,
+      "c4_plain": 0.9815
+    },
+    "params": {
+      "c2_hybrid": 594569,
+      "c4_hybrid": 752105,
+      "c4_hybrid_ws": 515801,
+      "c4_plain": 316361
+    },
+    "invariance_group_elements": {
+      "c2_hybrid": {
+        "180": 2.86102294921875e-06
+      },
+      "c4_hybrid": {
+        "90": 1.9073486328125e-06,
+        "180": 1.9073486328125e-06,
+        "270": 1.9073486328125e-06
+      },
+      "c4_hybrid_ws": {
+        "90": 1.9073486328125e-06,
+        "180": 1.9073486328125e-06,
+        "270": 1.9073486328125e-06
+      },
+      "c4_plain": {
+        "90": 3.814697265625e-06,
+        "180": 3.814697265625e-06,
+        "270": 3.814697265625e-06
+      }
+    },
+    "finding": "C4 exact at 90/180/270 (~2e-6) but degrades at 45/135; E7 rotation-augmentation flat across all 10 angles; E7 (0.9915) > c2/c4_hybrid (0.9858) > c4_plain (0.9815) > ws (0.9601) on clean test"
+  },
+  "task4_dtp": {
+    "v3_failure": "hard STE from annealing start collapsed training (best val 0.8860, epoch-6 val 0.342)",
+    "v31_training": {
+      "best_val": 0.9886,
+      "best_epoch": 13,
+      "params": 634686
+    },
+    "calibration_chosen": "fixed_196",
+    "test_at_chosen": 0.9843,
+    "budget_predictor_keepall_prob": {
+      "k=50": 0.0,
+      "k=98": 0.0001,
+      "k=147": 0.0,
+      "k=196": 0.9998
+    },
+    "latency_tradeoff": {
+      "fixed_50": {
+        "latency_ms_per_image": 0.9381,
+        "speedup_vs_full_x": 1.014
+      },
+      "fixed_98": {
+        "latency_ms_per_image": 0.9515,
+        "speedup_vs_full_x": 1.0
+      },
+      "fixed_147": {
+        "latency_ms_per_image": 0.9328,
+        "speedup_vs_full_x": 1.02
+      },
+      "fixed_196": {
+        "latency_ms_per_image": 0.9514,
+        "speedup_vs_full_x": 1.0
+      }
+    },
+    "conclusion": "scorer repair works (probe k=98 test 0.9316 vs Phase-1 0.7607) BUT accuracy-max dynamic budget collapses to keep-all (P(k=196)=0.9998) and fixed-k pruning gives ~1.0x wall-clock speedup at bs=1 (CNN backbone + kernel-launch bound) => NO real inference acceleration; listed as research limitation"
+  },
+  "task5_generalization": {
+    "cross_fab": "infeasible with local single-source data; WM-811K is different modality (see cross_dataset_feasibility report)",
+    "openset_loco": {
+      "mean_auroc": {
+        "auroc_maxprob": 0.5623,
+        "auroc_entropy": 0.5761,
+        "auroc_energy": 0.5971
+      },
+      "mean_aupr": {
+        "aupr_maxprob": 0.3067,
+        "aupr_entropy": 0.319,
+        "aupr_energy": 0.2942
+      },
+      "mean_fpr95": {
+        "fpr95_maxprob": 0.7195,
+        "fpr95_entropy": 0.7265,
+        "fpr95_energy": 0.6893
+      },
+      "mean_known_accuracy": 0.9858
+    },
+    "proxy_shift_note": "PROXY imaging-condition shifts, NOT real cross-fab generalization"
+  },
+  "best_models": {
+    "best_classifier": {
+      "model": "ms_rot_se_focal",
+      "test_accuracy": 0.9915,
+      "rule": "max single-run test accuracy, tie-break by off-group rotation mean"
+    },
+    "best_rotation_robust": {
+      "model": "ms_rot_se",
+      "mean_accuracy_10_angles": 0.9897600000000001,
+      "min_accuracy_10_angles": 0.9872,
+      "tie_note": "E7 mean=0.9883 vs ms_rot_se mean=0.9898; gap ≈ 1 test image (binomial noise per angle ≈ 0.004) => statistical tie; E7 recommended overall for higher clean accuracy (0.9915 vs 0.9886) + focal"
+    },
+    "best_lightweight": {
+      "model": "c4_plain",
+      "test_accuracy": 0.9815,
+      "rule": "min params among test acc >= 0.98"
+    },
+    "best_ood_score": {
+      "score": "energy",
+      "mean_auroc": 0.5971,
+      "rule": "max mean AUROC across 9 LOCO folds"
+    }
+  }
+}

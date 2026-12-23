@@ -1,0 +1,31 @@
+{
+  "model_name": "hybrid",
+  "model_type": "hybrid",
+  "channels": [
+    16,
+    32,
+    64
+  ],
+  "retention": 1.0,
+  "augment_rotation": false,
+  "rotation_degrees": null,
+  "epochs": 20,
+  "batch_size": 16,
+  "lr": 0.001,
+  "seed": 42,
+  "optimizer": "Adam",
+  "loss": "CrossEntropyLoss",
+  "input_resolution": [
+    224,
+    224
+  ],
+  "device": "cuda",
+  "timestamp": "2026-12-23 18:07:25 CST",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "num_parameters": 626217,
+  "best_epoch": 11,
+  "best_val_accuracy": 0.99002849002849,
+  "checkpoint": "/home/emily/Wafer_Defect_Project/project/models/hybrid_best.pth"
+}

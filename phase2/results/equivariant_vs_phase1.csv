@@ -1,0 +1,8 @@
+model,params,accuracy,precision_macro,recall_macro,f1_macro,f1_weighted,worst_class,worst_class_recall,val_accuracy_ckpt,source
+c2_hybrid,594569,0.9858,0.986,0.9858,0.9858,0.9858,Random,0.9487,0.9928774928774928,phase2
+c4_hybrid,752105,0.9858,0.9861,0.9858,0.9858,0.9858,Edge-Loc,0.9615,0.9871794871794872,phase2
+c4_hybrid_ws,515801,0.9601,0.9605,0.9601,0.96,0.96,Edge-Loc,0.8718,0.9715099715099715,phase2
+c4_plain,316361,0.9815,0.9827,0.9815,0.9816,0.9816,Donut,0.9359,0.9715099715099715,phase2
+ms_se,651193,0.9886,,,0.9886,,Random,0.9615,,phase1
+ms_nose,646953,0.9915,,,0.9915,,Local,0.9744,,phase1
+ms_rot_se_focal,651193,0.9915,,,0.9915,,Random,0.9615,,phase1

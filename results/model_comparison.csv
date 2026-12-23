@@ -1,0 +1,9 @@
+model,params,file_size_MB,test_accuracy,test_f1_macro,test_f1_weighted,test_precision_macro,test_recall_macro,valid_accuracy,checkpoint
+stn,892873,3.413,0.9416,0.9415,0.9415,0.9446,0.9416,0.9487,stn_best.pth
+ms_se,651193,2.506,0.9886,0.9886,0.9886,0.9886,0.9886,0.9986,ms_se_best.pth
+ms_nose,646953,2.489,0.9915,0.9915,0.9915,0.9916,0.9915,0.9858,ms_nose_best.pth
+ms_rot_se,651193,2.506,0.9886,0.9886,0.9886,0.9887,0.9886,0.9929,ms_rot_se_best.pth
+hybrid_focal,626217,2.408,0.9858,0.9857,0.9857,0.9861,0.9858,0.9929,hybrid_focal_best.pth
+dtp_rot,634538,2.441,0.9858,0.9857,0.9857,0.9864,0.9858,0.9886,dtp_rot_best.pth
+ms_rot_se_focal,651193,2.507,0.9915,0.9915,0.9915,0.9916,0.9915,0.9886,ms_rot_se_focal_best.pth
+original_reference,24169,0.096,0.8974,0.8917,0.8917,0.9017,0.8974,0.9003,wafer_cnn_original_reference.pth

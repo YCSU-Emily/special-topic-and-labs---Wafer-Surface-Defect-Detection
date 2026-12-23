@@ -1,0 +1,15 @@
+              precision    recall  f1-score   support
+
+      Center       0.90      0.99      0.94        78
+       Donut       0.74      0.92      0.82        78
+    Edge-Loc       0.92      0.76      0.83        78
+   Edge-Ring       0.88      1.00      0.93        78
+       Local       0.87      0.53      0.66        78
+   Near-Full       0.93      1.00      0.96        78
+      Normal       1.00      0.97      0.99        78
+      Random       0.97      0.92      0.95        78
+     Scratch       0.91      0.99      0.94        78
+
+    accuracy                           0.90       702
+   macro avg       0.90      0.90      0.89       702
+weighted avg       0.90      0.90      0.89       702

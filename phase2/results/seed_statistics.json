@@ -1,0 +1,183 @@
+{
+  "n_test": 702,
+  "n_seeds": 5,
+  "bootstrap": {
+    "n_boot": 10000,
+    "rng_seed": 12345
+  },
+  "E1_hybrid": {
+    "per_seed_acc": [
+      0.9886,
+      0.9872,
+      0.9829,
+      0.9872,
+      0.9886
+    ],
+    "acc_mean": 0.9869,
+    "acc_ci95_seedlevel": [
+      0.984,
+      0.9898
+    ],
+    "acc_std_seedlevel": 0.0023,
+    "f1m_mean": 0.9869,
+    "f1m_ci95_seedlevel": [
+      0.984,
+      0.9898
+    ],
+    "acc_ci95_imagebootstrap": [
+      0.9798,
+      0.9929
+    ],
+    "f1m_ci95_imagebootstrap": [
+      0.98,
+      0.9928
+    ],
+    "per_class_recall": {
+      "Center": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "Donut": {
+        "mean": 0.9974,
+        "std": 0.0057
+      },
+      "Edge-Loc": {
+        "mean": 0.9897,
+        "std": 0.0057
+      },
+      "Edge-Ring": {
+        "mean": 0.9872,
+        "std": 0.0128
+      },
+      "Local": {
+        "mean": 0.9846,
+        "std": 0.0107
+      },
+      "Near-Full": {
+        "mean": 0.9744,
+        "std": 0.0203
+      },
+      "Normal": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "Random": {
+        "mean": 0.9513,
+        "std": 0.0247
+      },
+      "Scratch": {
+        "mean": 0.9974,
+        "std": 0.0057
+      }
+    }
+  },
+  "E7_ms_rot_se_focal": {
+    "per_seed_acc": [
+      0.9915,
+      0.9915,
+      0.99,
+      0.9829,
+      0.9929
+    ],
+    "acc_mean": 0.9897,
+    "acc_ci95_seedlevel": [
+      0.9848,
+      0.9947
+    ],
+    "acc_std_seedlevel": 0.004,
+    "f1m_mean": 0.9897,
+    "f1m_ci95_seedlevel": [
+      0.9847,
+      0.9947
+    ],
+    "acc_ci95_imagebootstrap": [
+      0.9829,
+      0.9954
+    ],
+    "f1m_ci95_imagebootstrap": [
+      0.9825,
+      0.9955
+    ],
+    "per_class_recall": {
+      "Center": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "Donut": {
+        "mean": 0.9974,
+        "std": 0.0057
+      },
+      "Edge-Loc": {
+        "mean": 0.9795,
+        "std": 0.007
+      },
+      "Edge-Ring": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "Local": {
+        "mean": 0.9872,
+        "std": 0.0
+      },
+      "Near-Full": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "Normal": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "Random": {
+        "mean": 0.9462,
+        "std": 0.0344
+      },
+      "Scratch": {
+        "mean": 0.9974,
+        "std": 0.0057
+      }
+    }
+  },
+  "paired_E7_minus_E1": {
+    "per_seed_delta": [
+      0.0028,
+      0.0043,
+      0.0071,
+      -0.0043,
+      0.0043
+    ],
+    "delta_mean": 0.0028,
+    "delta_ci95_seedlevel": [
+      -0.0025,
+      0.0082
+    ],
+    "delta_ci95_imagebootstrap": [
+      -0.0017,
+      0.008
+    ],
+    "P_delta_le_0": 0.1193,
+    "note": "paired by seed AND by test image; delta = E7 - E1"
+  },
+  "error_analysis_votes": {
+    "n_seeds_used": 5,
+    "categories": {
+      "both_correct": 674,
+      "e1_only": 9,
+      "e7_only": 14,
+      "tie_mixed": 4,
+      "both_wrong": 1
+    },
+    "by_class": {
+      "e1_only/Donut": 1,
+      "e7_only/Donut": 1,
+      "e1_only/Edge-Loc": 2,
+      "e7_only/Edge-Ring": 3,
+      "e1_only/Local": 1,
+      "e7_only/Local": 1,
+      "e7_only/Near-Full": 5,
+      "e1_only/Random": 4,
+      "e7_only/Random": 3,
+      "e7_only/Scratch": 1,
+      "e1_only/Scratch": 1
+    }
+  }
+}
