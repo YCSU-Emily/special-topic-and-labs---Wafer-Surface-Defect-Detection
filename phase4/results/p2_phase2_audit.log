@@ -1,0 +1,3 @@
+  WARN singular/near-singular covariance (non-candidate): Donut penult|class_wise|0.0 min_eig=-4.55e-04
+  WARN singular/near-singular covariance (non-candidate): Local penult|class_wise|0.0 min_eig=-5.87e-05
+AUDIT: 3086 PASS / 0 FAIL / 2 WARN — VERDICT: PASS

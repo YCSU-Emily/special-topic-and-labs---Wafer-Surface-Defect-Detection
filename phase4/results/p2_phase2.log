@@ -1,0 +1,38 @@
+[p2s2] env: torch=2.14.1+cu130 cuda=13.0 gpu=NVIDIA GeForce RTX 5090 seed=42 scoring=CPU float32 (Phase-1 path)
+[p2s2] PASS 1: pseudo-OOD valid selection, 45 configs x 9 folds x 8c
+[p2s2] [Center] selection done (0.0 min) | cls|shared|0.0=0.9962 concat|shared|0.0=0.9966
+[p2s2] [Donut] selection done (0.0 min) | cls|shared|0.0=0.9964 concat|shared|0.0=0.9958
+[p2s2] [Edge-Loc] selection done (0.0 min) | cls|shared|0.0=0.9967 concat|shared|0.0=0.9970
+[p2s2] [Edge-Ring] selection done (0.0 min) | cls|shared|0.0=0.9956 concat|shared|0.0=0.9960
+[p2s2] [Local] selection done (0.0 min) | cls|shared|0.0=0.9962 concat|shared|0.0=0.9962
+[p2s2] [Near-Full] selection done (0.0 min) | cls|shared|0.0=0.9962 concat|shared|0.0=0.9962
+[p2s2] [Normal] selection done (0.0 min) | cls|shared|0.0=0.9939 concat|shared|0.0=0.9939
+[p2s2] [Random] selection done (0.0 min) | cls|shared|0.0=0.9941 concat|shared|0.0=0.9947
+[p2s2] [Scratch] selection done (0.0 min) | cls|shared|0.0=0.9961 concat|shared|0.0=0.9963
+[p2s2] A2 anchor (cls|shared|0.0 selection vs p2_selection cls_maha): max|d|=4.20e-05 pass=True
+[p2s2] SELECTION LOCKED -> /home/emily/Wafer_Defect_Project/project/phase4/results/p2_phase2_selection.json
+[p2s2]   winner: cls|global|0.3  mean72=0.9984 worst_fold=0.9973 tied=21
+[p2s2]   top10: cls|global|0.3, penult|shared|0.5, penult|shared|0.7, penult|global|0.1, penult|shared|0.3, cls|global|0.1, cls|global|0.5, concat|global|0.3, cls|shared|0.7, concat|global|0.5
+[p2s2] PASS 2: test evaluation of all 45 configs (selection already locked)
+[p2s2] [Center] done (0.0 min) | A1 d=0.0e+00 | winner cls|global|0.3: AUROC=0.8022 FPR95=0.5160 TPR@FPR5=0.2308
+[p2s2] [Donut] done (0.0 min) | A1 d=0.0e+00 | winner cls|global|0.3: AUROC=0.9268 FPR95=0.3381 TPR@FPR5=0.6667
+[p2s2] [Edge-Loc] done (0.0 min) | A1 d=0.0e+00 | winner cls|global|0.3: AUROC=0.6730 FPR95=0.7885 TPR@FPR5=0.1538
+[p2s2] [Edge-Ring] done (0.0 min) | A1 d=0.0e+00 | winner cls|global|0.3: AUROC=0.7957 FPR95=0.6394 TPR@FPR5=0.0385
+[p2s2] [Local] done (0.0 min) | A1 d=0.0e+00 | winner cls|global|0.3: AUROC=0.9187 FPR95=0.3622 TPR@FPR5=0.4359
+[p2s2] [Near-Full] done (0.0 min) | A1 d=0.0e+00 | winner cls|global|0.3: AUROC=0.8616 FPR95=0.2837 TPR@FPR5=0.0000
+[p2s2] [Normal] done (0.0 min) | A1 d=0.0e+00 | winner cls|global|0.3: AUROC=0.9966 FPR95=0.0080 TPR@FPR5=1.0000
+[p2s2] [Random] done (0.0 min) | A1 d=0.0e+00 | winner cls|global|0.3: AUROC=0.9387 FPR95=0.8782 TPR@FPR5=0.9231
+[p2s2] [Scratch] done (0.0 min) | A1 d=0.0e+00 | winner cls|global|0.3: AUROC=0.9781 FPR95=0.0641 TPR@FPR5=0.9103
+[p2s2] saved /home/emily/Wafer_Defect_Project/project/phase4/results/p2_phase2_results.json and /home/emily/Wafer_Defect_Project/project/phase4/src/../results/p2_phase2_results.csv
+[p2s2] WINNER (locked pre-test): cls|global|0.3
+[p2s2] TOP 10 by test AUROC mean (ANALYSIS ONLY — selection was valid-only):
+[p2s2]   concat|class_wise|0.0    test AUROC=0.9305±0.0830 sel=0.9914
+[p2s2]   penult|class_wise|0.0    test AUROC=0.9102±0.1133 sel=0.9909
+[p2s2]   concat|shared|0.0        test AUROC=0.9063±0.0886 sel=0.9959
+[p2s2]   cls|class_wise|0.7       test AUROC=0.9057±0.0818 sel=0.9976
+[p2s2]   concat|global|0.0        test AUROC=0.9038±0.0902 sel=0.9952
+[p2s2]   penult|class_wise|0.7    test AUROC=0.9036±0.0896 sel=0.9977
+[p2s2]   concat|class_wise|0.7    test AUROC=0.9029±0.1058 sel=0.9974
+[p2s2]   concat|shared|0.1        test AUROC=0.9019±0.0903 sel=0.9973
+[p2s2]   concat|shared|0.3        test AUROC=0.9007±0.0939 sel=0.9977
+[p2s2]   concat|shared|0.5        test AUROC=0.8953±0.0974 sel=0.9978

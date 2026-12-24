@@ -1,0 +1,2 @@
+selection json corrected: v1 winner=cls|global|0.3 -> v2 winner=concat|global|0.3
+results.json winner_locked -> {'rep': 'concat', 'covariance': 'global', 'lambda': 0.3} (per-config data untouched)
