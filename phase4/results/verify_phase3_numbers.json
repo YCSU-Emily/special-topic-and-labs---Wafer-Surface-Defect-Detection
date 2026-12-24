@@ -1,0 +1,86 @@
+[
+  {
+    "item": "1 val acc (A6 selection score)",
+    "cited": 0.99,
+    "actual": 0.99,
+    "status": "PASS",
+    "note": "std=0.0026; definition per A6 protocol: mean VALID acc over clean/x0.7/x0.5, 5 seeds; clean_only valid=0.9909"
+  },
+  {
+    "item": "1b val std",
+    "cited": 0.0026,
+    "actual": 0.0026,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "item": "2 parameters",
+    "cited": 646953,
+    "actual": 646953,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "item": "2b forward sanity (2,3,224,224)->(2,9)",
+    "cited": "-",
+    "actual": "-",
+    "status": "PASS",
+    "note": "out.shape=(2, 9)"
+  },
+  {
+    "item": "3 compiled bs1 latency (ms)",
+    "cited": 0.347,
+    "actual": 0.3471,
+    "status": "PASS",
+    "note": "exact=0.3471; eager=0.6895; speedup=1.987; test_acc="
+  },
+  {
+    "item": "4 maha mean AUROC",
+    "cited": 0.8798,
+    "actual": 0.8798,
+    "status": "PASS",
+    "note": "n_folds=9; energy=0.5971; fpr95=0.3561"
+  },
+  {
+    "item": "5 test x0.7 mean",
+    "cited": 0.9875,
+    "actual": 0.98748,
+    "status": "PASS",
+    "note": "n=5; recomputed std=0.0015 (cited 0.0015); seeds=[42, 43, 44, 45, 46]"
+  },
+  {
+    "item": "5b test x0.7 std",
+    "cited": 0.0015,
+    "actual": 0.0015336231610144787,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "item": "6 rot135 mean",
+    "cited": 0.9883,
+    "actual": 0.9883,
+    "status": "PASS",
+    "note": "std=0.004; n=5; ci95=[0.9838, 0.9929]"
+  },
+  {
+    "item": "6b rot135 std",
+    "cited": 0.004,
+    "actual": 0.004,
+    "status": "PASS",
+    "note": ""
+  },
+  {
+    "item": "7 data splits",
+    "cited": "5607/702/702",
+    "actual": "5607/702/702",
+    "status": "PASS",
+    "note": "root=/home/emily/Wafer_Defect_Project/project/data"
+  },
+  {
+    "item": "8 checkpoints",
+    "cited": "-",
+    "actual": "27 files, 65.6 MB",
+    "status": "PASS",
+    "note": "selected=2.61 MB"
+  }
+]
