@@ -1,0 +1,11 @@
+model,checkpoint,variant,bs1_ms_median,bs1_ms_min,bs1_ms_p95,speedup_vs_eager,test_acc,compile_s,bs8_ms,bs8_img_per_s,note,error
+ms_nose_rot_caug,phase3/models/ms_nose_rot_caug_best.pth,eager,0.6895,0.6318,0.8157,,0.9858,,0.791,10109.4,,
+ms_nose_rot_caug,phase3/models/ms_nose_rot_caug_best.pth,compile_default,0.5196,0.4709,0.6261,1.327,0.9858,4.6,0.76,10523.3,,
+ms_nose_rot_caug,phase3/models/ms_nose_rot_caug_best.pth,compile_overhead,0.3471,0.3375,0.458,1.987,,,,,latency-only (cudagraphs); accuracy on compile_default,
+ms_nose_rot_caug,phase3/models/ms_nose_rot_caug_best.pth,fp16_eager,0.6812,0.6337,0.8238,1.012,0.9858,,,,,
+ms_nose_rot_caug,phase3/models/ms_nose_rot_caug_best.pth,fp16_compile,0.4761,0.4447,0.5535,1.448,0.9858,1.6,,,,
+ms_rot_se_focal,models/ms_rot_se_focal_best.pth,eager,0.7533,0.6939,0.8902,,0.9915,,0.815,9818.7,,
+ms_rot_se_focal,models/ms_rot_se_focal_best.pth,compile_default,0.5517,0.5119,0.6319,1.365,0.9915,1.6,0.795,10057.5,,
+ms_rot_se_focal,models/ms_rot_se_focal_best.pth,compile_overhead,0.3599,0.3538,0.4597,2.093,,,,,latency-only (cudagraphs); accuracy on compile_default,
+ms_rot_se_focal,models/ms_rot_se_focal_best.pth,fp16_eager,0.7383,0.684,0.8361,1.02,0.9915,,,,,
+ms_rot_se_focal,models/ms_rot_se_focal_best.pth,fp16_compile,0.8155,0.761,0.9222,0.924,0.9915,0.0,,,,

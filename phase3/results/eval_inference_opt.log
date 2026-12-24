@@ -1,0 +1,16 @@
+[ms_nose_rot_caug] eager     bs1=0.6895ms acc=0.9858 bs8=10109img/s
+[ms_nose_rot_caug] compile_def bs1=0.5196ms (1.33x) acc=0.9858 compile=5s bs8=10523img/s
+[ms_nose_rot_caug] compile_overhead bs1=0.3471ms (1.99x)
+[ms_nose_rot_caug] fp16_eager bs1=0.6812ms (1.01x) acc=0.9858
+[ms_nose_rot_caug] fp16_compile bs1=0.4761ms (1.45x) acc=0.9858 compile=2s
+[ms_rot_se_focal] eager     bs1=0.7533ms acc=0.9915 bs8=9819img/s
+[ms_rot_se_focal] compile_def bs1=0.5517ms (1.37x) acc=0.9915 compile=2s bs8=10057img/s
+[ms_rot_se_focal] compile_overhead bs1=0.3599ms (2.09x)
+[ms_rot_se_focal] fp16_eager bs1=0.7383ms (1.02x) acc=0.9915
+W1224 11:43:59.455000 771293 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] torch._dynamo hit config.recompile_limit (8)
+W1224 11:43:59.455000 771293 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]    function: 'forward' (/home/emily/Wafer_Defect_Project/project/src/research_models.py:156)
+W1224 11:43:59.455000 771293 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]    last reason: 0/7: tensor 'x' dtype mismatch. expected Float, actual Half
+W1224 11:43:59.455000 771293 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1224 11:43:59.455000 771293 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+[ms_rot_se_focal] fp16_compile bs1=0.8155ms (0.92x) acc=0.9915 compile=0s
+saved /home/emily/Wafer_Defect_Project/project/phase3/results/inference_opt_results.json and /home/emily/Wafer_Defect_Project/project/phase3/results/inference_opt_results.csv

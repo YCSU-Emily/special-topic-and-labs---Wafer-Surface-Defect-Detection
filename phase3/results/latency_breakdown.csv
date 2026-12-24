@@ -1,0 +1,4 @@
+model,checkpoint,stage_b1,stage_b2,stage_b3,stage_b4,stage_lat2,stage_lat3,stage_pool,stage_se,stage_encoder(3L),stage_other(unhooked+overhead),stage_total,stage_cnn,bs1_tmax_ms,peak_mem_bs1_MB,bs8_ms,bs8_img_per_s,bs32_ms,bs32_img_per_s,peak_mem_all_MB
+ms_rot_se_focal,models/ms_rot_se_focal_best.pth,0.0703,0.0571,0.0491,0.0391,0.0228,0.0249,0.0486,0.0779,0.5094,0.2948,1.194,,1.4242,68.3,0.81,9882.2,2.95,10848.5,485.7
+ms_nose_rot_caug,phase3/models/ms_nose_rot_caug_best.pth,0.063,0.0552,0.0489,0.0381,0.021,0.0231,0.0458,0.0037,0.509,0.2802,1.0879,,1.3084,68.3,0.78,10255.3,2.993,10690.9,485.7
+hybrid,models/hybrid_best.pth,,,,,,,,,0.4886,0.1694,0.8345,0.1764,1.0448,68.2,0.707,11311.8,2.722,11756.3,485.6

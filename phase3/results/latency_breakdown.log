@@ -1,0 +1,37 @@
+
+=== ms_rot_se_focal ===
+  b1                             0.0703 ms  (  5.9%)
+  b2                             0.0571 ms  (  4.8%)
+  b3                             0.0491 ms  (  4.1%)
+  b4                             0.0391 ms  (  3.3%)
+  lat2                           0.0228 ms  (  1.9%)
+  lat3                           0.0249 ms  (  2.1%)
+  pool                           0.0486 ms  (  4.1%)
+  se                             0.0779 ms  (  6.5%)
+  encoder(3L)                    0.5094 ms  ( 42.7%)
+  other(unhooked+overhead)       0.2948 ms  ( 24.7%)
+  total                          1.1940 ms  (100.0%)
+  bs8 0.81ms (9882 img/s) | bs32 2.95ms (10849 img/s) | peak 486 MB
+
+=== ms_nose_rot_caug ===
+  b1                             0.0630 ms  (  5.8%)
+  b2                             0.0552 ms  (  5.1%)
+  b3                             0.0489 ms  (  4.5%)
+  b4                             0.0381 ms  (  3.5%)
+  lat2                           0.0210 ms  (  1.9%)
+  lat3                           0.0231 ms  (  2.1%)
+  pool                           0.0458 ms  (  4.2%)
+  se                             0.0037 ms  (  0.3%)
+  encoder(3L)                    0.5090 ms  ( 46.8%)
+  other(unhooked+overhead)       0.2802 ms  ( 25.8%)
+  total                          1.0879 ms  (100.0%)
+  bs8 0.78ms (10255 img/s) | bs32 2.99ms (10691 img/s) | peak 486 MB
+
+=== hybrid ===
+  cnn                            0.1764 ms  ( 21.1%)
+  encoder(3L)                    0.4886 ms  ( 58.6%)
+  other(unhooked+overhead)       0.1694 ms  ( 20.3%)
+  total                          0.8345 ms  (100.0%)
+  bs8 0.71ms (11312 img/s) | bs32 2.72ms (11756 img/s) | peak 486 MB
+
+saved /home/emily/Wafer_Defect_Project/project/phase3/results/latency_breakdown.json and /home/emily/Wafer_Defect_Project/project/phase3/results/latency_breakdown.csv

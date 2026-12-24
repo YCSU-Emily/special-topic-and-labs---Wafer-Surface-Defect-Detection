@@ -1,0 +1,99 @@
+{
+  "config": {
+    "device": "cuda",
+    "torch": "2.14.1+cu130",
+    "warmup": 50,
+    "iters": 200,
+    "timing": "CUDA events per stage inside one forward; 'other' = total - sum(hooked)"
+  },
+  "rows": [
+    {
+      "model": "ms_rot_se_focal",
+      "checkpoint": "models/ms_rot_se_focal_best.pth",
+      "stage_b1": 0.0703,
+      "stage_b2": 0.0571,
+      "stage_b3": 0.0491,
+      "stage_b4": 0.0391,
+      "stage_lat2": 0.0228,
+      "stage_lat3": 0.0249,
+      "stage_pool": 0.0486,
+      "stage_se": 0.0779,
+      "stage_encoder(3L)": 0.5094,
+      "stage_other(unhooked+overhead)": 0.2948,
+      "stage_total": 1.194,
+      "bs1_tmax_ms": 1.4242,
+      "peak_mem_bs1_MB": 68.3,
+      "bs8_ms": 0.81,
+      "bs8_img_per_s": 9882.2,
+      "bs32_ms": 2.95,
+      "bs32_img_per_s": 10848.5,
+      "peak_mem_all_MB": 485.7,
+      "frac_pct": {
+        "b1": 5.9,
+        "b2": 4.8,
+        "b3": 4.1,
+        "b4": 3.3,
+        "lat2": 1.9,
+        "lat3": 2.1,
+        "pool": 4.1,
+        "se": 6.5,
+        "encoder(3L)": 42.7,
+        "other(unhooked+overhead)": 24.7
+      }
+    },
+    {
+      "model": "ms_nose_rot_caug",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "stage_b1": 0.063,
+      "stage_b2": 0.0552,
+      "stage_b3": 0.0489,
+      "stage_b4": 0.0381,
+      "stage_lat2": 0.021,
+      "stage_lat3": 0.0231,
+      "stage_pool": 0.0458,
+      "stage_se": 0.0037,
+      "stage_encoder(3L)": 0.509,
+      "stage_other(unhooked+overhead)": 0.2802,
+      "stage_total": 1.0879,
+      "bs1_tmax_ms": 1.3084,
+      "peak_mem_bs1_MB": 68.3,
+      "bs8_ms": 0.78,
+      "bs8_img_per_s": 10255.3,
+      "bs32_ms": 2.993,
+      "bs32_img_per_s": 10690.9,
+      "peak_mem_all_MB": 485.7,
+      "frac_pct": {
+        "b1": 5.8,
+        "b2": 5.1,
+        "b3": 4.5,
+        "b4": 3.5,
+        "lat2": 1.9,
+        "lat3": 2.1,
+        "pool": 4.2,
+        "se": 0.3,
+        "encoder(3L)": 46.8,
+        "other(unhooked+overhead)": 25.8
+      }
+    },
+    {
+      "model": "hybrid",
+      "checkpoint": "models/hybrid_best.pth",
+      "stage_cnn": 0.1764,
+      "stage_encoder(3L)": 0.4886,
+      "stage_other(unhooked+overhead)": 0.1694,
+      "stage_total": 0.8345,
+      "bs1_tmax_ms": 1.0448,
+      "peak_mem_bs1_MB": 68.2,
+      "bs8_ms": 0.707,
+      "bs8_img_per_s": 11311.8,
+      "bs32_ms": 2.722,
+      "bs32_img_per_s": 11756.3,
+      "peak_mem_all_MB": 485.6,
+      "frac_pct": {
+        "cnn": 21.1,
+        "encoder(3L)": 58.6,
+        "other(unhooked+overhead)": 20.3
+      }
+    }
+  ]
+}

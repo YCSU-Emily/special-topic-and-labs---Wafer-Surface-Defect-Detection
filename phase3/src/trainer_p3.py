@@ -25,11 +25,14 @@ from common import (CNN, EXPECTED_CLASSES, build_datasets, count_parameters,
 
 def make_loader_p3(dataset, batch_size=16, shuffle=False, num_workers=4,
                    augment_rotation=False, rotation_degrees=180,
-                   contrast_jitter=0.0):
-    """Train split gets rotation + contrast augmentation; valid/test always
-    the plain eval pipeline (augmentation can never leak)."""
+                   contrast_jitter=0.0, style_jitter=None):
+    """Train split gets rotation + contrast (+ optional Fourier style)
+    augmentation; valid/test always the plain eval pipeline (augmentation
+    can never leak). style_jitter: dict of StyleAmpJitter kwargs or None
+    (Phase 3-D1, additive — default off keeps A-cycle behavior)."""
     is_train = dataset.root.split(os.sep)[-1] == "train"
-    if is_train and (augment_rotation or contrast_jitter > 0):
+    if is_train and (augment_rotation or contrast_jitter > 0
+                     or style_jitter):
         ops = []
         if augment_rotation:
             ops.append(transforms.RandomRotation(degrees=rotation_degrees))
@@ -38,6 +41,9 @@ def make_loader_p3(dataset, batch_size=16, shuffle=False, num_workers=4,
                                               contrast=contrast_jitter,
                                               saturation=0.0, hue=0.0))
         ops += [transforms.Resize((224, 224)), transforms.ToTensor()]
+        if style_jitter:
+            from style_aug import StyleAmpJitter
+            ops.append(StyleAmpJitter(**style_jitter))
         tf = transforms.Compose(ops)
     else:
         tf = get_transforms(False)
@@ -73,7 +79,7 @@ def run_training_p3(model_name, channels=(16, 32, 64),
                     epochs=20, batch_size=16, lr=1e-3, seed=42,
                     data_root=None, num_workers=4, model_type="cnn",
                     retention=1.0, loss="ce", model_kwargs=None,
-                    contrast_jitter=0.0):
+                    contrast_jitter=0.0, style_jitter=None):
     from common import DEFAULT_DATA_ROOT
     data_root = data_root or DEFAULT_DATA_ROOT
     device = get_device()
@@ -85,6 +91,7 @@ def run_training_p3(model_name, channels=(16, 32, 64),
         "augment_rotation": augment_rotation,
         "rotation_degrees": rotation_degrees if augment_rotation else None,
         "contrast_jitter": contrast_jitter,
+        "style_jitter": style_jitter,
         "epochs": epochs, "batch_size": batch_size, "lr": lr, "seed": seed,
         "optimizer": "Adam",
         "loss": "FocalLoss(gamma=2)" if loss == "focal" else "CrossEntropyLoss",
@@ -101,7 +108,8 @@ def run_training_p3(model_name, channels=(16, 32, 64),
                                   num_workers=num_workers,
                                   augment_rotation=augment_rotation,
                                   rotation_degrees=rotation_degrees,
-                                  contrast_jitter=contrast_jitter)
+                                  contrast_jitter=contrast_jitter,
+                                  style_jitter=style_jitter)
     valid_loader = make_loader_p3(valid_ds, batch_size, shuffle=False,
                                   num_workers=num_workers)
 

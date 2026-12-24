@@ -1,0 +1,3 @@
+head,best_val_acc,best_epoch,test_acc,test_f1_macro,worst_class,worst_class_recall,bs1_latency_ms_median,speedup_vs_full,head_params
+linear,0.8048,15,0.812,0.8074,Local,0.3974,0.2096,3.091,1161
+mlp,0.8903,13,0.886,0.8873,Edge-Loc,0.641,0.2331,2.779,17673

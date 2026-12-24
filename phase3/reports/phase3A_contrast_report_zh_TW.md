@@ -78,7 +78,7 @@ Phase 1/2 完全相同：Adam 1e-3、bs16、20ep、seed 42、best-by-val）：
 |---|---|---|---|---|
 | **e7_caug** | E7 recipe + caug（SE+rot+focal） | 0.9872 @ep13 | 651,193 | ~270s |
 | ms_rot_se_caug | E7 − focal + caug | 0.9872 @ep14 | 651,193 | 274s |
-| **ms_nose_rot_caug** | E7 − SE + rot aug + caug | 0.9886 @ep19 | 646,953 | 255s |
+| **ms_nose_rot_caug** | E7 − SE − focal（CE loss）+ rot aug + caug | 0.9886 @ep19 | 646,953 | 255s |
 
 控制組（無新訓練）：既有 E7 / ms_nose / hybrid。完整訓練紀錄（history CSV）
 與 config JSON 存於 `phase3/results/`（規則 3/5）。

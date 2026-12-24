@@ -1,0 +1,127 @@
+{
+  "config": {
+    "device": "cuda",
+    "torch": "2.14.1+cu130",
+    "protocol": "bs1 warmup50+200 median, perf_counter+sync; test acc single pass",
+    "warmup": 50,
+    "iters": 200
+  },
+  "rows": [
+    {
+      "model": "ms_nose_rot_caug",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "variant": "eager",
+      "bs1_ms_median": 0.6895,
+      "bs1_ms_min": 0.6318,
+      "bs1_ms_p95": 0.8157,
+      "test_acc": 0.9858,
+      "compile_s": null,
+      "bs8_ms": 0.791,
+      "bs8_img_per_s": 10109.4
+    },
+    {
+      "model": "ms_nose_rot_caug",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "variant": "compile_default",
+      "bs1_ms_median": 0.5196,
+      "bs1_ms_min": 0.4709,
+      "bs1_ms_p95": 0.6261,
+      "test_acc": 0.9858,
+      "compile_s": 4.6,
+      "bs8_ms": 0.76,
+      "bs8_img_per_s": 10523.3,
+      "speedup_vs_eager": 1.327
+    },
+    {
+      "model": "ms_nose_rot_caug",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "variant": "compile_overhead",
+      "bs1_ms_median": 0.3471,
+      "bs1_ms_min": 0.3375,
+      "bs1_ms_p95": 0.458,
+      "test_acc": null,
+      "note": "latency-only (cudagraphs); accuracy on compile_default",
+      "speedup_vs_eager": 1.987
+    },
+    {
+      "model": "ms_nose_rot_caug",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "variant": "fp16_eager",
+      "bs1_ms_median": 0.6812,
+      "bs1_ms_min": 0.6337,
+      "bs1_ms_p95": 0.8238,
+      "test_acc": 0.9858,
+      "compile_s": null,
+      "speedup_vs_eager": 1.012
+    },
+    {
+      "model": "ms_nose_rot_caug",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "variant": "fp16_compile",
+      "bs1_ms_median": 0.4761,
+      "bs1_ms_min": 0.4447,
+      "bs1_ms_p95": 0.5535,
+      "test_acc": 0.9858,
+      "compile_s": 1.6,
+      "speedup_vs_eager": 1.448
+    },
+    {
+      "model": "ms_rot_se_focal",
+      "checkpoint": "models/ms_rot_se_focal_best.pth",
+      "variant": "eager",
+      "bs1_ms_median": 0.7533,
+      "bs1_ms_min": 0.6939,
+      "bs1_ms_p95": 0.8902,
+      "test_acc": 0.9915,
+      "compile_s": null,
+      "bs8_ms": 0.815,
+      "bs8_img_per_s": 9818.7
+    },
+    {
+      "model": "ms_rot_se_focal",
+      "checkpoint": "models/ms_rot_se_focal_best.pth",
+      "variant": "compile_default",
+      "bs1_ms_median": 0.5517,
+      "bs1_ms_min": 0.5119,
+      "bs1_ms_p95": 0.6319,
+      "test_acc": 0.9915,
+      "compile_s": 1.6,
+      "bs8_ms": 0.795,
+      "bs8_img_per_s": 10057.5,
+      "speedup_vs_eager": 1.365
+    },
+    {
+      "model": "ms_rot_se_focal",
+      "checkpoint": "models/ms_rot_se_focal_best.pth",
+      "variant": "compile_overhead",
+      "bs1_ms_median": 0.3599,
+      "bs1_ms_min": 0.3538,
+      "bs1_ms_p95": 0.4597,
+      "test_acc": null,
+      "note": "latency-only (cudagraphs); accuracy on compile_default",
+      "speedup_vs_eager": 2.093
+    },
+    {
+      "model": "ms_rot_se_focal",
+      "checkpoint": "models/ms_rot_se_focal_best.pth",
+      "variant": "fp16_eager",
+      "bs1_ms_median": 0.7383,
+      "bs1_ms_min": 0.684,
+      "bs1_ms_p95": 0.8361,
+      "test_acc": 0.9915,
+      "compile_s": null,
+      "speedup_vs_eager": 1.02
+    },
+    {
+      "model": "ms_rot_se_focal",
+      "checkpoint": "models/ms_rot_se_focal_best.pth",
+      "variant": "fp16_compile",
+      "bs1_ms_median": 0.8155,
+      "bs1_ms_min": 0.761,
+      "bs1_ms_p95": 0.9222,
+      "test_acc": 0.9915,
+      "compile_s": 0.0,
+      "speedup_vs_eager": 0.924
+    }
+  ]
+}
