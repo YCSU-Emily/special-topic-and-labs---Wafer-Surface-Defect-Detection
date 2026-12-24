@@ -46,6 +46,8 @@ contrast_jitter 0.5、20ep、bs16、Adam 1e-3、seed42、best-by-val），
 與 u (3,H,Wf) 广播产生 4D 输出 → collate stack 失败。单元测试定位
 （forced-jitter 路径输出 (1,3,224,224)）→ mask 降为 (1,H,Wf) 修复 →
 验证通过（形状/range/非恒等）→ 重训成功。修复前無任何结果被使用。
+原始 traceback 存檔：`results/train_style_aug_crashed_run_traceback.txt`
+（首次 run 的 log 被成功重跑的 tee 覆盖，故从进程记录保留）。
 
 ## 3. D2：Proxy Shift Suite（Phase 2 协议，11 条件 × 6 模型）
 
