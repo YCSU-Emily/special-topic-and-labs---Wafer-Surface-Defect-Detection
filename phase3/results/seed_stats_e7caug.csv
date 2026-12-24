@@ -1,0 +1,11 @@
+model,seed,checkpoint,clean_acc,clean_f1m,clean_normal,contrast_x0.7_acc,contrast_x0.7_f1m,contrast_x0.7_normal,contrast_x0.5_acc,contrast_x0.5_f1m,contrast_x0.5_normal,rot135_acc,rot135_f1m,rot135_normal
+e7_caug,42,phase3/models/e7_caug_best.pth,0.9915,0.9915,1.0,0.9915,0.9915,1.0,0.9772,0.9772,1.0,0.9886,0.9886,1.0
+e7_caug,43,phase3/models/e7_caug_s43_best.pth,0.9915,0.9915,1.0,0.9915,0.9915,1.0,0.9915,0.9915,1.0,0.99,0.99,1.0
+e7_caug,44,phase3/models/e7_caug_s44_best.pth,0.9886,0.9886,0.9744,0.9872,0.9872,0.9872,0.99,0.99,1.0,0.9915,0.9915,0.9872
+e7_caug,45,phase3/models/e7_caug_s45_best.pth,0.99,0.99,1.0,0.9872,0.9872,1.0,0.9872,0.9872,1.0,0.9915,0.9915,1.0
+e7_caug,46,phase3/models/e7_caug_s46_best.pth,0.9872,0.9872,1.0,0.9872,0.9872,1.0,0.9829,0.9829,1.0,0.99,0.99,1.0
+ms_rot_se_focal,42,models/ms_rot_se_focal_best.pth,0.9915,0.9915,1.0,0.8746,0.8397,0.0,0.5228,0.4711,0.0,0.9872,0.9872,1.0
+ms_rot_se_focal,43,phase2/models/ms_rot_se_focal_s43_best.pth,0.9915,0.9915,1.0,0.8632,0.8303,0.0,0.6866,0.6709,0.0,0.9886,0.9886,1.0
+ms_rot_se_focal,44,phase2/models/ms_rot_se_focal_s44_best.pth,0.99,0.99,1.0,0.8006,0.7987,1.0,0.2593,0.2081,0.9487,0.9872,0.9872,1.0
+ms_rot_se_focal,45,phase2/models/ms_rot_se_focal_s45_best.pth,0.9829,0.9827,1.0,0.9829,0.9828,1.0,0.9701,0.9701,1.0,0.9858,0.9857,1.0
+ms_rot_se_focal,46,phase2/models/ms_rot_se_focal_s46_best.pth,0.9929,0.9929,1.0,0.9701,0.9703,0.9103,0.7165,0.709,0.359,0.9915,0.9915,1.0

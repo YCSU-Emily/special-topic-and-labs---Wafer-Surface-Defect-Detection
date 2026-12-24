@@ -1,0 +1,36 @@
+{
+  "phase": 3,
+  "model_name": "e7_caug_s45",
+  "model_type": "hybrid_ms",
+  "channels": [
+    16,
+    32,
+    64
+  ],
+  "retention": 1.0,
+  "augment_rotation": true,
+  "rotation_degrees": 180,
+  "contrast_jitter": 0.5,
+  "epochs": 20,
+  "batch_size": 16,
+  "lr": 0.001,
+  "seed": 45,
+  "optimizer": "Adam",
+  "loss": "FocalLoss(gamma=2)",
+  "model_kwargs": {
+    "use_se": true
+  },
+  "input_resolution": [
+    224,
+    224
+  ],
+  "device": "cuda",
+  "timestamp": "2026-12-24 10:32:07 CST",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "num_parameters": 651193,
+  "best_epoch": 20,
+  "best_val_accuracy": 0.9914529914529915,
+  "checkpoint": "/home/emily/Wafer_Defect_Project/project/phase3/models/e7_caug_s45_best.pth"
+}

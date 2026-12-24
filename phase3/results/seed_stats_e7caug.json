@@ -1,0 +1,466 @@
+{
+  "config": {
+    "purpose": "seed reliability measurement (selection was valid-based)",
+    "spec": {
+      "model_type": "hybrid_ms",
+      "loss": "focal",
+      "augment_rotation": true,
+      "model_kwargs": {
+        "use_se": true
+      },
+      "contrast_jitter": 0.5
+    },
+    "new_seeds": [
+      43,
+      44,
+      45,
+      46
+    ],
+    "conditions": [
+      "clean",
+      "contrast_x0.7",
+      "contrast_x0.5",
+      "rot135"
+    ]
+  },
+  "rows": [
+    {
+      "model": "e7_caug",
+      "seed": 42,
+      "checkpoint": "phase3/models/e7_caug_best.pth",
+      "clean": {
+        "accuracy": 0.9915,
+        "f1_macro": 0.9915,
+        "worst_class": "Edge-Loc",
+        "normal_recall": 1.0
+      },
+      "contrast_x0.7": {
+        "accuracy": 0.9915,
+        "f1_macro": 0.9915,
+        "worst_class": "Near-Full",
+        "normal_recall": 1.0
+      },
+      "contrast_x0.5": {
+        "accuracy": 0.9772,
+        "f1_macro": 0.9772,
+        "worst_class": "Near-Full",
+        "normal_recall": 1.0
+      },
+      "rot135": {
+        "accuracy": 0.9886,
+        "f1_macro": 0.9886,
+        "worst_class": "Random",
+        "normal_recall": 1.0
+      }
+    },
+    {
+      "model": "e7_caug",
+      "seed": 43,
+      "checkpoint": "phase3/models/e7_caug_s43_best.pth",
+      "clean": {
+        "accuracy": 0.9915,
+        "f1_macro": 0.9915,
+        "worst_class": "Random",
+        "normal_recall": 1.0
+      },
+      "contrast_x0.7": {
+        "accuracy": 0.9915,
+        "f1_macro": 0.9915,
+        "worst_class": "Random",
+        "normal_recall": 1.0
+      },
+      "contrast_x0.5": {
+        "accuracy": 0.9915,
+        "f1_macro": 0.9915,
+        "worst_class": "Random",
+        "normal_recall": 1.0
+      },
+      "rot135": {
+        "accuracy": 0.99,
+        "f1_macro": 0.99,
+        "worst_class": "Random",
+        "normal_recall": 1.0
+      }
+    },
+    {
+      "model": "e7_caug",
+      "seed": 44,
+      "checkpoint": "phase3/models/e7_caug_s44_best.pth",
+      "clean": {
+        "accuracy": 0.9886,
+        "f1_macro": 0.9886,
+        "worst_class": "Edge-Loc",
+        "normal_recall": 0.9744
+      },
+      "contrast_x0.7": {
+        "accuracy": 0.9872,
+        "f1_macro": 0.9872,
+        "worst_class": "Edge-Loc",
+        "normal_recall": 0.9872
+      },
+      "contrast_x0.5": {
+        "accuracy": 0.99,
+        "f1_macro": 0.99,
+        "worst_class": "Near-Full",
+        "normal_recall": 1.0
+      },
+      "rot135": {
+        "accuracy": 0.9915,
+        "f1_macro": 0.9915,
+        "worst_class": "Random",
+        "normal_recall": 0.9872
+      }
+    },
+    {
+      "model": "e7_caug",
+      "seed": 45,
+      "checkpoint": "phase3/models/e7_caug_s45_best.pth",
+      "clean": {
+        "accuracy": 0.99,
+        "f1_macro": 0.99,
+        "worst_class": "Edge-Ring",
+        "normal_recall": 1.0
+      },
+      "contrast_x0.7": {
+        "accuracy": 0.9872,
+        "f1_macro": 0.9872,
+        "worst_class": "Near-Full",
+        "normal_recall": 1.0
+      },
+      "contrast_x0.5": {
+        "accuracy": 0.9872,
+        "f1_macro": 0.9872,
+        "worst_class": "Near-Full",
+        "normal_recall": 1.0
+      },
+      "rot135": {
+        "accuracy": 0.9915,
+        "f1_macro": 0.9915,
+        "worst_class": "Near-Full",
+        "normal_recall": 1.0
+      }
+    },
+    {
+      "model": "e7_caug",
+      "seed": 46,
+      "checkpoint": "phase3/models/e7_caug_s46_best.pth",
+      "clean": {
+        "accuracy": 0.9872,
+        "f1_macro": 0.9872,
+        "worst_class": "Near-Full",
+        "normal_recall": 1.0
+      },
+      "contrast_x0.7": {
+        "accuracy": 0.9872,
+        "f1_macro": 0.9872,
+        "worst_class": "Near-Full",
+        "normal_recall": 1.0
+      },
+      "contrast_x0.5": {
+        "accuracy": 0.9829,
+        "f1_macro": 0.9829,
+        "worst_class": "Near-Full",
+        "normal_recall": 1.0
+      },
+      "rot135": {
+        "accuracy": 0.99,
+        "f1_macro": 0.99,
+        "worst_class": "Near-Full",
+        "normal_recall": 1.0
+      }
+    },
+    {
+      "model": "ms_rot_se_focal",
+      "seed": 42,
+      "checkpoint": "models/ms_rot_se_focal_best.pth",
+      "clean": {
+        "accuracy": 0.9915,
+        "f1_macro": 0.9915,
+        "worst_class": "Random",
+        "normal_recall": 1.0
+      },
+      "contrast_x0.7": {
+        "accuracy": 0.8746,
+        "f1_macro": 0.8397,
+        "worst_class": "Normal",
+        "normal_recall": 0.0
+      },
+      "contrast_x0.5": {
+        "accuracy": 0.5228,
+        "f1_macro": 0.4711,
+        "worst_class": "Normal",
+        "normal_recall": 0.0
+      },
+      "rot135": {
+        "accuracy": 0.9872,
+        "f1_macro": 0.9872,
+        "worst_class": "Random",
+        "normal_recall": 1.0
+      }
+    },
+    {
+      "model": "ms_rot_se_focal",
+      "seed": 43,
+      "checkpoint": "phase2/models/ms_rot_se_focal_s43_best.pth",
+      "clean": {
+        "accuracy": 0.9915,
+        "f1_macro": 0.9915,
+        "worst_class": "Random",
+        "normal_recall": 1.0
+      },
+      "contrast_x0.7": {
+        "accuracy": 0.8632,
+        "f1_macro": 0.8303,
+        "worst_class": "Normal",
+        "normal_recall": 0.0
+      },
+      "contrast_x0.5": {
+        "accuracy": 0.6866,
+        "f1_macro": 0.6709,
+        "worst_class": "Normal",
+        "normal_recall": 0.0
+      },
+      "rot135": {
+        "accuracy": 0.9886,
+        "f1_macro": 0.9886,
+        "worst_class": "Random",
+        "normal_recall": 1.0
+      }
+    },
+    {
+      "model": "ms_rot_se_focal",
+      "seed": 44,
+      "checkpoint": "phase2/models/ms_rot_se_focal_s44_best.pth",
+      "clean": {
+        "accuracy": 0.99,
+        "f1_macro": 0.99,
+        "worst_class": "Random",
+        "normal_recall": 1.0
+      },
+      "contrast_x0.7": {
+        "accuracy": 0.8006,
+        "f1_macro": 0.7987,
+        "worst_class": "Scratch",
+        "normal_recall": 1.0
+      },
+      "contrast_x0.5": {
+        "accuracy": 0.2593,
+        "f1_macro": 0.2081,
+        "worst_class": "Edge-Loc",
+        "normal_recall": 0.9487
+      },
+      "rot135": {
+        "accuracy": 0.9872,
+        "f1_macro": 0.9872,
+        "worst_class": "Random",
+        "normal_recall": 1.0
+      }
+    },
+    {
+      "model": "ms_rot_se_focal",
+      "seed": 45,
+      "checkpoint": "phase2/models/ms_rot_se_focal_s45_best.pth",
+      "clean": {
+        "accuracy": 0.9829,
+        "f1_macro": 0.9827,
+        "worst_class": "Random",
+        "normal_recall": 1.0
+      },
+      "contrast_x0.7": {
+        "accuracy": 0.9829,
+        "f1_macro": 0.9828,
+        "worst_class": "Random",
+        "normal_recall": 1.0
+      },
+      "contrast_x0.5": {
+        "accuracy": 0.9701,
+        "f1_macro": 0.9701,
+        "worst_class": "Near-Full",
+        "normal_recall": 1.0
+      },
+      "rot135": {
+        "accuracy": 0.9858,
+        "f1_macro": 0.9857,
+        "worst_class": "Random",
+        "normal_recall": 1.0
+      }
+    },
+    {
+      "model": "ms_rot_se_focal",
+      "seed": 46,
+      "checkpoint": "phase2/models/ms_rot_se_focal_s46_best.pth",
+      "clean": {
+        "accuracy": 0.9929,
+        "f1_macro": 0.9929,
+        "worst_class": "Random",
+        "normal_recall": 1.0
+      },
+      "contrast_x0.7": {
+        "accuracy": 0.9701,
+        "f1_macro": 0.9703,
+        "worst_class": "Normal",
+        "normal_recall": 0.9103
+      },
+      "contrast_x0.5": {
+        "accuracy": 0.7165,
+        "f1_macro": 0.709,
+        "worst_class": "Scratch",
+        "normal_recall": 0.359
+      },
+      "rot135": {
+        "accuracy": 0.9915,
+        "f1_macro": 0.9915,
+        "worst_class": "Random",
+        "normal_recall": 1.0
+      }
+    }
+  ],
+  "summary": {
+    "e7_caug": {
+      "clean": {
+        "n": 5,
+        "mean": 0.9898,
+        "std": 0.0019,
+        "ci95": [
+          0.9876,
+          0.9919
+        ]
+      },
+      "contrast_x0.7": {
+        "n": 5,
+        "mean": 0.9889,
+        "std": 0.0024,
+        "ci95": [
+          0.9862,
+          0.9916
+        ]
+      },
+      "contrast_x0.5": {
+        "n": 5,
+        "mean": 0.9858,
+        "std": 0.0058,
+        "ci95": [
+          0.9791,
+          0.9924
+        ]
+      },
+      "rot135": {
+        "n": 5,
+        "mean": 0.9903,
+        "std": 0.0012,
+        "ci95": [
+          0.9889,
+          0.9917
+        ]
+      }
+    },
+    "ms_rot_se_focal": {
+      "clean": {
+        "n": 5,
+        "mean": 0.9898,
+        "std": 0.004,
+        "ci95": [
+          0.9852,
+          0.9943
+        ]
+      },
+      "contrast_x0.7": {
+        "n": 5,
+        "mean": 0.8983,
+        "std": 0.0769,
+        "ci95": [
+          0.8099,
+          0.9867
+        ]
+      },
+      "contrast_x0.5": {
+        "n": 5,
+        "mean": 0.6311,
+        "std": 0.2623,
+        "ci95": [
+          0.3294,
+          0.9327
+        ]
+      },
+      "rot135": {
+        "n": 5,
+        "mean": 0.9881,
+        "std": 0.0022,
+        "ci95": [
+          0.9856,
+          0.9905
+        ]
+      }
+    }
+  },
+  "paired_e7caug_minus_e7": {
+    "clean": {
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "n": 5,
+      "mean": 0.0,
+      "std": 0.0046,
+      "ci95": [
+        -0.0053,
+        0.0053
+      ],
+      "p_delta_le_0": 0.8
+    },
+    "contrast_x0.7": {
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "n": 5,
+      "mean": 0.0906,
+      "std": 0.0777,
+      "ci95": [
+        0.0012,
+        0.18
+      ],
+      "p_delta_le_0": 0.0
+    },
+    "contrast_x0.5": {
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "n": 5,
+      "mean": 0.3547,
+      "std": 0.2625,
+      "ci95": [
+        0.0529,
+        0.6565
+      ],
+      "p_delta_le_0": 0.0
+    },
+    "rot135": {
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "n": 5,
+      "mean": 0.0023,
+      "std": 0.0028,
+      "ci95": [
+        -0.001,
+        0.0055
+      ],
+      "p_delta_le_0": 0.2
+    }
+  }
+}

@@ -1,0 +1,259 @@
+
+===== training e7_caug s43 =====
+[e7_caug_s43] epoch  1/20  train_loss=0.6124  val_acc=0.9444  (15.6s)
+[e7_caug_s43] epoch  2/20  train_loss=0.1188  val_acc=0.8946  (13.8s)
+[e7_caug_s43] epoch  3/20  train_loss=0.0940  val_acc=0.9587  (13.7s)
+[e7_caug_s43] epoch  4/20  train_loss=0.0759  val_acc=0.8761  (13.7s)
+[e7_caug_s43] epoch  5/20  train_loss=0.0696  val_acc=0.8775  (13.8s)
+[e7_caug_s43] epoch  6/20  train_loss=0.0658  val_acc=0.9516  (14.1s)
+[e7_caug_s43] epoch  7/20  train_loss=0.0612  val_acc=0.9744  (13.9s)
+[e7_caug_s43] epoch  8/20  train_loss=0.0551  val_acc=0.9729  (14.2s)
+[e7_caug_s43] epoch  9/20  train_loss=0.0647  val_acc=0.9587  (13.8s)
+[e7_caug_s43] epoch 10/20  train_loss=0.0421  val_acc=0.9658  (14.0s)
+[e7_caug_s43] epoch 11/20  train_loss=0.0400  val_acc=0.9060  (14.2s)
+[e7_caug_s43] epoch 12/20  train_loss=0.0451  val_acc=0.9786  (13.8s)
+[e7_caug_s43] epoch 13/20  train_loss=0.0421  val_acc=0.9630  (14.1s)
+[e7_caug_s43] epoch 14/20  train_loss=0.0248  val_acc=0.9843  (13.8s)
+[e7_caug_s43] epoch 15/20  train_loss=0.0236  val_acc=0.9929  (13.8s)
+[e7_caug_s43] epoch 16/20  train_loss=0.0417  val_acc=0.9601  (14.2s)
+[e7_caug_s43] epoch 17/20  train_loss=0.0332  val_acc=0.9858  (13.9s)
+[e7_caug_s43] epoch 18/20  train_loss=0.0276  val_acc=0.9815  (13.9s)
+[e7_caug_s43] epoch 19/20  train_loss=0.0386  val_acc=0.9758  (14.0s)
+[e7_caug_s43] epoch 20/20  train_loss=0.0252  val_acc=0.9886  (14.0s)
+[e7_caug_s43] done. best val_acc=0.9929 @ epoch 15  params=651193  -> /home/emily/Wafer_Defect_Project/project/phase3/models/e7_caug_s43_best.pth
+[timing] s43 wall=281s
+
+===== training e7_caug s44 =====
+[e7_caug_s44] epoch  1/20  train_loss=0.8843  val_acc=0.5271  (14.1s)
+[e7_caug_s44] epoch  2/20  train_loss=0.1701  val_acc=0.8960  (14.4s)
+[e7_caug_s44] epoch  3/20  train_loss=0.0967  val_acc=0.8875  (14.3s)
+[e7_caug_s44] epoch  4/20  train_loss=0.0730  val_acc=0.9630  (14.2s)
+[e7_caug_s44] epoch  5/20  train_loss=0.0806  val_acc=0.9701  (14.4s)
+[e7_caug_s44] epoch  6/20  train_loss=0.0659  val_acc=0.9558  (14.2s)
+[e7_caug_s44] epoch  7/20  train_loss=0.0538  val_acc=0.9687  (19.7s)
+[e7_caug_s44] epoch  8/20  train_loss=0.0330  val_acc=0.9729  (18.6s)
+[e7_caug_s44] epoch  9/20  train_loss=0.0496  val_acc=0.9815  (14.6s)
+[e7_caug_s44] epoch 10/20  train_loss=0.0364  val_acc=0.9772  (24.6s)
+[e7_caug_s44] epoch 11/20  train_loss=0.0413  val_acc=0.9843  (26.6s)
+[e7_caug_s44] epoch 12/20  train_loss=0.0355  val_acc=0.9516  (25.1s)
+[e7_caug_s44] epoch 13/20  train_loss=0.0368  val_acc=0.9886  (23.9s)
+[e7_caug_s44] epoch 14/20  train_loss=0.0262  val_acc=0.9872  (24.7s)
+[e7_caug_s44] epoch 15/20  train_loss=0.0371  val_acc=0.9900  (24.0s)
+[e7_caug_s44] epoch 16/20  train_loss=0.0351  val_acc=0.9744  (25.4s)
+[e7_caug_s44] epoch 17/20  train_loss=0.0249  val_acc=0.9886  (25.5s)
+[e7_caug_s44] epoch 18/20  train_loss=0.0223  val_acc=0.9900  (23.9s)
+[e7_caug_s44] epoch 19/20  train_loss=0.0307  val_acc=0.9430  (24.0s)
+[e7_caug_s44] epoch 20/20  train_loss=0.0343  val_acc=0.9672  (24.8s)
+[e7_caug_s44] done. best val_acc=0.9900 @ epoch 15  params=651193  -> /home/emily/Wafer_Defect_Project/project/phase3/models/e7_caug_s44_best.pth
+[timing] s44 wall=411s
+
+===== training e7_caug s45 =====
+[e7_caug_s45] epoch  1/20  train_loss=0.4409  val_acc=0.8519  (23.5s)
+[e7_caug_s45] epoch  2/20  train_loss=0.1129  val_acc=0.9444  (24.2s)
+[e7_caug_s45] epoch  3/20  train_loss=0.0962  val_acc=0.9373  (26.8s)
+[e7_caug_s45] epoch  4/20  train_loss=0.0676  val_acc=0.9601  (23.1s)
+[e7_caug_s45] epoch  5/20  train_loss=0.0538  val_acc=0.9601  (22.3s)
+[e7_caug_s45] epoch  6/20  train_loss=0.0632  val_acc=0.9701  (24.3s)
+[e7_caug_s45] epoch  7/20  train_loss=0.0648  val_acc=0.9729  (24.5s)
+[e7_caug_s45] epoch  8/20  train_loss=0.0701  val_acc=0.9145  (24.4s)
+[e7_caug_s45] epoch  9/20  train_loss=0.0499  val_acc=0.9516  (23.6s)
+[e7_caug_s45] epoch 10/20  train_loss=0.0684  val_acc=0.9630  (25.1s)
+[e7_caug_s45] epoch 11/20  train_loss=0.0558  val_acc=0.9672  (24.0s)
+[e7_caug_s45] epoch 12/20  train_loss=0.0476  val_acc=0.9843  (24.2s)
+[e7_caug_s45] epoch 13/20  train_loss=0.0271  val_acc=0.9815  (23.2s)
+[e7_caug_s45] epoch 14/20  train_loss=0.0357  val_acc=0.9815  (25.2s)
+[e7_caug_s45] epoch 15/20  train_loss=0.0394  val_acc=0.9402  (24.8s)
+[e7_caug_s45] epoch 16/20  train_loss=0.0328  val_acc=0.9900  (24.9s)
+[e7_caug_s45] epoch 17/20  train_loss=0.0264  val_acc=0.9672  (23.8s)
+[e7_caug_s45] epoch 18/20  train_loss=0.0360  val_acc=0.8689  (24.3s)
+[e7_caug_s45] epoch 19/20  train_loss=0.0304  val_acc=0.9815  (24.2s)
+[e7_caug_s45] epoch 20/20  train_loss=0.0171  val_acc=0.9915  (23.5s)
+[e7_caug_s45] done. best val_acc=0.9915 @ epoch 20  params=651193  -> /home/emily/Wafer_Defect_Project/project/phase3/models/e7_caug_s45_best.pth
+[timing] s45 wall=484s
+
+===== training e7_caug s46 =====
+[e7_caug_s46] epoch  1/20  train_loss=0.6740  val_acc=0.8746  (24.8s)
+[e7_caug_s46] epoch  2/20  train_loss=0.1037  val_acc=0.9459  (25.1s)
+[e7_caug_s46] epoch  3/20  train_loss=0.0853  val_acc=0.8348  (24.5s)
+[e7_caug_s46] epoch  4/20  train_loss=0.0737  val_acc=0.9715  (24.7s)
+[e7_caug_s46] epoch  5/20  train_loss=0.0649  val_acc=0.9615  (24.4s)
+[e7_caug_s46] epoch  6/20  train_loss=0.0656  val_acc=0.9715  (23.6s)
+[e7_caug_s46] epoch  7/20  train_loss=0.0497  val_acc=0.9744  (23.9s)
+[e7_caug_s46] epoch  8/20  train_loss=0.0465  val_acc=0.9815  (24.3s)
+[e7_caug_s46] epoch  9/20  train_loss=0.0459  val_acc=0.9715  (23.6s)
+[e7_caug_s46] epoch 10/20  train_loss=0.0269  val_acc=0.9772  (23.9s)
+[e7_caug_s46] epoch 11/20  train_loss=0.0418  val_acc=0.9815  (24.6s)
+[e7_caug_s46] epoch 12/20  train_loss=0.0261  val_acc=0.9715  (23.9s)
+[e7_caug_s46] epoch 13/20  train_loss=0.0233  val_acc=0.9915  (23.4s)
+[e7_caug_s46] epoch 14/20  train_loss=0.0332  val_acc=0.9915  (24.5s)
+[e7_caug_s46] epoch 15/20  train_loss=0.0276  val_acc=0.9886  (24.2s)
+[e7_caug_s46] epoch 16/20  train_loss=0.0219  val_acc=0.9801  (22.9s)
+[e7_caug_s46] epoch 17/20  train_loss=0.0274  val_acc=0.9886  (25.1s)
+[e7_caug_s46] epoch 18/20  train_loss=0.0208  val_acc=0.9801  (23.8s)
+[e7_caug_s46] epoch 19/20  train_loss=0.0362  val_acc=0.9188  (24.0s)
+[e7_caug_s46] epoch 20/20  train_loss=0.0286  val_acc=0.9858  (25.4s)
+[e7_caug_s46] done. best val_acc=0.9915 @ epoch 13  params=651193  -> /home/emily/Wafer_Defect_Project/project/phase3/models/e7_caug_s46_best.pth
+[timing] s46 wall=485s
+[seed] e7_caug          s42 clean=0.9915 contrast_x0.7=0.9915 contrast_x0.5=0.9772 rot135=0.9886
+[seed] e7_caug          s43 clean=0.9915 contrast_x0.7=0.9915 contrast_x0.5=0.9915 rot135=0.99
+[seed] e7_caug          s44 clean=0.9886 contrast_x0.7=0.9872 contrast_x0.5=0.99 rot135=0.9915
+[seed] e7_caug          s45 clean=0.99 contrast_x0.7=0.9872 contrast_x0.5=0.9872 rot135=0.9915
+[seed] e7_caug          s46 clean=0.9872 contrast_x0.7=0.9872 contrast_x0.5=0.9829 rot135=0.99
+[seed] ms_rot_se_focal  s42 clean=0.9915 contrast_x0.7=0.8746 contrast_x0.5=0.5228 rot135=0.9872
+[seed] ms_rot_se_focal  s43 clean=0.9915 contrast_x0.7=0.8632 contrast_x0.5=0.6866 rot135=0.9886
+[seed] ms_rot_se_focal  s44 clean=0.99 contrast_x0.7=0.8006 contrast_x0.5=0.2593 rot135=0.9872
+[seed] ms_rot_se_focal  s45 clean=0.9829 contrast_x0.7=0.9829 contrast_x0.5=0.9701 rot135=0.9858
+[seed] ms_rot_se_focal  s46 clean=0.9929 contrast_x0.7=0.9701 contrast_x0.5=0.7165 rot135=0.9915
+
+=== SEED SUMMARY (e7_caug vs E7) ===
+{
+  "summary": {
+    "e7_caug": {
+      "clean": {
+        "n": 5,
+        "mean": 0.9898,
+        "std": 0.0019,
+        "ci95": [
+          0.9876,
+          0.9919
+        ]
+      },
+      "contrast_x0.7": {
+        "n": 5,
+        "mean": 0.9889,
+        "std": 0.0024,
+        "ci95": [
+          0.9862,
+          0.9916
+        ]
+      },
+      "contrast_x0.5": {
+        "n": 5,
+        "mean": 0.9858,
+        "std": 0.0058,
+        "ci95": [
+          0.9791,
+          0.9924
+        ]
+      },
+      "rot135": {
+        "n": 5,
+        "mean": 0.9903,
+        "std": 0.0012,
+        "ci95": [
+          0.9889,
+          0.9917
+        ]
+      }
+    },
+    "ms_rot_se_focal": {
+      "clean": {
+        "n": 5,
+        "mean": 0.9898,
+        "std": 0.004,
+        "ci95": [
+          0.9852,
+          0.9943
+        ]
+      },
+      "contrast_x0.7": {
+        "n": 5,
+        "mean": 0.8983,
+        "std": 0.0769,
+        "ci95": [
+          0.8099,
+          0.9867
+        ]
+      },
+      "contrast_x0.5": {
+        "n": 5,
+        "mean": 0.6311,
+        "std": 0.2623,
+        "ci95": [
+          0.3294,
+          0.9327
+        ]
+      },
+      "rot135": {
+        "n": 5,
+        "mean": 0.9881,
+        "std": 0.0022,
+        "ci95": [
+          0.9856,
+          0.9905
+        ]
+      }
+    }
+  },
+  "paired": {
+    "clean": {
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "n": 5,
+      "mean": 0.0,
+      "std": 0.0046,
+      "ci95": [
+        -0.0053,
+        0.0053
+      ],
+      "p_delta_le_0": 0.8
+    },
+    "contrast_x0.7": {
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "n": 5,
+      "mean": 0.0906,
+      "std": 0.0777,
+      "ci95": [
+        0.0012,
+        0.18
+      ],
+      "p_delta_le_0": 0.0
+    },
+    "contrast_x0.5": {
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "n": 5,
+      "mean": 0.3547,
+      "std": 0.2625,
+      "ci95": [
+        0.0529,
+        0.6565
+      ],
+      "p_delta_le_0": 0.0
+    },
+    "rot135": {
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "n": 5,
+      "mean": 0.0023,
+      "std": 0.0028,
+      "ci95": [
+        -0.001,
+        0.0055
+      ],
+      "p_delta_le_0": 0.2
+    }
+  }
+}
+saved /home/emily/Wafer_Defect_Project/project/phase3/results/seed_stats_e7caug.csv and /home/emily/Wafer_Defect_Project/project/phase3/results/seed_stats_e7caug.json
