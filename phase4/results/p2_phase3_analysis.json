@@ -1,0 +1,199 @@
+{
+  "purpose": "Part-A grounding analysis for the P2 Phase-3 protocol design (valid-only; no test computation)",
+  "saturation": {
+    "n_configs": 45,
+    "selection_mean72": {
+      "min": 0.989041,
+      "median": 0.997397,
+      "max": 0.998415,
+      "std": 0.002023,
+      "iqr": 0.002173,
+      "n_within_0.001_of_max": 21,
+      "n_within_0.005_of_max": 42
+    },
+    "per_cell_3240": {
+      "min": 0.848009,
+      "q05": 0.987296,
+      "median": 0.998591,
+      "q95": 1.0,
+      "max": 1.0,
+      "frac_ge_0.999": 0.4284,
+      "frac_ge_0.99": 0.9225,
+      "frac_lt_0.95": 0.0034,
+      "frac_eq_1.0": 0.1809
+    },
+    "variance_compression": {
+      "pearson_mean72_vs_ceiling_frac": 0.5993,
+      "mean_ceiling_frac_per_config": 0.4284,
+      "interpretation": "r>0 => configs with higher selection means push MORE cells to the ceiling (variance collapse at the scale top): top-band mean differences reflect saturation extent, not discrimination"
+    }
+  },
+  "per_class_pseudo_difficulty": {
+    "anchor_cls_shared_0.0": {
+      "Center": 0.999354,
+      "Donut": 0.998811,
+      "Edge-Loc": 0.995533,
+      "Edge-Ring": 0.988459,
+      "Local": 0.997053,
+      "Near-Full": 0.999325,
+      "Normal": 0.99297,
+      "Random": 0.996622,
+      "Scratch": 0.993291
+    },
+    "anchor_rank_easiest_to_hardest": [
+      "Edge-Ring",
+      "Normal",
+      "Scratch",
+      "Edge-Loc",
+      "Random",
+      "Local",
+      "Donut",
+      "Near-Full",
+      "Center"
+    ],
+    "all_configs_avg": {
+      "Center": 0.99951,
+      "Donut": 0.99876,
+      "Edge-Loc": 0.994674,
+      "Edge-Ring": 0.992278,
+      "Local": 0.996994,
+      "Near-Full": 0.999298,
+      "Normal": 0.995781,
+      "Random": 0.996414,
+      "Scratch": 0.996323
+    },
+    "all_configs_rank_easiest_to_hardest": [
+      "Edge-Ring",
+      "Edge-Loc",
+      "Normal",
+      "Scratch",
+      "Random",
+      "Local",
+      "Donut",
+      "Near-Full",
+      "Center"
+    ]
+  },
+  "fold_stability_per_config_std_of_fold_means": {
+    "mean": 0.001194,
+    "median": 0.000795,
+    "max": 0.005825,
+    "per_config": {
+      "cls|shared|0.0": 0.000946,
+      "cls|shared|0.1": 0.000761,
+      "cls|shared|0.3": 0.000801,
+      "cls|shared|0.5": 0.000781,
+      "cls|shared|0.7": 0.000805,
+      "cls|class_wise|0.0": 0.005825,
+      "cls|class_wise|0.1": 0.001253,
+      "cls|class_wise|0.3": 0.000492,
+      "cls|class_wise|0.5": 0.000274,
+      "cls|class_wise|0.7": 0.000342,
+      "cls|global|0.0": 0.001112,
+      "cls|global|0.1": 0.000689,
+      "cls|global|0.3": 0.000677,
+      "cls|global|0.5": 0.001065,
+      "cls|global|0.7": 0.001722,
+      "penult|shared|0.0": 0.001337,
+      "penult|shared|0.1": 0.000641,
+      "penult|shared|0.3": 0.000709,
+      "penult|shared|0.5": 0.000731,
+      "penult|shared|0.7": 0.000886,
+      "penult|class_wise|0.0": 0.0039,
+      "penult|class_wise|0.1": 0.000897,
+      "penult|class_wise|0.3": 0.000671,
+      "penult|class_wise|0.5": 0.000691,
+      "penult|class_wise|0.7": 0.000774,
+      "penult|global|0.0": 0.001305,
+      "penult|global|0.1": 0.000684,
+      "penult|global|0.3": 0.001179,
+      "penult|global|0.5": 0.002208,
+      "penult|global|0.7": 0.003076,
+      "concat|shared|0.0": 0.000904,
+      "concat|shared|0.1": 0.000718,
+      "concat|shared|0.3": 0.000777,
+      "concat|shared|0.5": 0.000773,
+      "concat|shared|0.7": 0.000747,
+      "concat|class_wise|0.0": 0.004251,
+      "concat|class_wise|0.1": 0.002018,
+      "concat|class_wise|0.3": 0.000849,
+      "concat|class_wise|0.5": 0.000469,
+      "concat|class_wise|0.7": 0.000311,
+      "concat|global|0.0": 0.000958,
+      "concat|global|0.1": 0.000637,
+      "concat|global|0.3": 0.000679,
+      "concat|global|0.5": 0.000795,
+      "concat|global|0.7": 0.001599
+    }
+  },
+  "class_balance": {
+    "max_class_deviation_from_config_mean": {
+      "mean_over_configs": 0.006611,
+      "max_over_configs": 0.022972
+    },
+    "global_per_class_mean_all_configs": {
+      "Center": 0.99951,
+      "Donut": 0.99876,
+      "Edge-Loc": 0.994674,
+      "Edge-Ring": 0.992278,
+      "Local": 0.996994,
+      "Near-Full": 0.999298,
+      "Normal": 0.995781,
+      "Random": 0.996414,
+      "Scratch": 0.996323
+    }
+  },
+  "mechanism_probe": {
+    "within_class_trace_train_cls": {
+      "Center": 5.116,
+      "Donut": 4.853,
+      "Edge-Loc": 9.401,
+      "Edge-Ring": 2.018,
+      "Local": 8.347,
+      "Near-Full": 9.197,
+      "Normal": 2.916,
+      "Random": 26.339,
+      "Scratch": 4.038
+    },
+    "pearson_trace_vs_anchor_difficulty": 0.3182,
+    "interpretation": "weak positive r (+0.32, n=9, not significant): more spread classes (high within-class trace) tend to be EASIER in pseudo-OOD; compact classes (e.g. Edge-Ring trace=2.0) are the pseudo-hardest. Pseudo difficulty is partly a geometric artifact of within-class spread; true LOCO difficulty is driven by semantic novelty"
+  },
+  "per_class_validity_diagnostic": {
+    "spearman_pseudo_vs_true": 0.45,
+    "p_value": 0.2242,
+    "note": "post-hoc validity diagnostic on ESTABLISHED numbers; protocol set NOT tuned by this correlation"
+  },
+  "established_context_only": {
+    "true_loco_per_class_test_auroc_cls_maha": {
+      "Center": 0.9124,
+      "Donut": 0.9666,
+      "Edge-Loc": 0.8079,
+      "Edge-Ring": 0.7336,
+      "Local": 0.9863,
+      "Near-Full": 0.9472,
+      "Normal": 0.6366,
+      "Random": 0.9421,
+      "Scratch": 0.9854
+    },
+    "true_rank_hardest_to_easiest": [
+      "Normal",
+      "Edge-Ring",
+      "Edge-Loc",
+      "Center",
+      "Random",
+      "Near-Full",
+      "Donut",
+      "Scratch",
+      "Local"
+    ],
+    "pseudo_range": [
+      0.848,
+      1.0
+    ],
+    "true_range": [
+      0.6366,
+      0.9863
+    ],
+    "note": "established Phase-1 numbers cited as motivation context only; no design parameter tuned to test"
+  }
+}

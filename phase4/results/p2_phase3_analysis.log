@@ -1,0 +1,4 @@
+[p2p3a] saturation: mean72 [0.9890, 0.9984] std=0.00202 | cells median=0.9986 frac>=0.999=0.428 frac==1.0=0.181 compression_r=0.599
+[p2p3a] saved /home/emily/Wafer_Defect_Project/project/phase4/results/p2_phase3_analysis.json
+[p2p3a] anchor per-class pseudo difficulty (easiest->hardest): Edge-Ring=0.9885 < Normal=0.9930 < Scratch=0.9933 < Edge-Loc=0.9955 < Random=0.9966 < Local=0.9971 < Donut=0.9988 < Near-Full=0.9993 < Center=0.9994
+[p2p3a] trace-vs-difficulty r=0.318 | true range [0.6366, 0.9863] vs pseudo range [0.8480, 1.0000]
