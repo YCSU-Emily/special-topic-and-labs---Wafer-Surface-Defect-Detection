@@ -1,0 +1,11 @@
+{
+  "n_checks": 9,
+  "fails": [],
+  "notes": [
+    "cls+maha 9-fold mean: p2=0.8798 p3=0.8798; max per-fold |d|=0.0001"
+  ],
+  "selfcheck_max_abs_diff": 0.00010000000000010001,
+  "cls_maha_mean_p2": 0.8798,
+  "cls_maha_mean_p3": 0.8798,
+  "verdict": "PASS"
+}

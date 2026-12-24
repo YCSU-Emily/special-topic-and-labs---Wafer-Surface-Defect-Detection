@@ -1,0 +1,1390 @@
+=== A. SELF-CHECK cls+maha (tol per fold = 0.002) ===
+[PASS] selfcheck[Center] p3=0.9124 p2=0.9124 |d|=0.0000
+[PASS] selfcheck_flag[Center] stored pass=True
+[PASS] selfcheck[Donut] p3=0.9666 p2=0.9666 |d|=0.0000
+[PASS] selfcheck_flag[Donut] stored pass=True
+[PASS] selfcheck[Edge-Loc] p3=0.8079 p2=0.8079 |d|=0.0000
+[PASS] selfcheck_flag[Edge-Loc] stored pass=True
+[PASS] selfcheck[Edge-Ring] p3=0.7336 p2=0.7336 |d|=0.0000
+[PASS] selfcheck_flag[Edge-Ring] stored pass=True
+[PASS] selfcheck[Local] p3=0.9863 p2=0.9863 |d|=0.0000
+[PASS] selfcheck_flag[Local] stored pass=True
+[PASS] selfcheck[Near-Full] p3=0.9472 p2=0.9472 |d|=0.0000
+[PASS] selfcheck_flag[Near-Full] stored pass=True
+[PASS] selfcheck[Normal] p3=0.6365 p2=0.6366 |d|=0.0001
+[PASS] selfcheck_flag[Normal] stored pass=True
+[PASS] selfcheck[Random] p3=0.9421 p2=0.9421 |d|=0.0000
+[PASS] selfcheck_flag[Random] stored pass=True
+[PASS] selfcheck[Scratch] p3=0.9854 p2=0.9854 |d|=0.0000
+[PASS] selfcheck_flag[Scratch] stored pass=True
+[PASS] selfcheck_mean_vs_0.8798 p2_mean=0.8798 p3_mean=0.8798 (headline 0.8798)
+=== B. known_acc parity vs Phase 3 ===
+[PASS] known_acc[Center] p3=0.9824 p2=0.9824
+[PASS] known_acc[Donut] p3=0.9840 p2=0.9840
+[PASS] known_acc[Edge-Loc] p3=0.9792 p2=0.9792
+[PASS] known_acc[Edge-Ring] p3=0.9840 p2=0.9840
+[PASS] known_acc[Local] p3=0.9856 p2=0.9856
+[PASS] known_acc[Near-Full] p3=0.9888 p2=0.9888
+[PASS] known_acc[Normal] p3=0.9904 p2=0.9904
+[PASS] known_acc[Random] p3=0.9952 p2=0.9952
+[PASS] known_acc[Scratch] p3=0.9824 p2=0.9824
+=== C. completeness / NaN / range ===
+[PASS] cell[Center:cls:maha:auroc] v=0.9124
+[PASS] cell[Center:cls:maha:aupr] v=0.4872
+[PASS] cell[Center:cls:maha:fpr95] v=0.2676
+[PASS] cell[Center:cls:maha:tpr_at_fpr5] v=0.5769
+[PASS] cell[Center:cls:maha:thr_valid] v=138.6902
+[PASS] cell[Center:cls:knn:auroc] v=0.8352
+[PASS] cell[Center:cls:knn:aupr] v=0.3449
+[PASS] cell[Center:cls:knn:fpr95] v=0.5016
+[PASS] cell[Center:cls:knn:tpr_at_fpr5] v=0.3333
+[PASS] cell[Center:cls:knn:thr_valid] v=1.6612
+[PASS] cell[Center:cls:cosine:auroc] v=0.6856
+[PASS] cell[Center:cls:cosine:aupr] v=0.1704
+[PASS] cell[Center:cls:cosine:fpr95] v=0.7035
+[PASS] cell[Center:cls:cosine:tpr_at_fpr5] v=0.0385
+[PASS] cell[Center:cls:cosine:thr_valid] v=0.0756
+[PASS] cell[Center:gap:maha:auroc] v=0.4106
+[PASS] cell[Center:gap:maha:aupr] v=0.0879
+[PASS] cell[Center:gap:maha:fpr95] v=0.8558
+[PASS] cell[Center:gap:maha:tpr_at_fpr5] v=0.0
+[PASS] cell[Center:gap:maha:thr_valid] v=31.001
+[PASS] cell[Center:gap:knn:auroc] v=0.4947
+[PASS] cell[Center:gap:knn:aupr] v=0.1001
+[PASS] cell[Center:gap:knn:fpr95] v=0.7372
+[PASS] cell[Center:gap:knn:tpr_at_fpr5] v=0.0
+[PASS] cell[Center:gap:knn:thr_valid] v=0.1139
+[PASS] cell[Center:gap:cosine:auroc] v=0.5648
+[PASS] cell[Center:gap:cosine:aupr] v=0.1142
+[PASS] cell[Center:gap:cosine:fpr95] v=0.6506
+[PASS] cell[Center:gap:cosine:tpr_at_fpr5] v=0.0
+[PASS] cell[Center:gap:cosine:thr_valid] v=0.0668
+[PASS] cell[Center:penult:maha:auroc] v=0.9159
+[PASS] cell[Center:penult:maha:aupr] v=0.5626
+[PASS] cell[Center:penult:maha:fpr95] v=0.2804
+[PASS] cell[Center:penult:maha:tpr_at_fpr5] v=0.5769
+[PASS] cell[Center:penult:maha:thr_valid] v=276.65
+[PASS] cell[Center:penult:knn:auroc] v=0.8103
+[PASS] cell[Center:penult:knn:aupr] v=0.3026
+[PASS] cell[Center:penult:knn:fpr95] v=0.5689
+[PASS] cell[Center:penult:knn:tpr_at_fpr5] v=0.3205
+[PASS] cell[Center:penult:knn:thr_valid] v=13.4045
+[PASS] cell[Center:penult:cosine:auroc] v=0.6559
+[PASS] cell[Center:penult:cosine:aupr] v=0.1524
+[PASS] cell[Center:penult:cosine:fpr95] v=0.7099
+[PASS] cell[Center:penult:cosine:tpr_at_fpr5] v=0.0256
+[PASS] cell[Center:penult:cosine:thr_valid] v=0.0931
+[PASS] cell[Center:concat:maha:auroc] v=0.9094
+[PASS] cell[Center:concat:maha:aupr] v=0.4889
+[PASS] cell[Center:concat:maha:fpr95] v=0.2821
+[PASS] cell[Center:concat:maha:tpr_at_fpr5] v=0.5897
+[PASS] cell[Center:concat:maha:thr_valid] v=149.2316
+[PASS] cell[Center:concat:knn:auroc] v=0.8366
+[PASS] cell[Center:concat:knn:aupr] v=0.349
+[PASS] cell[Center:concat:knn:fpr95] v=0.5192
+[PASS] cell[Center:concat:knn:tpr_at_fpr5] v=0.3462
+[PASS] cell[Center:concat:knn:thr_valid] v=1.6634
+[PASS] cell[Center:concat:cosine:auroc] v=0.6875
+[PASS] cell[Center:concat:cosine:aupr] v=0.1715
+[PASS] cell[Center:concat:cosine:fpr95] v=0.7067
+[PASS] cell[Center:concat:cosine:tpr_at_fpr5] v=0.0385
+[PASS] cell[Center:concat:cosine:thr_valid] v=0.0781
+[PASS] cell[Donut:cls:maha:auroc] v=0.9666
+[PASS] cell[Donut:cls:maha:aupr] v=0.8395
+[PASS] cell[Donut:cls:maha:fpr95] v=0.1522
+[PASS] cell[Donut:cls:maha:tpr_at_fpr5] v=0.8333
+[PASS] cell[Donut:cls:maha:thr_valid] v=122.2956
+[PASS] cell[Donut:cls:knn:auroc] v=0.9566
+[PASS] cell[Donut:cls:knn:aupr] v=0.7905
+[PASS] cell[Donut:cls:knn:fpr95] v=0.2292
+[PASS] cell[Donut:cls:knn:tpr_at_fpr5] v=0.8333
+[PASS] cell[Donut:cls:knn:thr_valid] v=1.4482
+[PASS] cell[Donut:cls:cosine:auroc] v=0.8566
+[PASS] cell[Donut:cls:cosine:aupr] v=0.44
+[PASS] cell[Donut:cls:cosine:fpr95] v=0.4824
+[PASS] cell[Donut:cls:cosine:tpr_at_fpr5] v=0.4487
+[PASS] cell[Donut:cls:cosine:thr_valid] v=0.0689
+[PASS] cell[Donut:gap:maha:auroc] v=0.735
+[PASS] cell[Donut:gap:maha:aupr] v=0.1896
+[PASS] cell[Donut:gap:maha:fpr95] v=0.6474
+[PASS] cell[Donut:gap:maha:tpr_at_fpr5] v=0.0513
+[PASS] cell[Donut:gap:maha:thr_valid] v=50.4553
+[PASS] cell[Donut:gap:knn:auroc] v=0.8294
+[PASS] cell[Donut:gap:knn:aupr] v=0.3031
+[PASS] cell[Donut:gap:knn:fpr95] v=0.3237
+[PASS] cell[Donut:gap:knn:tpr_at_fpr5] v=0.3333
+[PASS] cell[Donut:gap:knn:thr_valid] v=0.252
+[PASS] cell[Donut:gap:cosine:auroc] v=0.8683
+[PASS] cell[Donut:gap:cosine:aupr] v=0.5708
+[PASS] cell[Donut:gap:cosine:fpr95] v=0.6426
+[PASS] cell[Donut:gap:cosine:tpr_at_fpr5] v=0.6282
+[PASS] cell[Donut:gap:cosine:thr_valid] v=0.0357
+[PASS] cell[Donut:penult:maha:auroc] v=0.9712
+[PASS] cell[Donut:penult:maha:aupr] v=0.846
+[PASS] cell[Donut:penult:maha:fpr95] v=0.1522
+[PASS] cell[Donut:penult:maha:tpr_at_fpr5] v=0.8462
+[PASS] cell[Donut:penult:maha:thr_valid] v=293.4877
+[PASS] cell[Donut:penult:knn:auroc] v=0.9471
+[PASS] cell[Donut:penult:knn:aupr] v=0.7255
+[PASS] cell[Donut:penult:knn:fpr95] v=0.2436
+[PASS] cell[Donut:penult:knn:tpr_at_fpr5] v=0.7308
+[PASS] cell[Donut:penult:knn:thr_valid] v=29.9486
+[PASS] cell[Donut:penult:cosine:auroc] v=0.8659
+[PASS] cell[Donut:penult:cosine:aupr] v=0.454
+[PASS] cell[Donut:penult:cosine:fpr95] v=0.4808
+[PASS] cell[Donut:penult:cosine:tpr_at_fpr5] v=0.4744
+[PASS] cell[Donut:penult:cosine:thr_valid] v=0.0659
+[PASS] cell[Donut:concat:maha:auroc] v=0.9649
+[PASS] cell[Donut:concat:maha:aupr] v=0.8258
+[PASS] cell[Donut:concat:maha:fpr95] v=0.1747
+[PASS] cell[Donut:concat:maha:tpr_at_fpr5] v=0.8462
+[PASS] cell[Donut:concat:maha:thr_valid] v=137.3942
+[PASS] cell[Donut:concat:knn:auroc] v=0.9544
+[PASS] cell[Donut:concat:knn:aupr] v=0.7824
+[PASS] cell[Donut:concat:knn:fpr95] v=0.242
+[PASS] cell[Donut:concat:knn:tpr_at_fpr5] v=0.8205
+[PASS] cell[Donut:concat:knn:thr_valid] v=1.4717
+[PASS] cell[Donut:concat:cosine:auroc] v=0.8533
+[PASS] cell[Donut:concat:cosine:aupr] v=0.4313
+[PASS] cell[Donut:concat:cosine:fpr95] v=0.4952
+[PASS] cell[Donut:concat:cosine:tpr_at_fpr5] v=0.4231
+[PASS] cell[Donut:concat:cosine:thr_valid] v=0.0744
+[PASS] cell[Edge-Loc:cls:maha:auroc] v=0.8079
+[PASS] cell[Edge-Loc:cls:maha:aupr] v=0.4263
+[PASS] cell[Edge-Loc:cls:maha:fpr95] v=0.5897
+[PASS] cell[Edge-Loc:cls:maha:tpr_at_fpr5] v=0.3718
+[PASS] cell[Edge-Loc:cls:maha:thr_valid] v=163.4991
+[PASS] cell[Edge-Loc:cls:knn:auroc] v=0.7466
+[PASS] cell[Edge-Loc:cls:knn:aupr] v=0.293
+[PASS] cell[Edge-Loc:cls:knn:fpr95] v=0.7548
+[PASS] cell[Edge-Loc:cls:knn:tpr_at_fpr5] v=0.2692
+[PASS] cell[Edge-Loc:cls:knn:thr_valid] v=1.7321
+[PASS] cell[Edge-Loc:cls:cosine:auroc] v=0.5965
+[PASS] cell[Edge-Loc:cls:cosine:aupr] v=0.1373
+[PASS] cell[Edge-Loc:cls:cosine:fpr95] v=0.8574
+[PASS] cell[Edge-Loc:cls:cosine:tpr_at_fpr5] v=0.0513
+[PASS] cell[Edge-Loc:cls:cosine:thr_valid] v=0.0891
+[PASS] cell[Edge-Loc:gap:maha:auroc] v=0.6692
+[PASS] cell[Edge-Loc:gap:maha:aupr] v=0.1478
+[PASS] cell[Edge-Loc:gap:maha:fpr95] v=0.5385
+[PASS] cell[Edge-Loc:gap:maha:tpr_at_fpr5] v=0.0
+[PASS] cell[Edge-Loc:gap:maha:thr_valid] v=42.4568
+[PASS] cell[Edge-Loc:gap:knn:auroc] v=0.6916
+[PASS] cell[Edge-Loc:gap:knn:aupr] v=0.157
+[PASS] cell[Edge-Loc:gap:knn:fpr95] v=0.4856
+[PASS] cell[Edge-Loc:gap:knn:tpr_at_fpr5] v=0.0
+[PASS] cell[Edge-Loc:gap:knn:thr_valid] v=0.1755
+[PASS] cell[Edge-Loc:gap:cosine:auroc] v=0.5203
+[PASS] cell[Edge-Loc:gap:cosine:aupr] v=0.1061
+[PASS] cell[Edge-Loc:gap:cosine:fpr95] v=0.7724
+[PASS] cell[Edge-Loc:gap:cosine:tpr_at_fpr5] v=0.0
+[PASS] cell[Edge-Loc:gap:cosine:thr_valid] v=0.0653
+[PASS] cell[Edge-Loc:penult:maha:auroc] v=0.8157
+[PASS] cell[Edge-Loc:penult:maha:aupr] v=0.4407
+[PASS] cell[Edge-Loc:penult:maha:fpr95] v=0.649
+[PASS] cell[Edge-Loc:penult:maha:tpr_at_fpr5] v=0.3718
+[PASS] cell[Edge-Loc:penult:maha:thr_valid] v=315.6187
+[PASS] cell[Edge-Loc:penult:knn:auroc] v=0.7056
+[PASS] cell[Edge-Loc:penult:knn:aupr] v=0.2633
+[PASS] cell[Edge-Loc:penult:knn:fpr95] v=0.8077
+[PASS] cell[Edge-Loc:penult:knn:tpr_at_fpr5] v=0.2564
+[PASS] cell[Edge-Loc:penult:knn:thr_valid] v=16.6907
+[PASS] cell[Edge-Loc:penult:cosine:auroc] v=0.5936
+[PASS] cell[Edge-Loc:penult:cosine:aupr] v=0.137
+[PASS] cell[Edge-Loc:penult:cosine:fpr95] v=0.851
+[PASS] cell[Edge-Loc:penult:cosine:tpr_at_fpr5] v=0.0769
+[PASS] cell[Edge-Loc:penult:cosine:thr_valid] v=0.0903
+[PASS] cell[Edge-Loc:concat:maha:auroc] v=0.8187
+[PASS] cell[Edge-Loc:concat:maha:aupr] v=0.4421
+[PASS] cell[Edge-Loc:concat:maha:fpr95] v=0.6058
+[PASS] cell[Edge-Loc:concat:maha:tpr_at_fpr5] v=0.3846
+[PASS] cell[Edge-Loc:concat:maha:thr_valid] v=179.2998
+[PASS] cell[Edge-Loc:concat:knn:auroc] v=0.7454
+[PASS] cell[Edge-Loc:concat:knn:aupr] v=0.2945
+[PASS] cell[Edge-Loc:concat:knn:fpr95] v=0.7516
+[PASS] cell[Edge-Loc:concat:knn:tpr_at_fpr5] v=0.2692
+[PASS] cell[Edge-Loc:concat:knn:thr_valid] v=1.7798
+[PASS] cell[Edge-Loc:concat:cosine:auroc] v=0.5933
+[PASS] cell[Edge-Loc:concat:cosine:aupr] v=0.1355
+[PASS] cell[Edge-Loc:concat:cosine:fpr95] v=0.8558
+[PASS] cell[Edge-Loc:concat:cosine:tpr_at_fpr5] v=0.0513
+[PASS] cell[Edge-Loc:concat:cosine:thr_valid] v=0.0869
+[PASS] cell[Edge-Ring:cls:maha:auroc] v=0.7336
+[PASS] cell[Edge-Ring:cls:maha:aupr] v=0.185
+[PASS] cell[Edge-Ring:cls:maha:fpr95] v=0.5705
+[PASS] cell[Edge-Ring:cls:maha:tpr_at_fpr5] v=0.0256
+[PASS] cell[Edge-Ring:cls:maha:thr_valid] v=168.9794
+[PASS] cell[Edge-Ring:cls:knn:auroc] v=0.7776
+[PASS] cell[Edge-Ring:cls:knn:aupr] v=0.2149
+[PASS] cell[Edge-Ring:cls:knn:fpr95] v=0.4151
+[PASS] cell[Edge-Ring:cls:knn:tpr_at_fpr5] v=0.0769
+[PASS] cell[Edge-Ring:cls:knn:thr_valid] v=2.2522
+[PASS] cell[Edge-Ring:cls:cosine:auroc] v=0.8626
+[PASS] cell[Edge-Ring:cls:cosine:aupr] v=0.4444
+[PASS] cell[Edge-Ring:cls:cosine:fpr95] v=0.5545
+[PASS] cell[Edge-Ring:cls:cosine:tpr_at_fpr5] v=0.4615
+[PASS] cell[Edge-Ring:cls:cosine:thr_valid] v=0.1118
+[PASS] cell[Edge-Ring:gap:maha:auroc] v=0.756
+[PASS] cell[Edge-Ring:gap:maha:aupr] v=0.1881
+[PASS] cell[Edge-Ring:gap:maha:fpr95] v=0.3221
+[PASS] cell[Edge-Ring:gap:maha:tpr_at_fpr5] v=0.0
+[PASS] cell[Edge-Ring:gap:maha:thr_valid] v=48.2617
+[PASS] cell[Edge-Ring:gap:knn:auroc] v=0.7441
+[PASS] cell[Edge-Ring:gap:knn:aupr] v=0.1802
+[PASS] cell[Edge-Ring:gap:knn:fpr95] v=0.4359
+[PASS] cell[Edge-Ring:gap:knn:tpr_at_fpr5] v=0.0
+[PASS] cell[Edge-Ring:gap:knn:thr_valid] v=0.206
+[PASS] cell[Edge-Ring:gap:cosine:auroc] v=0.7494
+[PASS] cell[Edge-Ring:gap:cosine:aupr] v=0.1837
+[PASS] cell[Edge-Ring:gap:cosine:fpr95] v=0.3686
+[PASS] cell[Edge-Ring:gap:cosine:tpr_at_fpr5] v=0.0
+[PASS] cell[Edge-Ring:gap:cosine:thr_valid] v=0.0406
+[PASS] cell[Edge-Ring:penult:maha:auroc] v=0.6743
+[PASS] cell[Edge-Ring:penult:maha:aupr] v=0.1655
+[PASS] cell[Edge-Ring:penult:maha:fpr95] v=0.6891
+[PASS] cell[Edge-Ring:penult:maha:tpr_at_fpr5] v=0.0256
+[PASS] cell[Edge-Ring:penult:maha:thr_valid] v=303.56
+[PASS] cell[Edge-Ring:penult:knn:auroc] v=0.6976
+[PASS] cell[Edge-Ring:penult:knn:aupr] v=0.1726
+[PASS] cell[Edge-Ring:penult:knn:fpr95] v=0.6506
+[PASS] cell[Edge-Ring:penult:knn:tpr_at_fpr5] v=0.0513
+[PASS] cell[Edge-Ring:penult:knn:thr_valid] v=27.8283
+[PASS] cell[Edge-Ring:penult:cosine:auroc] v=0.8529
+[PASS] cell[Edge-Ring:penult:cosine:aupr] v=0.4351
+[PASS] cell[Edge-Ring:penult:cosine:fpr95] v=0.5801
+[PASS] cell[Edge-Ring:penult:cosine:tpr_at_fpr5] v=0.4615
+[PASS] cell[Edge-Ring:penult:cosine:thr_valid] v=0.1143
+[PASS] cell[Edge-Ring:concat:maha:auroc] v=0.7405
+[PASS] cell[Edge-Ring:concat:maha:aupr] v=0.1888
+[PASS] cell[Edge-Ring:concat:maha:fpr95] v=0.5465
+[PASS] cell[Edge-Ring:concat:maha:tpr_at_fpr5] v=0.0256
+[PASS] cell[Edge-Ring:concat:maha:thr_valid] v=191.7981
+[PASS] cell[Edge-Ring:concat:knn:auroc] v=0.7771
+[PASS] cell[Edge-Ring:concat:knn:aupr] v=0.2148
+[PASS] cell[Edge-Ring:concat:knn:fpr95] v=0.4231
+[PASS] cell[Edge-Ring:concat:knn:tpr_at_fpr5] v=0.0769
+[PASS] cell[Edge-Ring:concat:knn:thr_valid] v=2.2526
+[PASS] cell[Edge-Ring:concat:cosine:auroc] v=0.8609
+[PASS] cell[Edge-Ring:concat:cosine:aupr] v=0.441
+[PASS] cell[Edge-Ring:concat:cosine:fpr95] v=0.5577
+[PASS] cell[Edge-Ring:concat:cosine:tpr_at_fpr5] v=0.4615
+[PASS] cell[Edge-Ring:concat:cosine:thr_valid] v=0.1137
+[PASS] cell[Local:cls:maha:auroc] v=0.9863
+[PASS] cell[Local:cls:maha:aupr] v=0.9555
+[PASS] cell[Local:cls:maha:fpr95] v=0.0337
+[PASS] cell[Local:cls:maha:tpr_at_fpr5] v=0.9359
+[PASS] cell[Local:cls:maha:thr_valid] v=151.5901
+[PASS] cell[Local:cls:knn:auroc] v=0.9744
+[PASS] cell[Local:cls:knn:aupr] v=0.862
+[PASS] cell[Local:cls:knn:fpr95] v=0.0881
+[PASS] cell[Local:cls:knn:tpr_at_fpr5] v=0.7949
+[PASS] cell[Local:cls:knn:thr_valid] v=1.7993
+[PASS] cell[Local:cls:cosine:auroc] v=0.8891
+[PASS] cell[Local:cls:cosine:aupr] v=0.4848
+[PASS] cell[Local:cls:cosine:fpr95] v=0.4679
+[PASS] cell[Local:cls:cosine:tpr_at_fpr5] v=0.4103
+[PASS] cell[Local:cls:cosine:thr_valid] v=0.0958
+[PASS] cell[Local:gap:maha:auroc] v=0.4279
+[PASS] cell[Local:gap:maha:aupr] v=0.09
+[PASS] cell[Local:gap:maha:fpr95] v=0.7628
+[PASS] cell[Local:gap:maha:tpr_at_fpr5] v=0.0
+[PASS] cell[Local:gap:maha:thr_valid] v=74.642
+[PASS] cell[Local:gap:knn:auroc] v=0.5763
+[PASS] cell[Local:gap:knn:aupr] v=0.119
+[PASS] cell[Local:gap:knn:fpr95] v=0.6779
+[PASS] cell[Local:gap:knn:tpr_at_fpr5] v=0.0
+[PASS] cell[Local:gap:knn:thr_valid] v=0.5889
+[PASS] cell[Local:gap:cosine:auroc] v=0.5113
+[PASS] cell[Local:gap:cosine:aupr] v=0.1029
+[PASS] cell[Local:gap:cosine:fpr95] v=0.7276
+[PASS] cell[Local:gap:cosine:tpr_at_fpr5] v=0.0
+[PASS] cell[Local:gap:cosine:thr_valid] v=0.0329
+[PASS] cell[Local:penult:maha:auroc] v=0.9887
+[PASS] cell[Local:penult:maha:aupr] v=0.9674
+[PASS] cell[Local:penult:maha:fpr95] v=0.0128
+[PASS] cell[Local:penult:maha:tpr_at_fpr5] v=0.9872
+[PASS] cell[Local:penult:maha:thr_valid] v=285.6448
+[PASS] cell[Local:penult:knn:auroc] v=0.9878
+[PASS] cell[Local:penult:knn:aupr] v=0.9564
+[PASS] cell[Local:penult:knn:fpr95] v=0.0224
+[PASS] cell[Local:penult:knn:tpr_at_fpr5] v=0.9872
+[PASS] cell[Local:penult:knn:thr_valid] v=18.0488
+[PASS] cell[Local:penult:cosine:auroc] v=0.8794
+[PASS] cell[Local:penult:cosine:aupr] v=0.4629
+[PASS] cell[Local:penult:cosine:fpr95] v=0.4936
+[PASS] cell[Local:penult:cosine:tpr_at_fpr5] v=0.3974
+[PASS] cell[Local:penult:cosine:thr_valid] v=0.0972
+[PASS] cell[Local:concat:maha:auroc] v=0.9857
+[PASS] cell[Local:concat:maha:aupr] v=0.9528
+[PASS] cell[Local:concat:maha:fpr95] v=0.0369
+[PASS] cell[Local:concat:maha:tpr_at_fpr5] v=0.9744
+[PASS] cell[Local:concat:maha:thr_valid] v=170.9407
+[PASS] cell[Local:concat:knn:auroc] v=0.9679
+[PASS] cell[Local:concat:knn:aupr] v=0.8327
+[PASS] cell[Local:concat:knn:fpr95] v=0.1186
+[PASS] cell[Local:concat:knn:tpr_at_fpr5] v=0.7949
+[PASS] cell[Local:concat:knn:thr_valid] v=1.8613
+[PASS] cell[Local:concat:cosine:auroc] v=0.8914
+[PASS] cell[Local:concat:cosine:aupr] v=0.4669
+[PASS] cell[Local:concat:cosine:fpr95] v=0.4151
+[PASS] cell[Local:concat:cosine:tpr_at_fpr5] v=0.5128
+[PASS] cell[Local:concat:cosine:thr_valid] v=0.0755
+[PASS] cell[Near-Full:cls:maha:auroc] v=0.9472
+[PASS] cell[Near-Full:cls:maha:aupr] v=0.5828
+[PASS] cell[Near-Full:cls:maha:fpr95] v=0.1554
+[PASS] cell[Near-Full:cls:maha:tpr_at_fpr5] v=0.641
+[PASS] cell[Near-Full:cls:maha:thr_valid] v=161.7719
+[PASS] cell[Near-Full:cls:knn:auroc] v=0.9137
+[PASS] cell[Near-Full:cls:knn:aupr] v=0.4841
+[PASS] cell[Near-Full:cls:knn:fpr95] v=0.2965
+[PASS] cell[Near-Full:cls:knn:tpr_at_fpr5] v=0.5128
+[PASS] cell[Near-Full:cls:knn:thr_valid] v=2.0024
+[PASS] cell[Near-Full:cls:cosine:auroc] v=0.9401
+[PASS] cell[Near-Full:cls:cosine:aupr] v=0.4804
+[PASS] cell[Near-Full:cls:cosine:fpr95] v=0.1026
+[PASS] cell[Near-Full:cls:cosine:tpr_at_fpr5] v=0.3462
+[PASS] cell[Near-Full:cls:cosine:thr_valid] v=0.1028
+[PASS] cell[Near-Full:gap:maha:auroc] v=0.9999
+[PASS] cell[Near-Full:gap:maha:aupr] v=0.9992
+[PASS] cell[Near-Full:gap:maha:fpr95] v=0.0016
+[PASS] cell[Near-Full:gap:maha:tpr_at_fpr5] v=1.0
+[PASS] cell[Near-Full:gap:maha:thr_valid] v=26.2748
+[PASS] cell[Near-Full:gap:knn:auroc] v=0.9999
+[PASS] cell[Near-Full:gap:knn:aupr] v=0.9995
+[PASS] cell[Near-Full:gap:knn:fpr95] v=0.0
+[PASS] cell[Near-Full:gap:knn:tpr_at_fpr5] v=1.0
+[PASS] cell[Near-Full:gap:knn:thr_valid] v=0.0893
+[PASS] cell[Near-Full:gap:cosine:auroc] v=0.9873
+[PASS] cell[Near-Full:gap:cosine:aupr] v=0.7882
+[PASS] cell[Near-Full:gap:cosine:fpr95] v=0.0208
+[PASS] cell[Near-Full:gap:cosine:tpr_at_fpr5] v=1.0
+[PASS] cell[Near-Full:gap:cosine:thr_valid] v=0.0212
+[PASS] cell[Near-Full:penult:maha:auroc] v=0.9673
+[PASS] cell[Near-Full:penult:maha:aupr] v=0.7624
+[PASS] cell[Near-Full:penult:maha:fpr95] v=0.1554
+[PASS] cell[Near-Full:penult:maha:tpr_at_fpr5] v=0.8205
+[PASS] cell[Near-Full:penult:maha:thr_valid] v=307.7854
+[PASS] cell[Near-Full:penult:knn:auroc] v=0.9269
+[PASS] cell[Near-Full:penult:knn:aupr] v=0.5878
+[PASS] cell[Near-Full:penult:knn:fpr95] v=0.3061
+[PASS] cell[Near-Full:penult:knn:tpr_at_fpr5] v=0.641
+[PASS] cell[Near-Full:penult:knn:thr_valid] v=30.854
+[PASS] cell[Near-Full:penult:cosine:auroc] v=0.9431
+[PASS] cell[Near-Full:penult:cosine:aupr] v=0.4952
+[PASS] cell[Near-Full:penult:cosine:fpr95] v=0.1058
+[PASS] cell[Near-Full:penult:cosine:tpr_at_fpr5] v=0.3846
+[PASS] cell[Near-Full:penult:cosine:thr_valid] v=0.1003
+[PASS] cell[Near-Full:concat:maha:auroc] v=0.9954
+[PASS] cell[Near-Full:concat:maha:aupr] v=0.9651
+[PASS] cell[Near-Full:concat:maha:fpr95] v=0.0417
+[PASS] cell[Near-Full:concat:maha:tpr_at_fpr5] v=1.0
+[PASS] cell[Near-Full:concat:maha:thr_valid] v=167.0601
+[PASS] cell[Near-Full:concat:knn:auroc] v=0.939
+[PASS] cell[Near-Full:concat:knn:aupr] v=0.5818
+[PASS] cell[Near-Full:concat:knn:fpr95] v=0.1667
+[PASS] cell[Near-Full:concat:knn:tpr_at_fpr5] v=0.641
+[PASS] cell[Near-Full:concat:knn:thr_valid] v=2.0273
+[PASS] cell[Near-Full:concat:cosine:auroc] v=0.9503
+[PASS] cell[Near-Full:concat:cosine:aupr] v=0.5298
+[PASS] cell[Near-Full:concat:cosine:fpr95] v=0.101
+[PASS] cell[Near-Full:concat:cosine:tpr_at_fpr5] v=0.4615
+[PASS] cell[Near-Full:concat:cosine:thr_valid] v=0.1019
+[PASS] cell[Normal:cls:maha:auroc] v=0.6366
+[PASS] cell[Normal:cls:maha:aupr] v=0.2306
+[PASS] cell[Normal:cls:maha:fpr95] v=0.4744
+[PASS] cell[Normal:cls:maha:tpr_at_fpr5] v=0.1282
+[PASS] cell[Normal:cls:maha:thr_valid] v=174.3404
+[PASS] cell[Normal:cls:knn:auroc] v=0.2509
+[PASS] cell[Normal:cls:knn:aupr] v=0.179
+[PASS] cell[Normal:cls:knn:fpr95] v=0.9888
+[PASS] cell[Normal:cls:knn:tpr_at_fpr5] v=0.1282
+[PASS] cell[Normal:cls:knn:thr_valid] v=2.0616
+[PASS] cell[Normal:cls:cosine:auroc] v=0.9964
+[PASS] cell[Normal:cls:cosine:aupr] v=0.9492
+[PASS] cell[Normal:cls:cosine:fpr95] v=0.0112
+[PASS] cell[Normal:cls:cosine:tpr_at_fpr5] v=1.0
+[PASS] cell[Normal:cls:cosine:thr_valid] v=0.0806
+[PASS] cell[Normal:gap:maha:auroc] v=0.9705
+[PASS] cell[Normal:gap:maha:aupr] v=0.7423
+[PASS] cell[Normal:gap:maha:fpr95] v=0.1506
+[PASS] cell[Normal:gap:maha:tpr_at_fpr5] v=0.7436
+[PASS] cell[Normal:gap:maha:thr_valid] v=42.7021
+[PASS] cell[Normal:gap:knn:auroc] v=0.7683
+[PASS] cell[Normal:gap:knn:aupr] v=0.2005
+[PASS] cell[Normal:gap:knn:fpr95] v=0.2436
+[PASS] cell[Normal:gap:knn:tpr_at_fpr5] v=0.0
+[PASS] cell[Normal:gap:knn:thr_valid] v=0.2681
+[PASS] cell[Normal:gap:cosine:auroc] v=0.8887
+[PASS] cell[Normal:gap:cosine:aupr] v=0.3351
+[PASS] cell[Normal:gap:cosine:fpr95] v=0.2051
+[PASS] cell[Normal:gap:cosine:tpr_at_fpr5] v=0.0
+[PASS] cell[Normal:gap:cosine:thr_valid] v=0.0549
+[PASS] cell[Normal:penult:maha:auroc] v=0.5061
+[PASS] cell[Normal:penult:maha:aupr] v=0.2536
+[PASS] cell[Normal:penult:maha:fpr95] v=0.7949
+[PASS] cell[Normal:penult:maha:tpr_at_fpr5] v=0.1667
+[PASS] cell[Normal:penult:maha:thr_valid] v=321.3967
+[PASS] cell[Normal:penult:knn:auroc] v=0.2619
+[PASS] cell[Normal:penult:knn:aupr] v=0.1869
+[PASS] cell[Normal:penult:knn:fpr95] v=0.992
+[PASS] cell[Normal:penult:knn:tpr_at_fpr5] v=0.141
+[PASS] cell[Normal:penult:knn:thr_valid] v=29.0337
+[PASS] cell[Normal:penult:cosine:auroc] v=0.9962
+[PASS] cell[Normal:penult:cosine:aupr] v=0.9441
+[PASS] cell[Normal:penult:cosine:fpr95] v=0.0112
+[PASS] cell[Normal:penult:cosine:tpr_at_fpr5] v=1.0
+[PASS] cell[Normal:penult:cosine:thr_valid] v=0.0825
+[PASS] cell[Normal:concat:maha:auroc] v=0.8074
+[PASS] cell[Normal:concat:maha:aupr] v=0.3166
+[PASS] cell[Normal:concat:maha:fpr95] v=0.2724
+[PASS] cell[Normal:concat:maha:tpr_at_fpr5] v=0.1282
+[PASS] cell[Normal:concat:maha:thr_valid] v=191.1581
+[PASS] cell[Normal:concat:knn:auroc] v=0.2418
+[PASS] cell[Normal:concat:knn:aupr] v=0.1779
+[PASS] cell[Normal:concat:knn:fpr95] v=0.9952
+[PASS] cell[Normal:concat:knn:tpr_at_fpr5] v=0.1282
+[PASS] cell[Normal:concat:knn:thr_valid] v=2.0633
+[PASS] cell[Normal:concat:cosine:auroc] v=0.9964
+[PASS] cell[Normal:concat:cosine:aupr] v=0.9498
+[PASS] cell[Normal:concat:cosine:fpr95] v=0.0112
+[PASS] cell[Normal:concat:cosine:tpr_at_fpr5] v=1.0
+[PASS] cell[Normal:concat:cosine:thr_valid] v=0.0826
+[PASS] cell[Random:cls:maha:auroc] v=0.9421
+[PASS] cell[Random:cls:maha:aupr] v=0.9337
+[PASS] cell[Random:cls:maha:fpr95] v=0.883
+[PASS] cell[Random:cls:maha:tpr_at_fpr5] v=0.9231
+[PASS] cell[Random:cls:maha:thr_valid] v=180.6999
+[PASS] cell[Random:cls:knn:auroc] v=0.9334
+[PASS] cell[Random:cls:knn:aupr] v=0.9019
+[PASS] cell[Random:cls:knn:fpr95] v=0.8862
+[PASS] cell[Random:cls:knn:tpr_at_fpr5] v=0.9103
+[PASS] cell[Random:cls:knn:thr_valid] v=1.5775
+[PASS] cell[Random:cls:cosine:auroc] v=0.9284
+[PASS] cell[Random:cls:cosine:aupr] v=0.8732
+[PASS] cell[Random:cls:cosine:fpr95] v=0.8782
+[PASS] cell[Random:cls:cosine:tpr_at_fpr5] v=0.8974
+[PASS] cell[Random:cls:cosine:thr_valid] v=0.0511
+[PASS] cell[Random:gap:maha:auroc] v=0.9948
+[PASS] cell[Random:gap:maha:aupr] v=0.9744
+[PASS] cell[Random:gap:maha:fpr95] v=0.0353
+[PASS] cell[Random:gap:maha:tpr_at_fpr5] v=0.9487
+[PASS] cell[Random:gap:maha:thr_valid] v=24.3935
+[PASS] cell[Random:gap:knn:auroc] v=0.9639
+[PASS] cell[Random:gap:knn:aupr] v=0.9391
+[PASS] cell[Random:gap:knn:fpr95] v=0.4119
+[PASS] cell[Random:gap:knn:tpr_at_fpr5] v=0.9231
+[PASS] cell[Random:gap:knn:thr_valid] v=0.079
+[PASS] cell[Random:gap:cosine:auroc] v=0.9495
+[PASS] cell[Random:gap:cosine:aupr] v=0.9048
+[PASS] cell[Random:gap:cosine:fpr95] v=0.5978
+[PASS] cell[Random:gap:cosine:tpr_at_fpr5] v=0.9103
+[PASS] cell[Random:gap:cosine:thr_valid] v=0.0182
+[PASS] cell[Random:penult:maha:auroc] v=0.9485
+[PASS] cell[Random:penult:maha:aupr] v=0.9362
+[PASS] cell[Random:penult:maha:fpr95] v=0.8702
+[PASS] cell[Random:penult:maha:tpr_at_fpr5] v=0.9231
+[PASS] cell[Random:penult:maha:thr_valid] v=310.3095
+[PASS] cell[Random:penult:knn:auroc] v=0.939
+[PASS] cell[Random:penult:knn:aupr] v=0.9064
+[PASS] cell[Random:penult:knn:fpr95] v=0.8622
+[PASS] cell[Random:penult:knn:tpr_at_fpr5] v=0.8846
+[PASS] cell[Random:penult:knn:thr_valid] v=14.1824
+[PASS] cell[Random:penult:cosine:auroc] v=0.9299
+[PASS] cell[Random:penult:cosine:aupr] v=0.8814
+[PASS] cell[Random:penult:cosine:fpr95] v=0.8814
+[PASS] cell[Random:penult:cosine:tpr_at_fpr5] v=0.8974
+[PASS] cell[Random:penult:cosine:thr_valid] v=0.0494
+[PASS] cell[Random:concat:maha:auroc] v=0.9512
+[PASS] cell[Random:concat:maha:aupr] v=0.9383
+[PASS] cell[Random:concat:maha:fpr95] v=0.7131
+[PASS] cell[Random:concat:maha:tpr_at_fpr5] v=0.9231
+[PASS] cell[Random:concat:maha:thr_valid] v=192.7315
+[PASS] cell[Random:concat:knn:auroc] v=0.936
+[PASS] cell[Random:concat:knn:aupr] v=0.9057
+[PASS] cell[Random:concat:knn:fpr95] v=0.8862
+[PASS] cell[Random:concat:knn:tpr_at_fpr5] v=0.9103
+[PASS] cell[Random:concat:knn:thr_valid] v=1.59
+[PASS] cell[Random:concat:cosine:auroc] v=0.9307
+[PASS] cell[Random:concat:cosine:aupr] v=0.8829
+[PASS] cell[Random:concat:cosine:fpr95] v=0.8782
+[PASS] cell[Random:concat:cosine:tpr_at_fpr5] v=0.8974
+[PASS] cell[Random:concat:cosine:thr_valid] v=0.0509
+[PASS] cell[Scratch:cls:maha:auroc] v=0.9854
+[PASS] cell[Scratch:cls:maha:aupr] v=0.8718
+[PASS] cell[Scratch:cls:maha:fpr95] v=0.0769
+[PASS] cell[Scratch:cls:maha:tpr_at_fpr5] v=0.9231
+[PASS] cell[Scratch:cls:maha:thr_valid] v=127.5327
+[PASS] cell[Scratch:cls:knn:auroc] v=0.9785
+[PASS] cell[Scratch:cls:knn:aupr] v=0.8392
+[PASS] cell[Scratch:cls:knn:fpr95] v=0.1506
+[PASS] cell[Scratch:cls:knn:tpr_at_fpr5] v=0.9103
+[PASS] cell[Scratch:cls:knn:thr_valid] v=1.3679
+[PASS] cell[Scratch:cls:cosine:auroc] v=0.9732
+[PASS] cell[Scratch:cls:cosine:aupr] v=0.6997
+[PASS] cell[Scratch:cls:cosine:fpr95] v=0.0849
+[PASS] cell[Scratch:cls:cosine:tpr_at_fpr5] v=0.9103
+[PASS] cell[Scratch:cls:cosine:thr_valid] v=0.0713
+[PASS] cell[Scratch:gap:maha:auroc] v=0.6459
+[PASS] cell[Scratch:gap:maha:aupr] v=0.1386
+[PASS] cell[Scratch:gap:maha:fpr95] v=0.5272
+[PASS] cell[Scratch:gap:maha:tpr_at_fpr5] v=0.0
+[PASS] cell[Scratch:gap:maha:thr_valid] v=45.891
+[PASS] cell[Scratch:gap:knn:auroc] v=0.3757
+[PASS] cell[Scratch:gap:knn:aupr] v=0.0854
+[PASS] cell[Scratch:gap:knn:fpr95] v=0.7532
+[PASS] cell[Scratch:gap:knn:tpr_at_fpr5] v=0.0
+[PASS] cell[Scratch:gap:knn:thr_valid] v=0.5013
+[PASS] cell[Scratch:gap:cosine:auroc] v=0.7839
+[PASS] cell[Scratch:gap:cosine:aupr] v=0.2058
+[PASS] cell[Scratch:gap:cosine:fpr95] v=0.3542
+[PASS] cell[Scratch:gap:cosine:tpr_at_fpr5] v=0.0128
+[PASS] cell[Scratch:gap:cosine:thr_valid] v=0.0548
+[PASS] cell[Scratch:penult:maha:auroc] v=0.9874
+[PASS] cell[Scratch:penult:maha:aupr] v=0.8469
+[PASS] cell[Scratch:penult:maha:fpr95] v=0.0545
+[PASS] cell[Scratch:penult:maha:tpr_at_fpr5] v=0.9487
+[PASS] cell[Scratch:penult:maha:thr_valid] v=258.8596
+[PASS] cell[Scratch:penult:knn:auroc] v=0.9807
+[PASS] cell[Scratch:penult:knn:aupr] v=0.8189
+[PASS] cell[Scratch:penult:knn:fpr95] v=0.0769
+[PASS] cell[Scratch:penult:knn:tpr_at_fpr5] v=0.9231
+[PASS] cell[Scratch:penult:knn:thr_valid] v=13.4343
+[PASS] cell[Scratch:penult:cosine:auroc] v=0.9697
+[PASS] cell[Scratch:penult:cosine:aupr] v=0.6784
+[PASS] cell[Scratch:penult:cosine:fpr95] v=0.0978
+[PASS] cell[Scratch:penult:cosine:tpr_at_fpr5] v=0.8462
+[PASS] cell[Scratch:penult:cosine:thr_valid] v=0.0778
+[PASS] cell[Scratch:concat:maha:auroc] v=0.9834
+[PASS] cell[Scratch:concat:maha:aupr] v=0.857
+[PASS] cell[Scratch:concat:maha:fpr95] v=0.0897
+[PASS] cell[Scratch:concat:maha:tpr_at_fpr5] v=0.9103
+[PASS] cell[Scratch:concat:maha:thr_valid] v=145.7126
+[PASS] cell[Scratch:concat:knn:auroc] v=0.9732
+[PASS] cell[Scratch:concat:knn:aupr] v=0.8214
+[PASS] cell[Scratch:concat:knn:fpr95] v=0.1795
+[PASS] cell[Scratch:concat:knn:tpr_at_fpr5] v=0.8974
+[PASS] cell[Scratch:concat:knn:thr_valid] v=1.4371
+[PASS] cell[Scratch:concat:cosine:auroc] v=0.9696
+[PASS] cell[Scratch:concat:cosine:aupr] v=0.6784
+[PASS] cell[Scratch:concat:cosine:fpr95] v=0.0929
+[PASS] cell[Scratch:concat:cosine:tpr_at_fpr5] v=0.8462
+[PASS] cell[Scratch:concat:cosine:thr_valid] v=0.0735
+[PASS] cell_count n=540 (expect 540)
+=== D. raw scores npz ===
+[PASS] npz_exists[Center] /home/emily/Wafer_Defect_Project/project/phase4/src/../results/p2_phase1_scores_Center.npz
+[PASS] npz_keys[Center] missing=[]
+[PASS] npz_shape_test[Center] n=702
+[PASS] npz_valid_known_only[Center] n_valid=624 unique=[0, 1, 2]...
+[PASS] npz_scores[Center:cls:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Center:cls:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Center:cls:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Center:cls:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Center:cls:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Center:cls:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Center:gap:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Center:gap:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Center:gap:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Center:gap:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Center:gap:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Center:gap:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Center:penult:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Center:penult:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Center:penult:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Center:penult:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Center:penult:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Center:penult:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Center:concat:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Center:concat:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Center:concat:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Center:concat:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Center:concat:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Center:concat:cosine:valid] shape=(624,) finite=True
+[PASS] npz_exists[Donut] /home/emily/Wafer_Defect_Project/project/phase4/src/../results/p2_phase1_scores_Donut.npz
+[PASS] npz_keys[Donut] missing=[]
+[PASS] npz_shape_test[Donut] n=702
+[PASS] npz_valid_known_only[Donut] n_valid=624 unique=[0, 1, 2]...
+[PASS] npz_scores[Donut:cls:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Donut:cls:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Donut:cls:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Donut:cls:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Donut:cls:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Donut:cls:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Donut:gap:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Donut:gap:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Donut:gap:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Donut:gap:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Donut:gap:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Donut:gap:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Donut:penult:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Donut:penult:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Donut:penult:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Donut:penult:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Donut:penult:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Donut:penult:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Donut:concat:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Donut:concat:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Donut:concat:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Donut:concat:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Donut:concat:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Donut:concat:cosine:valid] shape=(624,) finite=True
+[PASS] npz_exists[Edge-Loc] /home/emily/Wafer_Defect_Project/project/phase4/src/../results/p2_phase1_scores_Edge-Loc.npz
+[PASS] npz_keys[Edge-Loc] missing=[]
+[PASS] npz_shape_test[Edge-Loc] n=702
+[PASS] npz_valid_known_only[Edge-Loc] n_valid=624 unique=[0, 1, 2]...
+[PASS] npz_scores[Edge-Loc:cls:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Loc:cls:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Loc:cls:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Loc:cls:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Loc:cls:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Loc:cls:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Loc:gap:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Loc:gap:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Loc:gap:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Loc:gap:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Loc:gap:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Loc:gap:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Loc:penult:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Loc:penult:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Loc:penult:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Loc:penult:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Loc:penult:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Loc:penult:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Loc:concat:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Loc:concat:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Loc:concat:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Loc:concat:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Loc:concat:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Loc:concat:cosine:valid] shape=(624,) finite=True
+[PASS] npz_exists[Edge-Ring] /home/emily/Wafer_Defect_Project/project/phase4/src/../results/p2_phase1_scores_Edge-Ring.npz
+[PASS] npz_keys[Edge-Ring] missing=[]
+[PASS] npz_shape_test[Edge-Ring] n=702
+[PASS] npz_valid_known_only[Edge-Ring] n_valid=624 unique=[0, 1, 2]...
+[PASS] npz_scores[Edge-Ring:cls:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Ring:cls:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Ring:cls:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Ring:cls:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Ring:cls:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Ring:cls:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Ring:gap:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Ring:gap:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Ring:gap:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Ring:gap:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Ring:gap:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Ring:gap:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Ring:penult:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Ring:penult:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Ring:penult:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Ring:penult:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Ring:penult:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Ring:penult:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Ring:concat:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Ring:concat:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Ring:concat:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Ring:concat:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Edge-Ring:concat:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Edge-Ring:concat:cosine:valid] shape=(624,) finite=True
+[PASS] npz_exists[Local] /home/emily/Wafer_Defect_Project/project/phase4/src/../results/p2_phase1_scores_Local.npz
+[PASS] npz_keys[Local] missing=[]
+[PASS] npz_shape_test[Local] n=702
+[PASS] npz_valid_known_only[Local] n_valid=624 unique=[0, 1, 2]...
+[PASS] npz_scores[Local:cls:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Local:cls:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Local:cls:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Local:cls:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Local:cls:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Local:cls:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Local:gap:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Local:gap:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Local:gap:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Local:gap:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Local:gap:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Local:gap:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Local:penult:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Local:penult:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Local:penult:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Local:penult:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Local:penult:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Local:penult:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Local:concat:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Local:concat:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Local:concat:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Local:concat:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Local:concat:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Local:concat:cosine:valid] shape=(624,) finite=True
+[PASS] npz_exists[Near-Full] /home/emily/Wafer_Defect_Project/project/phase4/src/../results/p2_phase1_scores_Near-Full.npz
+[PASS] npz_keys[Near-Full] missing=[]
+[PASS] npz_shape_test[Near-Full] n=702
+[PASS] npz_valid_known_only[Near-Full] n_valid=624 unique=[0, 1, 2]...
+[PASS] npz_scores[Near-Full:cls:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Near-Full:cls:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Near-Full:cls:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Near-Full:cls:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Near-Full:cls:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Near-Full:cls:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Near-Full:gap:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Near-Full:gap:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Near-Full:gap:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Near-Full:gap:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Near-Full:gap:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Near-Full:gap:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Near-Full:penult:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Near-Full:penult:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Near-Full:penult:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Near-Full:penult:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Near-Full:penult:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Near-Full:penult:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Near-Full:concat:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Near-Full:concat:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Near-Full:concat:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Near-Full:concat:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Near-Full:concat:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Near-Full:concat:cosine:valid] shape=(624,) finite=True
+[PASS] npz_exists[Normal] /home/emily/Wafer_Defect_Project/project/phase4/src/../results/p2_phase1_scores_Normal.npz
+[PASS] npz_keys[Normal] missing=[]
+[PASS] npz_shape_test[Normal] n=702
+[PASS] npz_valid_known_only[Normal] n_valid=624 unique=[0, 1, 2]...
+[PASS] npz_scores[Normal:cls:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Normal:cls:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Normal:cls:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Normal:cls:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Normal:cls:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Normal:cls:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Normal:gap:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Normal:gap:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Normal:gap:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Normal:gap:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Normal:gap:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Normal:gap:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Normal:penult:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Normal:penult:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Normal:penult:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Normal:penult:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Normal:penult:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Normal:penult:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Normal:concat:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Normal:concat:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Normal:concat:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Normal:concat:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Normal:concat:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Normal:concat:cosine:valid] shape=(624,) finite=True
+[PASS] npz_exists[Random] /home/emily/Wafer_Defect_Project/project/phase4/src/../results/p2_phase1_scores_Random.npz
+[PASS] npz_keys[Random] missing=[]
+[PASS] npz_shape_test[Random] n=702
+[PASS] npz_valid_known_only[Random] n_valid=624 unique=[0, 1, 2]...
+[PASS] npz_scores[Random:cls:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Random:cls:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Random:cls:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Random:cls:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Random:cls:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Random:cls:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Random:gap:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Random:gap:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Random:gap:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Random:gap:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Random:gap:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Random:gap:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Random:penult:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Random:penult:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Random:penult:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Random:penult:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Random:penult:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Random:penult:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Random:concat:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Random:concat:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Random:concat:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Random:concat:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Random:concat:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Random:concat:cosine:valid] shape=(624,) finite=True
+[PASS] npz_exists[Scratch] /home/emily/Wafer_Defect_Project/project/phase4/src/../results/p2_phase1_scores_Scratch.npz
+[PASS] npz_keys[Scratch] missing=[]
+[PASS] npz_shape_test[Scratch] n=702
+[PASS] npz_valid_known_only[Scratch] n_valid=624 unique=[0, 1, 2]...
+[PASS] npz_scores[Scratch:cls:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Scratch:cls:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Scratch:cls:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Scratch:cls:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Scratch:cls:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Scratch:cls:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Scratch:gap:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Scratch:gap:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Scratch:gap:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Scratch:gap:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Scratch:gap:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Scratch:gap:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Scratch:penult:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Scratch:penult:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Scratch:penult:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Scratch:penult:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Scratch:penult:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Scratch:penult:cosine:valid] shape=(624,) finite=True
+[PASS] npz_scores[Scratch:concat:maha:test] shape=(702,) finite=True
+[PASS] npz_scores[Scratch:concat:maha:valid] shape=(624,) finite=True
+[PASS] npz_scores[Scratch:concat:knn:test] shape=(702,) finite=True
+[PASS] npz_scores[Scratch:concat:knn:valid] shape=(624,) finite=True
+[PASS] npz_scores[Scratch:concat:cosine:test] shape=(702,) finite=True
+[PASS] npz_scores[Scratch:concat:cosine:valid] shape=(624,) finite=True
+=== E/F. threshold provenance (valid-only) + reproduction from raw scores ===
+[PASS] counts[Center] known=624 unknown=78
+[PASS] thr_valid_provenance[Center:cls:maha] recomputed_from_valid=138.6902 stored=138.6902
+[PASS] tpr_repro[Center:cls:maha] recomputed=0.5769 stored=0.5769
+[PASS] auroc_repro[Center:cls:maha] recomputed=0.9124 stored=0.9124
+[PASS] aupr_repro[Center:cls:maha] recomputed=0.4872 stored=0.4872
+[PASS] fpr95_repro[Center:cls:maha] recomputed=0.2676 stored=0.2676
+[PASS] thr_valid_provenance[Center:cls:knn] recomputed_from_valid=1.6612 stored=1.6612
+[PASS] tpr_repro[Center:cls:knn] recomputed=0.3333 stored=0.3333
+[PASS] auroc_repro[Center:cls:knn] recomputed=0.8352 stored=0.8352
+[PASS] aupr_repro[Center:cls:knn] recomputed=0.3449 stored=0.3449
+[PASS] fpr95_repro[Center:cls:knn] recomputed=0.5016 stored=0.5016
+[PASS] thr_valid_provenance[Center:cls:cosine] recomputed_from_valid=0.0756 stored=0.0756
+[PASS] tpr_repro[Center:cls:cosine] recomputed=0.0385 stored=0.0385
+[PASS] auroc_repro[Center:cls:cosine] recomputed=0.6856 stored=0.6856
+[PASS] aupr_repro[Center:cls:cosine] recomputed=0.1704 stored=0.1704
+[PASS] fpr95_repro[Center:cls:cosine] recomputed=0.7035 stored=0.7035
+[PASS] thr_valid_provenance[Center:gap:maha] recomputed_from_valid=31.0010 stored=31.0010
+[PASS] tpr_repro[Center:gap:maha] recomputed=0.0000 stored=0.0000
+[PASS] auroc_repro[Center:gap:maha] recomputed=0.4106 stored=0.4106
+[PASS] aupr_repro[Center:gap:maha] recomputed=0.0879 stored=0.0879
+[PASS] fpr95_repro[Center:gap:maha] recomputed=0.8558 stored=0.8558
+[PASS] thr_valid_provenance[Center:gap:knn] recomputed_from_valid=0.1139 stored=0.1139
+[PASS] tpr_repro[Center:gap:knn] recomputed=0.0000 stored=0.0000
+[PASS] auroc_repro[Center:gap:knn] recomputed=0.4947 stored=0.4947
+[PASS] aupr_repro[Center:gap:knn] recomputed=0.1001 stored=0.1001
+[PASS] fpr95_repro[Center:gap:knn] recomputed=0.7372 stored=0.7372
+[PASS] thr_valid_provenance[Center:gap:cosine] recomputed_from_valid=0.0668 stored=0.0668
+[PASS] tpr_repro[Center:gap:cosine] recomputed=0.0000 stored=0.0000
+[PASS] auroc_repro[Center:gap:cosine] recomputed=0.5648 stored=0.5648
+[PASS] aupr_repro[Center:gap:cosine] recomputed=0.1142 stored=0.1142
+[PASS] fpr95_repro[Center:gap:cosine] recomputed=0.6506 stored=0.6506
+[PASS] thr_valid_provenance[Center:penult:maha] recomputed_from_valid=276.6500 stored=276.6500
+[PASS] tpr_repro[Center:penult:maha] recomputed=0.5769 stored=0.5769
+[PASS] auroc_repro[Center:penult:maha] recomputed=0.9159 stored=0.9159
+[PASS] aupr_repro[Center:penult:maha] recomputed=0.5626 stored=0.5626
+[PASS] fpr95_repro[Center:penult:maha] recomputed=0.2804 stored=0.2804
+[PASS] thr_valid_provenance[Center:penult:knn] recomputed_from_valid=13.4045 stored=13.4045
+[PASS] tpr_repro[Center:penult:knn] recomputed=0.3205 stored=0.3205
+[PASS] auroc_repro[Center:penult:knn] recomputed=0.8103 stored=0.8103
+[PASS] aupr_repro[Center:penult:knn] recomputed=0.3026 stored=0.3026
+[PASS] fpr95_repro[Center:penult:knn] recomputed=0.5689 stored=0.5689
+[PASS] thr_valid_provenance[Center:penult:cosine] recomputed_from_valid=0.0931 stored=0.0931
+[PASS] tpr_repro[Center:penult:cosine] recomputed=0.0256 stored=0.0256
+[PASS] auroc_repro[Center:penult:cosine] recomputed=0.6559 stored=0.6559
+[PASS] aupr_repro[Center:penult:cosine] recomputed=0.1524 stored=0.1524
+[PASS] fpr95_repro[Center:penult:cosine] recomputed=0.7099 stored=0.7099
+[PASS] thr_valid_provenance[Center:concat:maha] recomputed_from_valid=149.2316 stored=149.2316
+[PASS] tpr_repro[Center:concat:maha] recomputed=0.5897 stored=0.5897
+[PASS] auroc_repro[Center:concat:maha] recomputed=0.9094 stored=0.9094
+[PASS] aupr_repro[Center:concat:maha] recomputed=0.4889 stored=0.4889
+[PASS] fpr95_repro[Center:concat:maha] recomputed=0.2821 stored=0.2821
+[PASS] thr_valid_provenance[Center:concat:knn] recomputed_from_valid=1.6634 stored=1.6634
+[PASS] tpr_repro[Center:concat:knn] recomputed=0.3462 stored=0.3462
+[PASS] auroc_repro[Center:concat:knn] recomputed=0.8366 stored=0.8366
+[PASS] aupr_repro[Center:concat:knn] recomputed=0.3490 stored=0.3490
+[PASS] fpr95_repro[Center:concat:knn] recomputed=0.5192 stored=0.5192
+[PASS] thr_valid_provenance[Center:concat:cosine] recomputed_from_valid=0.0781 stored=0.0781
+[PASS] tpr_repro[Center:concat:cosine] recomputed=0.0385 stored=0.0385
+[PASS] auroc_repro[Center:concat:cosine] recomputed=0.6875 stored=0.6875
+[PASS] aupr_repro[Center:concat:cosine] recomputed=0.1715 stored=0.1715
+[PASS] fpr95_repro[Center:concat:cosine] recomputed=0.7067 stored=0.7067
+[PASS] counts[Donut] known=624 unknown=78
+[PASS] thr_valid_provenance[Donut:cls:maha] recomputed_from_valid=122.2956 stored=122.2956
+[PASS] tpr_repro[Donut:cls:maha] recomputed=0.8333 stored=0.8333
+[PASS] auroc_repro[Donut:cls:maha] recomputed=0.9666 stored=0.9666
+[PASS] aupr_repro[Donut:cls:maha] recomputed=0.8395 stored=0.8395
+[PASS] fpr95_repro[Donut:cls:maha] recomputed=0.1522 stored=0.1522
+[PASS] thr_valid_provenance[Donut:cls:knn] recomputed_from_valid=1.4482 stored=1.4482
+[PASS] tpr_repro[Donut:cls:knn] recomputed=0.8333 stored=0.8333
+[PASS] auroc_repro[Donut:cls:knn] recomputed=0.9566 stored=0.9566
+[PASS] aupr_repro[Donut:cls:knn] recomputed=0.7905 stored=0.7905
+[PASS] fpr95_repro[Donut:cls:knn] recomputed=0.2292 stored=0.2292
+[PASS] thr_valid_provenance[Donut:cls:cosine] recomputed_from_valid=0.0689 stored=0.0689
+[PASS] tpr_repro[Donut:cls:cosine] recomputed=0.4487 stored=0.4487
+[PASS] auroc_repro[Donut:cls:cosine] recomputed=0.8566 stored=0.8566
+[PASS] aupr_repro[Donut:cls:cosine] recomputed=0.4400 stored=0.4400
+[PASS] fpr95_repro[Donut:cls:cosine] recomputed=0.4824 stored=0.4824
+[PASS] thr_valid_provenance[Donut:gap:maha] recomputed_from_valid=50.4553 stored=50.4553
+[PASS] tpr_repro[Donut:gap:maha] recomputed=0.0513 stored=0.0513
+[PASS] auroc_repro[Donut:gap:maha] recomputed=0.7350 stored=0.7350
+[PASS] aupr_repro[Donut:gap:maha] recomputed=0.1896 stored=0.1896
+[PASS] fpr95_repro[Donut:gap:maha] recomputed=0.6474 stored=0.6474
+[PASS] thr_valid_provenance[Donut:gap:knn] recomputed_from_valid=0.2520 stored=0.2520
+[PASS] tpr_repro[Donut:gap:knn] recomputed=0.3333 stored=0.3333
+[PASS] auroc_repro[Donut:gap:knn] recomputed=0.8294 stored=0.8294
+[PASS] aupr_repro[Donut:gap:knn] recomputed=0.3031 stored=0.3031
+[PASS] fpr95_repro[Donut:gap:knn] recomputed=0.3237 stored=0.3237
+[PASS] thr_valid_provenance[Donut:gap:cosine] recomputed_from_valid=0.0357 stored=0.0357
+[PASS] tpr_repro[Donut:gap:cosine] recomputed=0.6282 stored=0.6282
+[PASS] auroc_repro[Donut:gap:cosine] recomputed=0.8683 stored=0.8683
+[PASS] aupr_repro[Donut:gap:cosine] recomputed=0.5708 stored=0.5708
+[PASS] fpr95_repro[Donut:gap:cosine] recomputed=0.6426 stored=0.6426
+[PASS] thr_valid_provenance[Donut:penult:maha] recomputed_from_valid=293.4877 stored=293.4877
+[PASS] tpr_repro[Donut:penult:maha] recomputed=0.8462 stored=0.8462
+[PASS] auroc_repro[Donut:penult:maha] recomputed=0.9712 stored=0.9712
+[PASS] aupr_repro[Donut:penult:maha] recomputed=0.8460 stored=0.8460
+[PASS] fpr95_repro[Donut:penult:maha] recomputed=0.1522 stored=0.1522
+[PASS] thr_valid_provenance[Donut:penult:knn] recomputed_from_valid=29.9486 stored=29.9486
+[PASS] tpr_repro[Donut:penult:knn] recomputed=0.7308 stored=0.7308
+[PASS] auroc_repro[Donut:penult:knn] recomputed=0.9471 stored=0.9471
+[PASS] aupr_repro[Donut:penult:knn] recomputed=0.7255 stored=0.7255
+[PASS] fpr95_repro[Donut:penult:knn] recomputed=0.2436 stored=0.2436
+[PASS] thr_valid_provenance[Donut:penult:cosine] recomputed_from_valid=0.0659 stored=0.0659
+[PASS] tpr_repro[Donut:penult:cosine] recomputed=0.4744 stored=0.4744
+[PASS] auroc_repro[Donut:penult:cosine] recomputed=0.8659 stored=0.8659
+[PASS] aupr_repro[Donut:penult:cosine] recomputed=0.4540 stored=0.4540
+[PASS] fpr95_repro[Donut:penult:cosine] recomputed=0.4808 stored=0.4808
+[PASS] thr_valid_provenance[Donut:concat:maha] recomputed_from_valid=137.3942 stored=137.3942
+[PASS] tpr_repro[Donut:concat:maha] recomputed=0.8462 stored=0.8462
+[PASS] auroc_repro[Donut:concat:maha] recomputed=0.9649 stored=0.9649
+[PASS] aupr_repro[Donut:concat:maha] recomputed=0.8258 stored=0.8258
+[PASS] fpr95_repro[Donut:concat:maha] recomputed=0.1747 stored=0.1747
+[PASS] thr_valid_provenance[Donut:concat:knn] recomputed_from_valid=1.4717 stored=1.4717
+[PASS] tpr_repro[Donut:concat:knn] recomputed=0.8205 stored=0.8205
+[PASS] auroc_repro[Donut:concat:knn] recomputed=0.9544 stored=0.9544
+[PASS] aupr_repro[Donut:concat:knn] recomputed=0.7824 stored=0.7824
+[PASS] fpr95_repro[Donut:concat:knn] recomputed=0.2420 stored=0.2420
+[PASS] thr_valid_provenance[Donut:concat:cosine] recomputed_from_valid=0.0744 stored=0.0744
+[PASS] tpr_repro[Donut:concat:cosine] recomputed=0.4231 stored=0.4231
+[PASS] auroc_repro[Donut:concat:cosine] recomputed=0.8533 stored=0.8533
+[PASS] aupr_repro[Donut:concat:cosine] recomputed=0.4313 stored=0.4313
+[PASS] fpr95_repro[Donut:concat:cosine] recomputed=0.4952 stored=0.4952
+[PASS] counts[Edge-Loc] known=624 unknown=78
+[PASS] thr_valid_provenance[Edge-Loc:cls:maha] recomputed_from_valid=163.4991 stored=163.4991
+[PASS] tpr_repro[Edge-Loc:cls:maha] recomputed=0.3718 stored=0.3718
+[PASS] auroc_repro[Edge-Loc:cls:maha] recomputed=0.8079 stored=0.8079
+[PASS] aupr_repro[Edge-Loc:cls:maha] recomputed=0.4263 stored=0.4263
+[PASS] fpr95_repro[Edge-Loc:cls:maha] recomputed=0.5897 stored=0.5897
+[PASS] thr_valid_provenance[Edge-Loc:cls:knn] recomputed_from_valid=1.7321 stored=1.7321
+[PASS] tpr_repro[Edge-Loc:cls:knn] recomputed=0.2692 stored=0.2692
+[PASS] auroc_repro[Edge-Loc:cls:knn] recomputed=0.7466 stored=0.7466
+[PASS] aupr_repro[Edge-Loc:cls:knn] recomputed=0.2930 stored=0.2930
+[PASS] fpr95_repro[Edge-Loc:cls:knn] recomputed=0.7548 stored=0.7548
+[PASS] thr_valid_provenance[Edge-Loc:cls:cosine] recomputed_from_valid=0.0891 stored=0.0891
+[PASS] tpr_repro[Edge-Loc:cls:cosine] recomputed=0.0513 stored=0.0513
+[PASS] auroc_repro[Edge-Loc:cls:cosine] recomputed=0.5965 stored=0.5965
+[PASS] aupr_repro[Edge-Loc:cls:cosine] recomputed=0.1373 stored=0.1373
+[PASS] fpr95_repro[Edge-Loc:cls:cosine] recomputed=0.8574 stored=0.8574
+[PASS] thr_valid_provenance[Edge-Loc:gap:maha] recomputed_from_valid=42.4568 stored=42.4568
+[PASS] tpr_repro[Edge-Loc:gap:maha] recomputed=0.0000 stored=0.0000
+[PASS] auroc_repro[Edge-Loc:gap:maha] recomputed=0.6692 stored=0.6692
+[PASS] aupr_repro[Edge-Loc:gap:maha] recomputed=0.1478 stored=0.1478
+[PASS] fpr95_repro[Edge-Loc:gap:maha] recomputed=0.5385 stored=0.5385
+[PASS] thr_valid_provenance[Edge-Loc:gap:knn] recomputed_from_valid=0.1755 stored=0.1755
+[PASS] tpr_repro[Edge-Loc:gap:knn] recomputed=0.0000 stored=0.0000
+[PASS] auroc_repro[Edge-Loc:gap:knn] recomputed=0.6916 stored=0.6916
+[PASS] aupr_repro[Edge-Loc:gap:knn] recomputed=0.1570 stored=0.1570
+[PASS] fpr95_repro[Edge-Loc:gap:knn] recomputed=0.4856 stored=0.4856
+[PASS] thr_valid_provenance[Edge-Loc:gap:cosine] recomputed_from_valid=0.0653 stored=0.0653
+[PASS] tpr_repro[Edge-Loc:gap:cosine] recomputed=0.0000 stored=0.0000
+[PASS] auroc_repro[Edge-Loc:gap:cosine] recomputed=0.5203 stored=0.5203
+[PASS] aupr_repro[Edge-Loc:gap:cosine] recomputed=0.1061 stored=0.1061
+[PASS] fpr95_repro[Edge-Loc:gap:cosine] recomputed=0.7724 stored=0.7724
+[PASS] thr_valid_provenance[Edge-Loc:penult:maha] recomputed_from_valid=315.6187 stored=315.6187
+[PASS] tpr_repro[Edge-Loc:penult:maha] recomputed=0.3718 stored=0.3718
+[PASS] auroc_repro[Edge-Loc:penult:maha] recomputed=0.8157 stored=0.8157
+[PASS] aupr_repro[Edge-Loc:penult:maha] recomputed=0.4407 stored=0.4407
+[PASS] fpr95_repro[Edge-Loc:penult:maha] recomputed=0.6490 stored=0.6490
+[PASS] thr_valid_provenance[Edge-Loc:penult:knn] recomputed_from_valid=16.6907 stored=16.6907
+[PASS] tpr_repro[Edge-Loc:penult:knn] recomputed=0.2564 stored=0.2564
+[PASS] auroc_repro[Edge-Loc:penult:knn] recomputed=0.7056 stored=0.7056
+[PASS] aupr_repro[Edge-Loc:penult:knn] recomputed=0.2633 stored=0.2633
+[PASS] fpr95_repro[Edge-Loc:penult:knn] recomputed=0.8077 stored=0.8077
+[PASS] thr_valid_provenance[Edge-Loc:penult:cosine] recomputed_from_valid=0.0903 stored=0.0903
+[PASS] tpr_repro[Edge-Loc:penult:cosine] recomputed=0.0769 stored=0.0769
+[PASS] auroc_repro[Edge-Loc:penult:cosine] recomputed=0.5936 stored=0.5936
+[PASS] aupr_repro[Edge-Loc:penult:cosine] recomputed=0.1370 stored=0.1370
+[PASS] fpr95_repro[Edge-Loc:penult:cosine] recomputed=0.8510 stored=0.8510
+[PASS] thr_valid_provenance[Edge-Loc:concat:maha] recomputed_from_valid=179.2998 stored=179.2998
+[PASS] tpr_repro[Edge-Loc:concat:maha] recomputed=0.3846 stored=0.3846
+[PASS] auroc_repro[Edge-Loc:concat:maha] recomputed=0.8187 stored=0.8187
+[PASS] aupr_repro[Edge-Loc:concat:maha] recomputed=0.4421 stored=0.4421
+[PASS] fpr95_repro[Edge-Loc:concat:maha] recomputed=0.6058 stored=0.6058
+[PASS] thr_valid_provenance[Edge-Loc:concat:knn] recomputed_from_valid=1.7798 stored=1.7798
+[PASS] tpr_repro[Edge-Loc:concat:knn] recomputed=0.2692 stored=0.2692
+[PASS] auroc_repro[Edge-Loc:concat:knn] recomputed=0.7454 stored=0.7454
+[PASS] aupr_repro[Edge-Loc:concat:knn] recomputed=0.2945 stored=0.2945
+[PASS] fpr95_repro[Edge-Loc:concat:knn] recomputed=0.7516 stored=0.7516
+[PASS] thr_valid_provenance[Edge-Loc:concat:cosine] recomputed_from_valid=0.0869 stored=0.0869
+[PASS] tpr_repro[Edge-Loc:concat:cosine] recomputed=0.0513 stored=0.0513
+[PASS] auroc_repro[Edge-Loc:concat:cosine] recomputed=0.5933 stored=0.5933
+[PASS] aupr_repro[Edge-Loc:concat:cosine] recomputed=0.1355 stored=0.1355
+[PASS] fpr95_repro[Edge-Loc:concat:cosine] recomputed=0.8558 stored=0.8558
+[PASS] counts[Edge-Ring] known=624 unknown=78
+[PASS] thr_valid_provenance[Edge-Ring:cls:maha] recomputed_from_valid=168.9794 stored=168.9794
+[PASS] tpr_repro[Edge-Ring:cls:maha] recomputed=0.0256 stored=0.0256
+[PASS] auroc_repro[Edge-Ring:cls:maha] recomputed=0.7336 stored=0.7336
+[PASS] aupr_repro[Edge-Ring:cls:maha] recomputed=0.1850 stored=0.1850
+[PASS] fpr95_repro[Edge-Ring:cls:maha] recomputed=0.5705 stored=0.5705
+[PASS] thr_valid_provenance[Edge-Ring:cls:knn] recomputed_from_valid=2.2522 stored=2.2522
+[PASS] tpr_repro[Edge-Ring:cls:knn] recomputed=0.0769 stored=0.0769
+[PASS] auroc_repro[Edge-Ring:cls:knn] recomputed=0.7776 stored=0.7776
+[PASS] aupr_repro[Edge-Ring:cls:knn] recomputed=0.2149 stored=0.2149
+[PASS] fpr95_repro[Edge-Ring:cls:knn] recomputed=0.4151 stored=0.4151
+[PASS] thr_valid_provenance[Edge-Ring:cls:cosine] recomputed_from_valid=0.1118 stored=0.1118
+[PASS] tpr_repro[Edge-Ring:cls:cosine] recomputed=0.4615 stored=0.4615
+[PASS] auroc_repro[Edge-Ring:cls:cosine] recomputed=0.8626 stored=0.8626
+[PASS] aupr_repro[Edge-Ring:cls:cosine] recomputed=0.4444 stored=0.4444
+[PASS] fpr95_repro[Edge-Ring:cls:cosine] recomputed=0.5545 stored=0.5545
+[PASS] thr_valid_provenance[Edge-Ring:gap:maha] recomputed_from_valid=48.2617 stored=48.2617
+[PASS] tpr_repro[Edge-Ring:gap:maha] recomputed=0.0000 stored=0.0000
+[PASS] auroc_repro[Edge-Ring:gap:maha] recomputed=0.7560 stored=0.7560
+[PASS] aupr_repro[Edge-Ring:gap:maha] recomputed=0.1881 stored=0.1881
+[PASS] fpr95_repro[Edge-Ring:gap:maha] recomputed=0.3221 stored=0.3221
+[PASS] thr_valid_provenance[Edge-Ring:gap:knn] recomputed_from_valid=0.2060 stored=0.2060
+[PASS] tpr_repro[Edge-Ring:gap:knn] recomputed=0.0000 stored=0.0000
+[PASS] auroc_repro[Edge-Ring:gap:knn] recomputed=0.7441 stored=0.7441
+[PASS] aupr_repro[Edge-Ring:gap:knn] recomputed=0.1802 stored=0.1802
+[PASS] fpr95_repro[Edge-Ring:gap:knn] recomputed=0.4359 stored=0.4359
+[PASS] thr_valid_provenance[Edge-Ring:gap:cosine] recomputed_from_valid=0.0406 stored=0.0406
+[PASS] tpr_repro[Edge-Ring:gap:cosine] recomputed=0.0000 stored=0.0000
+[PASS] auroc_repro[Edge-Ring:gap:cosine] recomputed=0.7494 stored=0.7494
+[PASS] aupr_repro[Edge-Ring:gap:cosine] recomputed=0.1837 stored=0.1837
+[PASS] fpr95_repro[Edge-Ring:gap:cosine] recomputed=0.3686 stored=0.3686
+[PASS] thr_valid_provenance[Edge-Ring:penult:maha] recomputed_from_valid=303.5600 stored=303.5600
+[PASS] tpr_repro[Edge-Ring:penult:maha] recomputed=0.0256 stored=0.0256
+[PASS] auroc_repro[Edge-Ring:penult:maha] recomputed=0.6743 stored=0.6743
+[PASS] aupr_repro[Edge-Ring:penult:maha] recomputed=0.1655 stored=0.1655
+[PASS] fpr95_repro[Edge-Ring:penult:maha] recomputed=0.6891 stored=0.6891
+[PASS] thr_valid_provenance[Edge-Ring:penult:knn] recomputed_from_valid=27.8283 stored=27.8283
+[PASS] tpr_repro[Edge-Ring:penult:knn] recomputed=0.0513 stored=0.0513
+[PASS] auroc_repro[Edge-Ring:penult:knn] recomputed=0.6976 stored=0.6976
+[PASS] aupr_repro[Edge-Ring:penult:knn] recomputed=0.1726 stored=0.1726
+[PASS] fpr95_repro[Edge-Ring:penult:knn] recomputed=0.6506 stored=0.6506
+[PASS] thr_valid_provenance[Edge-Ring:penult:cosine] recomputed_from_valid=0.1143 stored=0.1143
+[PASS] tpr_repro[Edge-Ring:penult:cosine] recomputed=0.4615 stored=0.4615
+[PASS] auroc_repro[Edge-Ring:penult:cosine] recomputed=0.8529 stored=0.8529
+[PASS] aupr_repro[Edge-Ring:penult:cosine] recomputed=0.4351 stored=0.4351
+[PASS] fpr95_repro[Edge-Ring:penult:cosine] recomputed=0.5801 stored=0.5801
+[PASS] thr_valid_provenance[Edge-Ring:concat:maha] recomputed_from_valid=191.7981 stored=191.7981
+[PASS] tpr_repro[Edge-Ring:concat:maha] recomputed=0.0256 stored=0.0256
+[PASS] auroc_repro[Edge-Ring:concat:maha] recomputed=0.7405 stored=0.7405
+[PASS] aupr_repro[Edge-Ring:concat:maha] recomputed=0.1888 stored=0.1888
+[PASS] fpr95_repro[Edge-Ring:concat:maha] recomputed=0.5465 stored=0.5465
+[PASS] thr_valid_provenance[Edge-Ring:concat:knn] recomputed_from_valid=2.2526 stored=2.2526
+[PASS] tpr_repro[Edge-Ring:concat:knn] recomputed=0.0769 stored=0.0769
+[PASS] auroc_repro[Edge-Ring:concat:knn] recomputed=0.7771 stored=0.7771
+[PASS] aupr_repro[Edge-Ring:concat:knn] recomputed=0.2148 stored=0.2148
+[PASS] fpr95_repro[Edge-Ring:concat:knn] recomputed=0.4231 stored=0.4231
+[PASS] thr_valid_provenance[Edge-Ring:concat:cosine] recomputed_from_valid=0.1137 stored=0.1137
+[PASS] tpr_repro[Edge-Ring:concat:cosine] recomputed=0.4615 stored=0.4615
+[PASS] auroc_repro[Edge-Ring:concat:cosine] recomputed=0.8609 stored=0.8609
+[PASS] aupr_repro[Edge-Ring:concat:cosine] recomputed=0.4410 stored=0.4410
+[PASS] fpr95_repro[Edge-Ring:concat:cosine] recomputed=0.5577 stored=0.5577
+[PASS] counts[Local] known=624 unknown=78
+[PASS] thr_valid_provenance[Local:cls:maha] recomputed_from_valid=151.5901 stored=151.5901
+[PASS] tpr_repro[Local:cls:maha] recomputed=0.9359 stored=0.9359
+[PASS] auroc_repro[Local:cls:maha] recomputed=0.9863 stored=0.9863
+[PASS] aupr_repro[Local:cls:maha] recomputed=0.9555 stored=0.9555
+[PASS] fpr95_repro[Local:cls:maha] recomputed=0.0337 stored=0.0337
+[PASS] thr_valid_provenance[Local:cls:knn] recomputed_from_valid=1.7993 stored=1.7993
+[PASS] tpr_repro[Local:cls:knn] recomputed=0.7949 stored=0.7949
+[PASS] auroc_repro[Local:cls:knn] recomputed=0.9744 stored=0.9744
+[PASS] aupr_repro[Local:cls:knn] recomputed=0.8620 stored=0.8620
+[PASS] fpr95_repro[Local:cls:knn] recomputed=0.0881 stored=0.0881
+[PASS] thr_valid_provenance[Local:cls:cosine] recomputed_from_valid=0.0958 stored=0.0958
+[PASS] tpr_repro[Local:cls:cosine] recomputed=0.4103 stored=0.4103
+[PASS] auroc_repro[Local:cls:cosine] recomputed=0.8891 stored=0.8891
+[PASS] aupr_repro[Local:cls:cosine] recomputed=0.4848 stored=0.4848
+[PASS] fpr95_repro[Local:cls:cosine] recomputed=0.4679 stored=0.4679
+[PASS] thr_valid_provenance[Local:gap:maha] recomputed_from_valid=74.6420 stored=74.6420
+[PASS] tpr_repro[Local:gap:maha] recomputed=0.0000 stored=0.0000
+[PASS] auroc_repro[Local:gap:maha] recomputed=0.4279 stored=0.4279
+[PASS] aupr_repro[Local:gap:maha] recomputed=0.0900 stored=0.0900
+[PASS] fpr95_repro[Local:gap:maha] recomputed=0.7628 stored=0.7628
+[PASS] thr_valid_provenance[Local:gap:knn] recomputed_from_valid=0.5889 stored=0.5889
+[PASS] tpr_repro[Local:gap:knn] recomputed=0.0000 stored=0.0000
+[PASS] auroc_repro[Local:gap:knn] recomputed=0.5763 stored=0.5763
+[PASS] aupr_repro[Local:gap:knn] recomputed=0.1190 stored=0.1190
+[PASS] fpr95_repro[Local:gap:knn] recomputed=0.6779 stored=0.6779
+[PASS] thr_valid_provenance[Local:gap:cosine] recomputed_from_valid=0.0329 stored=0.0329
+[PASS] tpr_repro[Local:gap:cosine] recomputed=0.0000 stored=0.0000
+[PASS] auroc_repro[Local:gap:cosine] recomputed=0.5113 stored=0.5113
+[PASS] aupr_repro[Local:gap:cosine] recomputed=0.1029 stored=0.1029
+[PASS] fpr95_repro[Local:gap:cosine] recomputed=0.7276 stored=0.7276
+[PASS] thr_valid_provenance[Local:penult:maha] recomputed_from_valid=285.6448 stored=285.6448
+[PASS] tpr_repro[Local:penult:maha] recomputed=0.9872 stored=0.9872
+[PASS] auroc_repro[Local:penult:maha] recomputed=0.9887 stored=0.9887
+[PASS] aupr_repro[Local:penult:maha] recomputed=0.9674 stored=0.9674
+[PASS] fpr95_repro[Local:penult:maha] recomputed=0.0128 stored=0.0128
+[PASS] thr_valid_provenance[Local:penult:knn] recomputed_from_valid=18.0488 stored=18.0488
+[PASS] tpr_repro[Local:penult:knn] recomputed=0.9872 stored=0.9872
+[PASS] auroc_repro[Local:penult:knn] recomputed=0.9878 stored=0.9878
+[PASS] aupr_repro[Local:penult:knn] recomputed=0.9564 stored=0.9564
+[PASS] fpr95_repro[Local:penult:knn] recomputed=0.0224 stored=0.0224
+[PASS] thr_valid_provenance[Local:penult:cosine] recomputed_from_valid=0.0972 stored=0.0972
+[PASS] tpr_repro[Local:penult:cosine] recomputed=0.3974 stored=0.3974
+[PASS] auroc_repro[Local:penult:cosine] recomputed=0.8794 stored=0.8794
+[PASS] aupr_repro[Local:penult:cosine] recomputed=0.4629 stored=0.4629
+[PASS] fpr95_repro[Local:penult:cosine] recomputed=0.4936 stored=0.4936
+[PASS] thr_valid_provenance[Local:concat:maha] recomputed_from_valid=170.9407 stored=170.9407
+[PASS] tpr_repro[Local:concat:maha] recomputed=0.9744 stored=0.9744
+[PASS] auroc_repro[Local:concat:maha] recomputed=0.9857 stored=0.9857
+[PASS] aupr_repro[Local:concat:maha] recomputed=0.9528 stored=0.9528
+[PASS] fpr95_repro[Local:concat:maha] recomputed=0.0369 stored=0.0369
+[PASS] thr_valid_provenance[Local:concat:knn] recomputed_from_valid=1.8613 stored=1.8613
+[PASS] tpr_repro[Local:concat:knn] recomputed=0.7949 stored=0.7949
+[PASS] auroc_repro[Local:concat:knn] recomputed=0.9679 stored=0.9679
+[PASS] aupr_repro[Local:concat:knn] recomputed=0.8327 stored=0.8327
+[PASS] fpr95_repro[Local:concat:knn] recomputed=0.1186 stored=0.1186
+[PASS] thr_valid_provenance[Local:concat:cosine] recomputed_from_valid=0.0755 stored=0.0755
+[PASS] tpr_repro[Local:concat:cosine] recomputed=0.5128 stored=0.5128
+[PASS] auroc_repro[Local:concat:cosine] recomputed=0.8914 stored=0.8914
+[PASS] aupr_repro[Local:concat:cosine] recomputed=0.4669 stored=0.4669
+[PASS] fpr95_repro[Local:concat:cosine] recomputed=0.4151 stored=0.4151
+[PASS] counts[Near-Full] known=624 unknown=78
+[PASS] thr_valid_provenance[Near-Full:cls:maha] recomputed_from_valid=161.7719 stored=161.7719
+[PASS] tpr_repro[Near-Full:cls:maha] recomputed=0.6410 stored=0.6410
+[PASS] auroc_repro[Near-Full:cls:maha] recomputed=0.9472 stored=0.9472
+[PASS] aupr_repro[Near-Full:cls:maha] recomputed=0.5828 stored=0.5828
+[PASS] fpr95_repro[Near-Full:cls:maha] recomputed=0.1554 stored=0.1554
+[PASS] thr_valid_provenance[Near-Full:cls:knn] recomputed_from_valid=2.0024 stored=2.0024
+[PASS] tpr_repro[Near-Full:cls:knn] recomputed=0.5128 stored=0.5128
+[PASS] auroc_repro[Near-Full:cls:knn] recomputed=0.9137 stored=0.9137
+[PASS] aupr_repro[Near-Full:cls:knn] recomputed=0.4841 stored=0.4841
+[PASS] fpr95_repro[Near-Full:cls:knn] recomputed=0.2965 stored=0.2965
+[PASS] thr_valid_provenance[Near-Full:cls:cosine] recomputed_from_valid=0.1028 stored=0.1028
+[PASS] tpr_repro[Near-Full:cls:cosine] recomputed=0.3462 stored=0.3462
+[PASS] auroc_repro[Near-Full:cls:cosine] recomputed=0.9401 stored=0.9401
+[PASS] aupr_repro[Near-Full:cls:cosine] recomputed=0.4804 stored=0.4804
+[PASS] fpr95_repro[Near-Full:cls:cosine] recomputed=0.1026 stored=0.1026
+[PASS] thr_valid_provenance[Near-Full:gap:maha] recomputed_from_valid=26.2748 stored=26.2748
+[PASS] tpr_repro[Near-Full:gap:maha] recomputed=1.0000 stored=1.0000
+[PASS] auroc_repro[Near-Full:gap:maha] recomputed=0.9999 stored=0.9999
+[PASS] aupr_repro[Near-Full:gap:maha] recomputed=0.9992 stored=0.9992
+[PASS] fpr95_repro[Near-Full:gap:maha] recomputed=0.0016 stored=0.0016
+[PASS] thr_valid_provenance[Near-Full:gap:knn] recomputed_from_valid=0.0893 stored=0.0893
+[PASS] tpr_repro[Near-Full:gap:knn] recomputed=1.0000 stored=1.0000
+[PASS] auroc_repro[Near-Full:gap:knn] recomputed=0.9999 stored=0.9999
+[PASS] aupr_repro[Near-Full:gap:knn] recomputed=0.9995 stored=0.9995
+[PASS] fpr95_repro[Near-Full:gap:knn] recomputed=0.0000 stored=0.0000
+[PASS] thr_valid_provenance[Near-Full:gap:cosine] recomputed_from_valid=0.0212 stored=0.0212
+[PASS] tpr_repro[Near-Full:gap:cosine] recomputed=1.0000 stored=1.0000
+[PASS] auroc_repro[Near-Full:gap:cosine] recomputed=0.9873 stored=0.9873
+[PASS] aupr_repro[Near-Full:gap:cosine] recomputed=0.7882 stored=0.7882
+[PASS] fpr95_repro[Near-Full:gap:cosine] recomputed=0.0208 stored=0.0208
+[PASS] thr_valid_provenance[Near-Full:penult:maha] recomputed_from_valid=307.7854 stored=307.7854
+[PASS] tpr_repro[Near-Full:penult:maha] recomputed=0.8205 stored=0.8205
+[PASS] auroc_repro[Near-Full:penult:maha] recomputed=0.9673 stored=0.9673
+[PASS] aupr_repro[Near-Full:penult:maha] recomputed=0.7624 stored=0.7624
+[PASS] fpr95_repro[Near-Full:penult:maha] recomputed=0.1554 stored=0.1554
+[PASS] thr_valid_provenance[Near-Full:penult:knn] recomputed_from_valid=30.8540 stored=30.8540
+[PASS] tpr_repro[Near-Full:penult:knn] recomputed=0.6410 stored=0.6410
+[PASS] auroc_repro[Near-Full:penult:knn] recomputed=0.9269 stored=0.9269
+[PASS] aupr_repro[Near-Full:penult:knn] recomputed=0.5878 stored=0.5878
+[PASS] fpr95_repro[Near-Full:penult:knn] recomputed=0.3061 stored=0.3061
+[PASS] thr_valid_provenance[Near-Full:penult:cosine] recomputed_from_valid=0.1003 stored=0.1003
+[PASS] tpr_repro[Near-Full:penult:cosine] recomputed=0.3846 stored=0.3846
+[PASS] auroc_repro[Near-Full:penult:cosine] recomputed=0.9431 stored=0.9431
+[PASS] aupr_repro[Near-Full:penult:cosine] recomputed=0.4952 stored=0.4952
+[PASS] fpr95_repro[Near-Full:penult:cosine] recomputed=0.1058 stored=0.1058
+[PASS] thr_valid_provenance[Near-Full:concat:maha] recomputed_from_valid=167.0601 stored=167.0601
+[PASS] tpr_repro[Near-Full:concat:maha] recomputed=1.0000 stored=1.0000
+[PASS] auroc_repro[Near-Full:concat:maha] recomputed=0.9954 stored=0.9954
+[PASS] aupr_repro[Near-Full:concat:maha] recomputed=0.9651 stored=0.9651
+[PASS] fpr95_repro[Near-Full:concat:maha] recomputed=0.0417 stored=0.0417
+[PASS] thr_valid_provenance[Near-Full:concat:knn] recomputed_from_valid=2.0273 stored=2.0273
+[PASS] tpr_repro[Near-Full:concat:knn] recomputed=0.6410 stored=0.6410
+[PASS] auroc_repro[Near-Full:concat:knn] recomputed=0.9390 stored=0.9390
+[PASS] aupr_repro[Near-Full:concat:knn] recomputed=0.5818 stored=0.5818
+[PASS] fpr95_repro[Near-Full:concat:knn] recomputed=0.1667 stored=0.1667
+[PASS] thr_valid_provenance[Near-Full:concat:cosine] recomputed_from_valid=0.1019 stored=0.1019
+[PASS] tpr_repro[Near-Full:concat:cosine] recomputed=0.4615 stored=0.4615
+[PASS] auroc_repro[Near-Full:concat:cosine] recomputed=0.9503 stored=0.9503
+[PASS] aupr_repro[Near-Full:concat:cosine] recomputed=0.5298 stored=0.5298
+[PASS] fpr95_repro[Near-Full:concat:cosine] recomputed=0.1010 stored=0.1010
+[PASS] counts[Normal] known=624 unknown=78
+[PASS] thr_valid_provenance[Normal:cls:maha] recomputed_from_valid=174.3404 stored=174.3404
+[PASS] tpr_repro[Normal:cls:maha] recomputed=0.1282 stored=0.1282
+[PASS] auroc_repro[Normal:cls:maha] recomputed=0.6366 stored=0.6366
+[PASS] aupr_repro[Normal:cls:maha] recomputed=0.2306 stored=0.2306
+[PASS] fpr95_repro[Normal:cls:maha] recomputed=0.4744 stored=0.4744
+[PASS] thr_valid_provenance[Normal:cls:knn] recomputed_from_valid=2.0616 stored=2.0616
+[PASS] tpr_repro[Normal:cls:knn] recomputed=0.1282 stored=0.1282
+[PASS] auroc_repro[Normal:cls:knn] recomputed=0.2509 stored=0.2509
+[PASS] aupr_repro[Normal:cls:knn] recomputed=0.1790 stored=0.1790
+[PASS] fpr95_repro[Normal:cls:knn] recomputed=0.9888 stored=0.9888
+[PASS] thr_valid_provenance[Normal:cls:cosine] recomputed_from_valid=0.0806 stored=0.0806
+[PASS] tpr_repro[Normal:cls:cosine] recomputed=1.0000 stored=1.0000
+[PASS] auroc_repro[Normal:cls:cosine] recomputed=0.9964 stored=0.9964
+[PASS] aupr_repro[Normal:cls:cosine] recomputed=0.9492 stored=0.9492
+[PASS] fpr95_repro[Normal:cls:cosine] recomputed=0.0112 stored=0.0112
+[PASS] thr_valid_provenance[Normal:gap:maha] recomputed_from_valid=42.7021 stored=42.7021
+[PASS] tpr_repro[Normal:gap:maha] recomputed=0.7436 stored=0.7436
+[PASS] auroc_repro[Normal:gap:maha] recomputed=0.9705 stored=0.9705
+[PASS] aupr_repro[Normal:gap:maha] recomputed=0.7423 stored=0.7423
+[PASS] fpr95_repro[Normal:gap:maha] recomputed=0.1506 stored=0.1506
+[PASS] thr_valid_provenance[Normal:gap:knn] recomputed_from_valid=0.2681 stored=0.2681
+[PASS] tpr_repro[Normal:gap:knn] recomputed=0.0000 stored=0.0000
+[PASS] auroc_repro[Normal:gap:knn] recomputed=0.7683 stored=0.7683
+[PASS] aupr_repro[Normal:gap:knn] recomputed=0.2005 stored=0.2005
+[PASS] fpr95_repro[Normal:gap:knn] recomputed=0.2436 stored=0.2436
+[PASS] thr_valid_provenance[Normal:gap:cosine] recomputed_from_valid=0.0549 stored=0.0549
+[PASS] tpr_repro[Normal:gap:cosine] recomputed=0.0000 stored=0.0000
+[PASS] auroc_repro[Normal:gap:cosine] recomputed=0.8887 stored=0.8887
+[PASS] aupr_repro[Normal:gap:cosine] recomputed=0.3351 stored=0.3351
+[PASS] fpr95_repro[Normal:gap:cosine] recomputed=0.2051 stored=0.2051
+[PASS] thr_valid_provenance[Normal:penult:maha] recomputed_from_valid=321.3967 stored=321.3967
+[PASS] tpr_repro[Normal:penult:maha] recomputed=0.1667 stored=0.1667
+[PASS] auroc_repro[Normal:penult:maha] recomputed=0.5061 stored=0.5061
+[PASS] aupr_repro[Normal:penult:maha] recomputed=0.2536 stored=0.2536
+[PASS] fpr95_repro[Normal:penult:maha] recomputed=0.7949 stored=0.7949
+[PASS] thr_valid_provenance[Normal:penult:knn] recomputed_from_valid=29.0337 stored=29.0337
+[PASS] tpr_repro[Normal:penult:knn] recomputed=0.1410 stored=0.1410
+[PASS] auroc_repro[Normal:penult:knn] recomputed=0.2619 stored=0.2619
+[PASS] aupr_repro[Normal:penult:knn] recomputed=0.1869 stored=0.1869
+[PASS] fpr95_repro[Normal:penult:knn] recomputed=0.9920 stored=0.9920
+[PASS] thr_valid_provenance[Normal:penult:cosine] recomputed_from_valid=0.0825 stored=0.0825
+[PASS] tpr_repro[Normal:penult:cosine] recomputed=1.0000 stored=1.0000
+[PASS] auroc_repro[Normal:penult:cosine] recomputed=0.9962 stored=0.9962
+[PASS] aupr_repro[Normal:penult:cosine] recomputed=0.9441 stored=0.9441
+[PASS] fpr95_repro[Normal:penult:cosine] recomputed=0.0112 stored=0.0112
+[PASS] thr_valid_provenance[Normal:concat:maha] recomputed_from_valid=191.1581 stored=191.1581
+[PASS] tpr_repro[Normal:concat:maha] recomputed=0.1282 stored=0.1282
+[PASS] auroc_repro[Normal:concat:maha] recomputed=0.8074 stored=0.8074
+[PASS] aupr_repro[Normal:concat:maha] recomputed=0.3166 stored=0.3166
+[PASS] fpr95_repro[Normal:concat:maha] recomputed=0.2724 stored=0.2724
+[PASS] thr_valid_provenance[Normal:concat:knn] recomputed_from_valid=2.0633 stored=2.0633
+[PASS] tpr_repro[Normal:concat:knn] recomputed=0.1282 stored=0.1282
+[PASS] auroc_repro[Normal:concat:knn] recomputed=0.2418 stored=0.2418
+[PASS] aupr_repro[Normal:concat:knn] recomputed=0.1779 stored=0.1779
+[PASS] fpr95_repro[Normal:concat:knn] recomputed=0.9952 stored=0.9952
+[PASS] thr_valid_provenance[Normal:concat:cosine] recomputed_from_valid=0.0826 stored=0.0826
+[PASS] tpr_repro[Normal:concat:cosine] recomputed=1.0000 stored=1.0000
+[PASS] auroc_repro[Normal:concat:cosine] recomputed=0.9964 stored=0.9964
+[PASS] aupr_repro[Normal:concat:cosine] recomputed=0.9498 stored=0.9498
+[PASS] fpr95_repro[Normal:concat:cosine] recomputed=0.0112 stored=0.0112
+[PASS] counts[Random] known=624 unknown=78
+[PASS] thr_valid_provenance[Random:cls:maha] recomputed_from_valid=180.6999 stored=180.6999
+[PASS] tpr_repro[Random:cls:maha] recomputed=0.9231 stored=0.9231
+[PASS] auroc_repro[Random:cls:maha] recomputed=0.9421 stored=0.9421
+[PASS] aupr_repro[Random:cls:maha] recomputed=0.9337 stored=0.9337
+[PASS] fpr95_repro[Random:cls:maha] recomputed=0.8830 stored=0.8830
+[PASS] thr_valid_provenance[Random:cls:knn] recomputed_from_valid=1.5775 stored=1.5775
+[PASS] tpr_repro[Random:cls:knn] recomputed=0.9103 stored=0.9103
+[PASS] auroc_repro[Random:cls:knn] recomputed=0.9334 stored=0.9334
+[PASS] aupr_repro[Random:cls:knn] recomputed=0.9019 stored=0.9019
+[PASS] fpr95_repro[Random:cls:knn] recomputed=0.8862 stored=0.8862
+[PASS] thr_valid_provenance[Random:cls:cosine] recomputed_from_valid=0.0511 stored=0.0511
+[PASS] tpr_repro[Random:cls:cosine] recomputed=0.8974 stored=0.8974
+[PASS] auroc_repro[Random:cls:cosine] recomputed=0.9284 stored=0.9284
+[PASS] aupr_repro[Random:cls:cosine] recomputed=0.8732 stored=0.8732
+[PASS] fpr95_repro[Random:cls:cosine] recomputed=0.8782 stored=0.8782
+[PASS] thr_valid_provenance[Random:gap:maha] recomputed_from_valid=24.3935 stored=24.3935
+[PASS] tpr_repro[Random:gap:maha] recomputed=0.9487 stored=0.9487
+[PASS] auroc_repro[Random:gap:maha] recomputed=0.9948 stored=0.9948
+[PASS] aupr_repro[Random:gap:maha] recomputed=0.9744 stored=0.9744
+[PASS] fpr95_repro[Random:gap:maha] recomputed=0.0353 stored=0.0353
+[PASS] thr_valid_provenance[Random:gap:knn] recomputed_from_valid=0.0790 stored=0.0790
+[PASS] tpr_repro[Random:gap:knn] recomputed=0.9231 stored=0.9231
+[PASS] auroc_repro[Random:gap:knn] recomputed=0.9639 stored=0.9639
+[PASS] aupr_repro[Random:gap:knn] recomputed=0.9391 stored=0.9391
+[PASS] fpr95_repro[Random:gap:knn] recomputed=0.4119 stored=0.4119
+[PASS] thr_valid_provenance[Random:gap:cosine] recomputed_from_valid=0.0182 stored=0.0182
+[PASS] tpr_repro[Random:gap:cosine] recomputed=0.9103 stored=0.9103
+[PASS] auroc_repro[Random:gap:cosine] recomputed=0.9495 stored=0.9495
+[PASS] aupr_repro[Random:gap:cosine] recomputed=0.9048 stored=0.9048
+[PASS] fpr95_repro[Random:gap:cosine] recomputed=0.5978 stored=0.5978
+[PASS] thr_valid_provenance[Random:penult:maha] recomputed_from_valid=310.3095 stored=310.3095
+[PASS] tpr_repro[Random:penult:maha] recomputed=0.9231 stored=0.9231
+[PASS] auroc_repro[Random:penult:maha] recomputed=0.9485 stored=0.9485
+[PASS] aupr_repro[Random:penult:maha] recomputed=0.9362 stored=0.9362
+[PASS] fpr95_repro[Random:penult:maha] recomputed=0.8702 stored=0.8702
+[PASS] thr_valid_provenance[Random:penult:knn] recomputed_from_valid=14.1824 stored=14.1824
+[PASS] tpr_repro[Random:penult:knn] recomputed=0.8846 stored=0.8846
+[PASS] auroc_repro[Random:penult:knn] recomputed=0.9390 stored=0.9390
+[PASS] aupr_repro[Random:penult:knn] recomputed=0.9064 stored=0.9064
+[PASS] fpr95_repro[Random:penult:knn] recomputed=0.8622 stored=0.8622
+[PASS] thr_valid_provenance[Random:penult:cosine] recomputed_from_valid=0.0494 stored=0.0494
+[PASS] tpr_repro[Random:penult:cosine] recomputed=0.8974 stored=0.8974
+[PASS] auroc_repro[Random:penult:cosine] recomputed=0.9299 stored=0.9299
+[PASS] aupr_repro[Random:penult:cosine] recomputed=0.8814 stored=0.8814
+[PASS] fpr95_repro[Random:penult:cosine] recomputed=0.8814 stored=0.8814
+[PASS] thr_valid_provenance[Random:concat:maha] recomputed_from_valid=192.7315 stored=192.7315
+[PASS] tpr_repro[Random:concat:maha] recomputed=0.9231 stored=0.9231
+[PASS] auroc_repro[Random:concat:maha] recomputed=0.9512 stored=0.9512
+[PASS] aupr_repro[Random:concat:maha] recomputed=0.9383 stored=0.9383
+[PASS] fpr95_repro[Random:concat:maha] recomputed=0.7131 stored=0.7131
+[PASS] thr_valid_provenance[Random:concat:knn] recomputed_from_valid=1.5900 stored=1.5900
+[PASS] tpr_repro[Random:concat:knn] recomputed=0.9103 stored=0.9103
+[PASS] auroc_repro[Random:concat:knn] recomputed=0.9360 stored=0.9360
+[PASS] aupr_repro[Random:concat:knn] recomputed=0.9057 stored=0.9057
+[PASS] fpr95_repro[Random:concat:knn] recomputed=0.8862 stored=0.8862
+[PASS] thr_valid_provenance[Random:concat:cosine] recomputed_from_valid=0.0509 stored=0.0509
+[PASS] tpr_repro[Random:concat:cosine] recomputed=0.8974 stored=0.8974
+[PASS] auroc_repro[Random:concat:cosine] recomputed=0.9307 stored=0.9307
+[PASS] aupr_repro[Random:concat:cosine] recomputed=0.8829 stored=0.8829
+[PASS] fpr95_repro[Random:concat:cosine] recomputed=0.8782 stored=0.8782
+[PASS] counts[Scratch] known=624 unknown=78
+[PASS] thr_valid_provenance[Scratch:cls:maha] recomputed_from_valid=127.5327 stored=127.5327
+[PASS] tpr_repro[Scratch:cls:maha] recomputed=0.9231 stored=0.9231
+[PASS] auroc_repro[Scratch:cls:maha] recomputed=0.9854 stored=0.9854
+[PASS] aupr_repro[Scratch:cls:maha] recomputed=0.8718 stored=0.8718
+[PASS] fpr95_repro[Scratch:cls:maha] recomputed=0.0769 stored=0.0769
+[PASS] thr_valid_provenance[Scratch:cls:knn] recomputed_from_valid=1.3679 stored=1.3679
+[PASS] tpr_repro[Scratch:cls:knn] recomputed=0.9103 stored=0.9103
+[PASS] auroc_repro[Scratch:cls:knn] recomputed=0.9785 stored=0.9785
+[PASS] aupr_repro[Scratch:cls:knn] recomputed=0.8392 stored=0.8392
+[PASS] fpr95_repro[Scratch:cls:knn] recomputed=0.1506 stored=0.1506
+[PASS] thr_valid_provenance[Scratch:cls:cosine] recomputed_from_valid=0.0713 stored=0.0713
+[PASS] tpr_repro[Scratch:cls:cosine] recomputed=0.9103 stored=0.9103
+[PASS] auroc_repro[Scratch:cls:cosine] recomputed=0.9732 stored=0.9732
+[PASS] aupr_repro[Scratch:cls:cosine] recomputed=0.6997 stored=0.6997
+[PASS] fpr95_repro[Scratch:cls:cosine] recomputed=0.0849 stored=0.0849
+[PASS] thr_valid_provenance[Scratch:gap:maha] recomputed_from_valid=45.8910 stored=45.8910
+[PASS] tpr_repro[Scratch:gap:maha] recomputed=0.0000 stored=0.0000
+[PASS] auroc_repro[Scratch:gap:maha] recomputed=0.6459 stored=0.6459
+[PASS] aupr_repro[Scratch:gap:maha] recomputed=0.1386 stored=0.1386
+[PASS] fpr95_repro[Scratch:gap:maha] recomputed=0.5272 stored=0.5272
+[PASS] thr_valid_provenance[Scratch:gap:knn] recomputed_from_valid=0.5013 stored=0.5013
+[PASS] tpr_repro[Scratch:gap:knn] recomputed=0.0000 stored=0.0000
+[PASS] auroc_repro[Scratch:gap:knn] recomputed=0.3757 stored=0.3757
+[PASS] aupr_repro[Scratch:gap:knn] recomputed=0.0854 stored=0.0854
+[PASS] fpr95_repro[Scratch:gap:knn] recomputed=0.7532 stored=0.7532
+[PASS] thr_valid_provenance[Scratch:gap:cosine] recomputed_from_valid=0.0548 stored=0.0548
+[PASS] tpr_repro[Scratch:gap:cosine] recomputed=0.0128 stored=0.0128
+[PASS] auroc_repro[Scratch:gap:cosine] recomputed=0.7839 stored=0.7839
+[PASS] aupr_repro[Scratch:gap:cosine] recomputed=0.2058 stored=0.2058
+[PASS] fpr95_repro[Scratch:gap:cosine] recomputed=0.3542 stored=0.3542
+[PASS] thr_valid_provenance[Scratch:penult:maha] recomputed_from_valid=258.8596 stored=258.8596
+[PASS] tpr_repro[Scratch:penult:maha] recomputed=0.9487 stored=0.9487
+[PASS] auroc_repro[Scratch:penult:maha] recomputed=0.9874 stored=0.9874
+[PASS] aupr_repro[Scratch:penult:maha] recomputed=0.8469 stored=0.8469
+[PASS] fpr95_repro[Scratch:penult:maha] recomputed=0.0545 stored=0.0545
+[PASS] thr_valid_provenance[Scratch:penult:knn] recomputed_from_valid=13.4343 stored=13.4343
+[PASS] tpr_repro[Scratch:penult:knn] recomputed=0.9231 stored=0.9231
+[PASS] auroc_repro[Scratch:penult:knn] recomputed=0.9807 stored=0.9807
+[PASS] aupr_repro[Scratch:penult:knn] recomputed=0.8189 stored=0.8189
+[PASS] fpr95_repro[Scratch:penult:knn] recomputed=0.0769 stored=0.0769
+[PASS] thr_valid_provenance[Scratch:penult:cosine] recomputed_from_valid=0.0778 stored=0.0778
+[PASS] tpr_repro[Scratch:penult:cosine] recomputed=0.8462 stored=0.8462
+[PASS] auroc_repro[Scratch:penult:cosine] recomputed=0.9697 stored=0.9697
+[PASS] aupr_repro[Scratch:penult:cosine] recomputed=0.6784 stored=0.6784
+[PASS] fpr95_repro[Scratch:penult:cosine] recomputed=0.0978 stored=0.0978
+[PASS] thr_valid_provenance[Scratch:concat:maha] recomputed_from_valid=145.7126 stored=145.7126
+[PASS] tpr_repro[Scratch:concat:maha] recomputed=0.9103 stored=0.9103
+[PASS] auroc_repro[Scratch:concat:maha] recomputed=0.9834 stored=0.9834
+[PASS] aupr_repro[Scratch:concat:maha] recomputed=0.8570 stored=0.8570
+[PASS] fpr95_repro[Scratch:concat:maha] recomputed=0.0897 stored=0.0897
+[PASS] thr_valid_provenance[Scratch:concat:knn] recomputed_from_valid=1.4371 stored=1.4371
+[PASS] tpr_repro[Scratch:concat:knn] recomputed=0.8974 stored=0.8974
+[PASS] auroc_repro[Scratch:concat:knn] recomputed=0.9732 stored=0.9732
+[PASS] aupr_repro[Scratch:concat:knn] recomputed=0.8214 stored=0.8214
+[PASS] fpr95_repro[Scratch:concat:knn] recomputed=0.1795 stored=0.1795
+[PASS] thr_valid_provenance[Scratch:concat:cosine] recomputed_from_valid=0.0735 stored=0.0735
+[PASS] tpr_repro[Scratch:concat:cosine] recomputed=0.8462 stored=0.8462
+[PASS] auroc_repro[Scratch:concat:cosine] recomputed=0.9696 stored=0.9696
+[PASS] aupr_repro[Scratch:concat:cosine] recomputed=0.6784 stored=0.6784
+[PASS] fpr95_repro[Scratch:concat:cosine] recomputed=0.0929 stored=0.0929
+=== G. aggregate consistency ===
+[PASS] agg_mean[cls_maha] mean=0.8798 stored=0.8798
+[PASS] agg_mean[cls_knn] mean=0.8185 stored=0.8185
+[PASS] agg_mean[cls_cosine] mean=0.8587 stored=0.8587
+[PASS] agg_mean[gap_maha] mean=0.7344 stored=0.7344
+[PASS] agg_mean[gap_knn] mean=0.7160 stored=0.7160
+[PASS] agg_mean[gap_cosine] mean=0.7582 stored=0.7582
+[PASS] agg_mean[penult_maha] mean=0.8639 stored=0.8639
+[PASS] agg_mean[penult_knn] mean=0.8063 stored=0.8063
+[PASS] agg_mean[penult_cosine] mean=0.8541 stored=0.8541
+[PASS] agg_mean[concat_maha] mean=0.9063 stored=0.9063
+[PASS] agg_mean[concat_knn] mean=0.8190 stored=0.8190
+[PASS] agg_mean[concat_cosine] mean=0.8593 stored=0.8593
+
+AUDIT VERDICT: PASS (fails=0) saved /home/emily/Wafer_Defect_Project/project/phase4/results/p2_phase1_audit.json
