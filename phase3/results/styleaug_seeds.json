@@ -1,0 +1,91 @@
+{
+  "protocol": "rule-6: selection by VALID only (mean over clean/x0.7/x0.5); test reported afterwards",
+  "rows": [
+    {
+      "model": "ms_nose_rot_caug_styleaug",
+      "seed": 42,
+      "checkpoint": "phase3/models/ms_nose_rot_caug_styleaug_best.pth",
+      "valid_clean": 0.9886,
+      "valid_contrast_x0.7": 0.9829,
+      "valid_contrast_x0.5": 0.9701,
+      "test_clean": 0.99,
+      "test_contrast_x0.7": 0.99,
+      "test_contrast_x0.5": 0.9843,
+      "valid_selection_score": 0.9805
+    },
+    {
+      "model": "ms_nose_rot_caug_styleaug",
+      "seed": 43,
+      "checkpoint": "phase3/models/ms_nose_rot_caug_styleaug_s43_best.pth",
+      "valid_clean": 0.9929,
+      "valid_contrast_x0.7": 0.9915,
+      "valid_contrast_x0.5": 0.9872,
+      "test_clean": 0.9872,
+      "test_contrast_x0.7": 0.9915,
+      "test_contrast_x0.5": 0.9886,
+      "valid_selection_score": 0.9905
+    },
+    {
+      "model": "ms_nose_rot_caug_styleaug",
+      "seed": 44,
+      "checkpoint": "phase3/models/ms_nose_rot_caug_styleaug_s44_best.pth",
+      "valid_clean": 0.99,
+      "valid_contrast_x0.7": 0.99,
+      "valid_contrast_x0.5": 0.9758,
+      "test_clean": 0.9929,
+      "test_contrast_x0.7": 0.9886,
+      "test_contrast_x0.5": 0.9744,
+      "valid_selection_score": 0.9853
+    },
+    {
+      "model": "ms_nose_rot_caug_styleaug",
+      "seed": 45,
+      "checkpoint": "phase3/models/ms_nose_rot_caug_styleaug_s45_best.pth",
+      "valid_clean": 0.9886,
+      "valid_contrast_x0.7": 0.9829,
+      "valid_contrast_x0.5": 0.9672,
+      "test_clean": 0.9886,
+      "test_contrast_x0.7": 0.9872,
+      "test_contrast_x0.5": 0.9758,
+      "valid_selection_score": 0.9796
+    },
+    {
+      "model": "ms_nose_rot_caug_styleaug",
+      "seed": 46,
+      "checkpoint": "phase3/models/ms_nose_rot_caug_styleaug_s46_best.pth",
+      "valid_clean": 0.9915,
+      "valid_contrast_x0.7": 0.9915,
+      "valid_contrast_x0.5": 0.99,
+      "test_clean": 0.9886,
+      "test_contrast_x0.7": 0.9886,
+      "test_contrast_x0.5": 0.9858,
+      "valid_selection_score": 0.991
+    }
+  ],
+  "summary": {
+    "styleaug_valid_selection": {
+      "mean": 0.9854,
+      "std": 0.0054,
+      "per_seed": {
+        "42": 0.9805,
+        "43": 0.9905,
+        "44": 0.9853,
+        "45": 0.9796,
+        "46": 0.991
+      }
+    },
+    "styleaug_test_mean": {
+      "clean": 0.9895,
+      "contrast_x0.7": 0.9892,
+      "contrast_x0.5": 0.9818
+    },
+    "a6_reference_ms_nose_rot_caug": {
+      "n_seeds": 5,
+      "score_mean": 0.99,
+      "score_std": 0.0026,
+      "clean_mean": 0.9909,
+      "contrast_x0.7_mean": 0.9906,
+      "contrast_x0.5_mean": 0.9886
+    }
+  }
+}

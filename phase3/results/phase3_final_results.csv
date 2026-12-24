@@ -1,0 +1,10 @@
+model,role,clean_5seed,clean_std,x07_5seed,x07_std,x05_5seed,x05_std,rot135_5seed,rot135_std,valid_sel_5seed,proxy_worst,proxy_mean,bs1_eager_ms,bs1_compiled_ms,compile_speedup,params,flops,ood_best_score,ood_mean_auroc,ood_mean_fpr95,ood_mean_tpr_fpr5,ood_energy_auroc,known_class_acc,note
+ms_nose_rot_caug,"SELECTED (rule-6, A cycle multi-seed valid)",0.9883,0.0023,0.9875,0.0015,0.9843 (single-seed A4; not 5-seed measured),,0.9883,0.004,0.99,0.9701,0.9828,0.6895,0.3471,1.987,646953,1146423552,,,,,,,
+e7_caug,"alternative (test-stronger, valid-lower)",0.9898,0.0019,0.9889,0.0024,0.9858,,0.9903,0.0012,0.9875,0.9444,0.9832,,,,651193,1146431744,,,,,,,
+ms_nose_rot_caug_styleaug,DG candidate (D cycle; seed verification: complete),0.9895,,0.9892,,0.9818,,,,0.9854,0.9772,0.9879,,,,646953,,,,,,,,"NOT promoted: seed verification complete — valid_sel 0.9854+-0.0054 vs base 0.9900+-0.0026; single-seed D2 lead was noise; style aug (unpaired, unscanned) = negative result"
+ms_rot_se_focal (E7),Phase-1 best / control,0.9898,0.004,0.8983,0.0769,0.6311,0.2623,0.9881,,,0.5228,0.9251,0.7533,0.3599,2.093,651193,,,,,,,,
+hybrid (E1),control (Phase 2; proxy cited),,,,,,,,,,0.386,0.9269,0.601,,,626217,,,,,,,,
+baseline (E0),control (Phase 1/2; proxy cited),,,,,,,,,,0.2251,0.7768,,,,,,,,,,,,
+early_exit_linear,negative result / pre-filter tier,0.812,,,,,,,,,,,0.2096,,3.091,,,,,,,,,"frozen backbone + trained head; test 0.812, -0.1738 vs full model"
+early_exit_mlp,negative result / pre-filter tier,0.886,,,,,,,,,,,0.2331,,2.779,,,,,,,,,"frozen backbone + trained head; test 0.886, -0.0998 vs full model"
+LOCO-v3 fold models,"OOD detection (Priority 2, 9 folds)",,,,,,,,,,,,,,,,,maha,0.8798,0.3561,0.5954,0.5971,0.9858,"Mahalanobis on cls-token features fixes v2 failure folds (Center 0.047->0.912, Donut 0.271->0.967, Near-Full 0.559->0.947); corrected ECE in openset_v3_ece_corrected.json"

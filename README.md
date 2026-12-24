@@ -223,6 +223,49 @@ STN (E4) and learnable hard pruning (E5) are **negative results, preserved**.
   weakness** (E7 at contrast×0.7: 0.8746, worst-class → 0). These are
   **synthetic proxies, not real cross-fab validation**.
 
+### Phase 3 — Research Improvement & Unmet Goals (`phase3/`)
+
+Four priorities from the Phase-2 gap analysis, each with real training /
+evaluation runs, full records, and honest negative results (12-rule
+protocol; selection by validation only):
+
+- **P1 Contrast robustness — FIXED.** Root cause: amplitude-distribution
+  shift + no contrast variation in training, amplified by SE/rot-aug/focal.
+  `ms_nose_rot_caug` (CE, no SE, rot180 + contrast jitter): 5-seed
+  contrast×0.7 **0.9875±0.0015** vs E7 0.8983±0.0769 (paired Δ 5/5 seeds
+  positive, P(Δ≤0)=0.0); clean unchanged (paired CI spans 0); rotation
+  135° preserved (0.9883±0.0040). Selected by rule-6 multi-seed **valid**
+  (0.9900±0.0026 > e7_caug 0.9875±0.0042).
+- **P2 Open-set/OOD — IMPROVED.** LOCO v3 (same 9-fold protocol,
+  self-check 0 mismatch vs v2): **Mahalanobis on cls-token features
+  mean AUROC 0.8798** / FPR95 0.3561 / TPR@FPR5 0.5954 vs energy 0.5971 /
+  0.6893 / 0.2564. Fixes every v2 failure fold (Center 0.047→0.912,
+  Donut 0.271→0.967, Near-Full 0.559→0.947). Honest weaknesses kept
+  (Edge-Ring TPR@FPR5 0.026; Normal fold 0.636). T-scaling calibration:
+  ECE 0.084→0.011 but detection-orthogonal.
+- **P3 Practical acceleration — DIAGNOSED + SOLVED differently.** bs1 is
+  **kernel-launch-bound**: Transformer encoder = 43–59% of wall-clock while
+  backbone (≈82% of FLOPs) = 18–21% → token pruning structurally
+  ineffective (DTP keep-all collapse P(k=196)=0.9998, forced k=50 ≈1.0×;
+  negative result preserved with quantified diagnosis). What actually
+  works: **torch.compile(reduce-overhead) ≈2× bs1 with identical
+  accuracy** (0.347ms); early-exit 2.8–3.1× but −10pp (pre-filter only);
+  fp16 alone no effect (1.01–1.02×).
+- **P4 Domain robustness — OBJECTIVELY LIMITED (PROXY).** Web search of
+  9 public candidates: **no compatible RGB wafer-surface dataset exists**
+  (the 9-class taxonomy originates from WM-811K wafer *maps*; photo
+  datasets use different physics-based taxonomies) → documented, proxy
+  suite continued with explicit labeling. Style-augmentation attempt
+  (Fourier low-frequency jitter) **failed 5-seed verification**
+  (valid 0.9854±0.0054 < base 0.9900±0.0026; negative result kept).
+  All Phase-3 models ≥0.97 worst-domain vs E7 0.52 / hybrid 0.39;
+  blur σ=2.0 remains the hardest shift for everyone.
+
+Reports: `phase3/reports/phase3_final_report_zh_TW.md` (+ per-cycle
+A/B/C/D reports and research plan). Final tables:
+`phase3/results/phase3_final_results.csv`,
+`phase3/results/phase3_final_summary.json`.
+
 ### Best models (not necessarily the same model)
 
 | role | choice | evidence |
@@ -231,6 +274,8 @@ STN (E4) and learnable hard pruning (E5) are **negative results, preserved**.
 | Best rotation-robust | **E7 / ms_rot_se statistical tie** (10-angle mean 0.9883 vs 0.9898 ≈ 1 image) — E7 recommended overall | `results/rotation_sweep.csv`, `phase2/results/equivariant_rotation.csv` |
 | Best lightweight | **c4_plain** (equivariant C4) | 316,361 params, 0.9815, 0.332 ms @ bs1 |
 | Best OOD score | **Energy** (nominally best of three; fold-dependent, not deployable alone) | `phase2/results/openset_loco.json` |
+| **Phase 3 selected** | **`ms_nose_rot_caug` + compile(reduce-overhead)** | rule-6 valid 0.9900±0.0026; contrast×0.7 0.9875 5-seed; 0.347ms bs1 compiled; OOD via Mahalanobis (AUROC 0.88) |
+| **Phase 3 high-accuracy alt** | **`e7_caug`** | test clean 0.9898 / rot135 0.9903 5-seed (valid-lower; not selected per rule 6) |
 
 ## Ablation Study
 
@@ -330,6 +375,28 @@ python proxy_domain_shift.py                     # 10 imaging-condition shifts
 python phase2_finalize.py                        # final tables + 5 figures
 ```
 
+### Phase 3
+
+```bash
+cd phase3/src
+PY=/home/emily/miniconda3/envs/mmipVLM/bin/python
+$PY train_contrast_aug.py                 # A3: selected + e7_caug (contrast aug)
+$PY train_seeds_p3.py                    # A5: 5-seed selected model
+$PY train_seeds_e7caug.py                 # A5b: 5-seed e7_caug
+$PY eval_multi_seed_valid.py             # A6: rule-6 selection (valid only)
+$PY eval_rot135_seeds.py                  # rot135 5-seed verification
+$PY openset_loco_v3.py                   # B1: 9-fold LOCO v3 (~50 min)
+$PY eval_ece_corrected.py                # B2: corrected-ECE recompute
+$PY latency_breakdown.py                 # C1: per-stage CUDA-event timing
+$PY eval_inference_opt.py                 # C2: compile / fp16 variants
+$PY train_early_exit.py                   # C3: frozen-backbone heads
+$PY train_style_aug.py                   # D1: style-aug training
+$PY train_seeds_styleaug.py              # D: 5-seed verification (negative)
+$PY eval_proxy_shift_suite.py            # D0/D2: 11-condition proxy suite
+$PY make_plots.py && $PY make_plots_c.py && $PY make_plots_d.py
+$PY finalize_p3.py                        # Step 5: final CSV + summary JSON
+```
+
 ## Reports
 
 **Phase 1** (root `reports/`): `research_upgrade_zh_TW.md` (main research
@@ -340,6 +407,13 @@ report, 繁體中文), `final_report.md` / `final_report_zh_TW.md`,
 (final report — audit, statistics, equivariance, DTP, open-set, proxy shift,
 conclusions), `research_audit_zh_TW.md` (26-check audit),
 `cross_dataset_feasibility_zh_TW.md` (WM-811K / cross-fab feasibility).
+
+**Phase 3** (`phase3/reports/`, 繁體中文): `phase3_final_report_zh_TW.md`
+(最終報告 — 四大 priority、Step 4 模型選擇、負面結果索引、限制),
+`phase3_research_plan_zh_TW.md` (執行前計畫), 週期報告
+`phase3A_contrast_report_zh_TW.md` / `phase3B_openset_report_zh_TW.md` /
+`phase3C_acceleration_report_zh_TW.md` / `phase3D_domain_report_zh_TW.md`,
+`domain_dataset_search_zh_TW.md` (D0 資料集搜索證據).
 
 **Final evidence tables**: `phase2/results/phase2_final_results.csv` (442
 rows, every row carries its evidence file) and

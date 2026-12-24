@@ -1,0 +1,117 @@
+[ms_nose_rot_caug_styleaug_s43] epoch  1/20  train_loss=1.0916  val_acc=0.7863  (15.8s)
+[ms_nose_rot_caug_styleaug_s43] epoch  2/20  train_loss=0.4210  val_acc=0.8575  (15.4s)
+[ms_nose_rot_caug_styleaug_s43] epoch  3/20  train_loss=0.2990  val_acc=0.9615  (15.6s)
+[ms_nose_rot_caug_styleaug_s43] epoch  4/20  train_loss=0.2779  val_acc=0.9587  (15.5s)
+[ms_nose_rot_caug_styleaug_s43] epoch  5/20  train_loss=0.1983  val_acc=0.9715  (15.7s)
+[ms_nose_rot_caug_styleaug_s43] epoch  6/20  train_loss=0.1996  val_acc=0.9587  (15.5s)
+[ms_nose_rot_caug_styleaug_s43] epoch  7/20  train_loss=0.1852  val_acc=0.9644  (15.4s)
+[ms_nose_rot_caug_styleaug_s43] epoch  8/20  train_loss=0.1834  val_acc=0.9701  (15.1s)
+[ms_nose_rot_caug_styleaug_s43] epoch  9/20  train_loss=0.1628  val_acc=0.9729  (15.1s)
+[ms_nose_rot_caug_styleaug_s43] epoch 10/20  train_loss=0.1417  val_acc=0.9530  (15.0s)
+[ms_nose_rot_caug_styleaug_s43] epoch 11/20  train_loss=0.1383  val_acc=0.9744  (15.3s)
+[ms_nose_rot_caug_styleaug_s43] epoch 12/20  train_loss=0.1119  val_acc=0.9872  (15.3s)
+[ms_nose_rot_caug_styleaug_s43] epoch 13/20  train_loss=0.1410  val_acc=0.9744  (15.2s)
+[ms_nose_rot_caug_styleaug_s43] epoch 14/20  train_loss=0.1101  val_acc=0.9630  (16.0s)
+[ms_nose_rot_caug_styleaug_s43] epoch 15/20  train_loss=0.1027  val_acc=0.9829  (15.5s)
+[ms_nose_rot_caug_styleaug_s43] epoch 16/20  train_loss=0.0950  val_acc=0.9900  (15.1s)
+[ms_nose_rot_caug_styleaug_s43] epoch 17/20  train_loss=0.0803  val_acc=0.9174  (14.9s)
+[ms_nose_rot_caug_styleaug_s43] epoch 18/20  train_loss=0.1103  val_acc=0.9786  (14.6s)
+[ms_nose_rot_caug_styleaug_s43] epoch 19/20  train_loss=0.0990  val_acc=0.9729  (14.8s)
+[ms_nose_rot_caug_styleaug_s43] epoch 20/20  train_loss=0.0924  val_acc=0.9929  (14.7s)
+[ms_nose_rot_caug_styleaug_s43] done. best val_acc=0.9929 @ epoch 20  params=646953  -> /home/emily/Wafer_Defect_Project/project/phase3/models/ms_nose_rot_caug_styleaug_s43_best.pth
+[ms_nose_rot_caug_styleaug_s44] epoch  1/20  train_loss=1.4232  val_acc=0.7749  (14.5s)
+[ms_nose_rot_caug_styleaug_s44] epoch  2/20  train_loss=0.5444  val_acc=0.8832  (14.3s)
+[ms_nose_rot_caug_styleaug_s44] epoch  3/20  train_loss=0.3111  val_acc=0.9117  (14.5s)
+[ms_nose_rot_caug_styleaug_s44] epoch  4/20  train_loss=0.1644  val_acc=0.9544  (14.0s)
+[ms_nose_rot_caug_styleaug_s44] epoch  5/20  train_loss=0.1339  val_acc=0.9672  (14.1s)
+[ms_nose_rot_caug_styleaug_s44] epoch  6/20  train_loss=0.1314  val_acc=0.9701  (14.4s)
+[ms_nose_rot_caug_styleaug_s44] epoch  7/20  train_loss=0.1075  val_acc=0.9829  (14.1s)
+[ms_nose_rot_caug_styleaug_s44] epoch  8/20  train_loss=0.1074  val_acc=0.9886  (14.1s)
+[ms_nose_rot_caug_styleaug_s44] epoch  9/20  train_loss=0.1021  val_acc=0.9601  (14.5s)
+[ms_nose_rot_caug_styleaug_s44] epoch 10/20  train_loss=0.0961  val_acc=0.9786  (14.2s)
+[ms_nose_rot_caug_styleaug_s44] epoch 11/20  train_loss=0.0702  val_acc=0.9772  (14.4s)
+[ms_nose_rot_caug_styleaug_s44] epoch 12/20  train_loss=0.0938  val_acc=0.9444  (14.0s)
+[ms_nose_rot_caug_styleaug_s44] epoch 13/20  train_loss=0.0915  val_acc=0.9217  (14.2s)
+[ms_nose_rot_caug_styleaug_s44] epoch 14/20  train_loss=0.0969  val_acc=0.9900  (14.2s)
+[ms_nose_rot_caug_styleaug_s44] epoch 15/20  train_loss=0.0722  val_acc=0.9786  (14.3s)
+[ms_nose_rot_caug_styleaug_s44] epoch 16/20  train_loss=0.1259  val_acc=0.9829  (14.3s)
+[ms_nose_rot_caug_styleaug_s44] epoch 17/20  train_loss=0.0794  val_acc=0.9829  (14.2s)
+[ms_nose_rot_caug_styleaug_s44] epoch 18/20  train_loss=0.0713  val_acc=0.9886  (14.1s)
+[ms_nose_rot_caug_styleaug_s44] epoch 19/20  train_loss=0.0838  val_acc=0.9872  (14.4s)
+[ms_nose_rot_caug_styleaug_s44] epoch 20/20  train_loss=0.0720  val_acc=0.9801  (14.3s)
+[ms_nose_rot_caug_styleaug_s44] done. best val_acc=0.9900 @ epoch 14  params=646953  -> /home/emily/Wafer_Defect_Project/project/phase3/models/ms_nose_rot_caug_styleaug_s44_best.pth
+[ms_nose_rot_caug_styleaug_s45] epoch  1/20  train_loss=1.2335  val_acc=0.5997  (14.5s)
+[ms_nose_rot_caug_styleaug_s45] epoch  2/20  train_loss=0.4171  val_acc=0.9088  (14.3s)
+[ms_nose_rot_caug_styleaug_s45] epoch  3/20  train_loss=0.3029  val_acc=0.9530  (14.1s)
+[ms_nose_rot_caug_styleaug_s45] epoch  4/20  train_loss=0.2269  val_acc=0.9459  (14.5s)
+[ms_nose_rot_caug_styleaug_s45] epoch  5/20  train_loss=0.1879  val_acc=0.9530  (14.3s)
+[ms_nose_rot_caug_styleaug_s45] epoch  6/20  train_loss=0.2077  val_acc=0.9587  (14.4s)
+[ms_nose_rot_caug_styleaug_s45] epoch  7/20  train_loss=0.1562  val_acc=0.9701  (14.2s)
+[ms_nose_rot_caug_styleaug_s45] epoch  8/20  train_loss=0.1299  val_acc=0.9701  (14.5s)
+[ms_nose_rot_caug_styleaug_s45] epoch  9/20  train_loss=0.1081  val_acc=0.9744  (15.1s)
+[ms_nose_rot_caug_styleaug_s45] epoch 10/20  train_loss=0.1023  val_acc=0.9843  (14.9s)
+[ms_nose_rot_caug_styleaug_s45] epoch 11/20  train_loss=0.0990  val_acc=0.9843  (14.4s)
+[ms_nose_rot_caug_styleaug_s45] epoch 12/20  train_loss=0.1063  val_acc=0.9843  (14.4s)
+[ms_nose_rot_caug_styleaug_s45] epoch 13/20  train_loss=0.0861  val_acc=0.9858  (14.5s)
+[ms_nose_rot_caug_styleaug_s45] epoch 14/20  train_loss=0.0768  val_acc=0.9815  (14.2s)
+[ms_nose_rot_caug_styleaug_s45] epoch 15/20  train_loss=0.0862  val_acc=0.9815  (14.4s)
+[ms_nose_rot_caug_styleaug_s45] epoch 16/20  train_loss=0.0756  val_acc=0.9843  (14.4s)
+[ms_nose_rot_caug_styleaug_s45] epoch 17/20  train_loss=0.0793  val_acc=0.9886  (15.2s)
+[ms_nose_rot_caug_styleaug_s45] epoch 18/20  train_loss=0.1056  val_acc=0.9858  (14.9s)
+[ms_nose_rot_caug_styleaug_s45] epoch 19/20  train_loss=0.0790  val_acc=0.9843  (14.5s)
+[ms_nose_rot_caug_styleaug_s45] epoch 20/20  train_loss=0.0562  val_acc=0.9815  (14.6s)
+[ms_nose_rot_caug_styleaug_s45] done. best val_acc=0.9886 @ epoch 17  params=646953  -> /home/emily/Wafer_Defect_Project/project/phase3/models/ms_nose_rot_caug_styleaug_s45_best.pth
+[ms_nose_rot_caug_styleaug_s46] epoch  1/20  train_loss=0.8918  val_acc=0.8561  (14.6s)
+[ms_nose_rot_caug_styleaug_s46] epoch  2/20  train_loss=0.3633  val_acc=0.9558  (14.6s)
+[ms_nose_rot_caug_styleaug_s46] epoch  3/20  train_loss=0.2399  val_acc=0.9487  (14.4s)
+[ms_nose_rot_caug_styleaug_s46] epoch  4/20  train_loss=0.1684  val_acc=0.9630  (14.7s)
+[ms_nose_rot_caug_styleaug_s46] epoch  5/20  train_loss=0.1261  val_acc=0.9772  (14.4s)
+[ms_nose_rot_caug_styleaug_s46] epoch  6/20  train_loss=0.1156  val_acc=0.9758  (14.6s)
+[ms_nose_rot_caug_styleaug_s46] epoch  7/20  train_loss=0.1214  val_acc=0.9501  (14.6s)
+[ms_nose_rot_caug_styleaug_s46] epoch  8/20  train_loss=0.1040  val_acc=0.9701  (14.6s)
+[ms_nose_rot_caug_styleaug_s46] epoch  9/20  train_loss=0.0978  val_acc=0.9544  (14.6s)
+[ms_nose_rot_caug_styleaug_s46] epoch 10/20  train_loss=0.1050  val_acc=0.9744  (14.6s)
+[ms_nose_rot_caug_styleaug_s46] epoch 11/20  train_loss=0.0900  val_acc=0.9843  (14.8s)
+[ms_nose_rot_caug_styleaug_s46] epoch 12/20  train_loss=0.0899  val_acc=0.9729  (14.6s)
+[ms_nose_rot_caug_styleaug_s46] epoch 13/20  train_loss=0.0900  val_acc=0.9886  (14.6s)
+[ms_nose_rot_caug_styleaug_s46] epoch 14/20  train_loss=0.0932  val_acc=0.9744  (14.6s)
+[ms_nose_rot_caug_styleaug_s46] epoch 15/20  train_loss=0.0831  val_acc=0.9501  (14.6s)
+[ms_nose_rot_caug_styleaug_s46] epoch 16/20  train_loss=0.0785  val_acc=0.9915  (14.6s)
+[ms_nose_rot_caug_styleaug_s46] epoch 17/20  train_loss=0.0657  val_acc=0.9915  (14.5s)
+[ms_nose_rot_caug_styleaug_s46] epoch 18/20  train_loss=0.0826  val_acc=0.9872  (14.8s)
+[ms_nose_rot_caug_styleaug_s46] epoch 19/20  train_loss=0.0744  val_acc=0.9858  (14.4s)
+[ms_nose_rot_caug_styleaug_s46] epoch 20/20  train_loss=0.0758  val_acc=0.9886  (14.8s)
+[ms_nose_rot_caug_styleaug_s46] done. best val_acc=0.9915 @ epoch 16  params=646953  -> /home/emily/Wafer_Defect_Project/project/phase3/models/ms_nose_rot_caug_styleaug_s46_best.pth
+[seed] 42: valid_sel=0.9805 test clean=0.99 x0.7=0.99 x0.5=0.9843
+[seed] 43: valid_sel=0.9905 test clean=0.9872 x0.7=0.9915 x0.5=0.9886
+[seed] 44: valid_sel=0.9853 test clean=0.9929 x0.7=0.9886 x0.5=0.9744
+[seed] 45: valid_sel=0.9796 test clean=0.9886 x0.7=0.9872 x0.5=0.9758
+[seed] 46: valid_sel=0.991 test clean=0.9886 x0.7=0.9886 x0.5=0.9858
+
+=== SUMMARY === {
+  "styleaug_valid_selection": {
+    "mean": 0.9854,
+    "std": 0.0054,
+    "per_seed": {
+      "42": 0.9805,
+      "43": 0.9905,
+      "44": 0.9853,
+      "45": 0.9796,
+      "46": 0.991
+    }
+  },
+  "styleaug_test_mean": {
+    "clean": 0.9895,
+    "contrast_x0.7": 0.9892,
+    "contrast_x0.5": 0.9818
+  },
+  "a6_reference_ms_nose_rot_caug": {
+    "n_seeds": 5,
+    "score_mean": 0.99,
+    "score_std": 0.0026,
+    "clean_mean": 0.9909,
+    "contrast_x0.7_mean": 0.9906,
+    "contrast_x0.5_mean": 0.9886
+  }
+}
+saved /home/emily/Wafer_Defect_Project/project/phase3/results/styleaug_seeds.csv and /home/emily/Wafer_Defect_Project/project/phase3/results/styleaug_seeds.json

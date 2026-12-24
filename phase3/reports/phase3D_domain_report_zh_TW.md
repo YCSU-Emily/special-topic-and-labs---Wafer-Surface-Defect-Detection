@@ -70,11 +70,13 @@ baseline/hybrid/E7 以 **cited** 方式并入（同协议，不重複量測）�
 1. **Contrast 韌性全面確認**：三個 Phase 3 模型在 contrast×0.7 ≥ 0.9858、
    ×0.5 ≥ 0.9772——對比 E7 0.5228 / hybrid 0.3860 / baseline 0.2251。
    A 週期的 contrast-aug 修復在完整 shift suite 下成立。
-2. **Style augmentation 正向（單 seed）**：styleaug 在**所有彙總軸**
-   優於基礎模型（clean +0.0042、worst-domain +0.0071、mean +0.0051）。
-   ⚠️ **單 seed 差异属噪声等级**（A 週期標準：±4 張影像 = noise）——
-   **已启动 s43–46 multi-seed 驗證**（rule-6 协议，結果將補為附錄）；
-   在驗證完成前**不**据此改变 A 週期的模型选择。
+2. **Style augmentation 初始正向但驗證後不成立**：styleaug 單 seed 在
+   所有彙總軸優於基礎模型——但 **s43–46 5-seed 驗證（rule-6 协议）顯示
+   未達提升標準**：valid selection score 0.9854±0.0054 **低於**基礎模型
+   0.9900±0.0026，test 三條件亦全面稍差（見 §8 附錄）。單 seed 領先
+   屬噪声。**不 promoted；A 週期選擇維持不變**。此為誠實負面結果
+   （規則 8/10）：單圖、未配對、未掃超參的 Fourier style jitter 在此
+   任務上無可驗證增益。
 3. **blur_s2.0 是所有 Phase 3 模型的共同 hardest shift**（0.944–0.977；
    e7_caug 在 blur_s2.0 的 worst-class recall 跌至 0.6923）。contrast/
    style aug 不覆盖強 blur——列為未来方向（blur aug 或 deblur 前處理），
@@ -125,11 +127,41 @@ phase3/
 ├── src/    style_aug.py, train_style_aug.py, eval_proxy_shift_suite.py,
 │           train_seeds_styleaug.py, make_plots_d.py（trainer_p3.py 加
 │           style_jitter 可选参数，additive）
-├── models/ ms_nose_rot_caug_styleaug_best.pth（+ s43-46 訓練中）
-├── results/ proxy_shift_suite.{csv,json,log}, styleaug_seeds.{csv,json}
-│           （待），train_style_aug.log, train_seeds_styleaug.log（待）,
+├── models/ ms_nose_rot_caug_styleaug_best.pth + _s43–s46_best.pth
+├── results/ proxy_shift_suite.{csv,json,log}, styleaug_seeds.{csv,json},
+│           train_style_aug.log, train_seeds_styleaug.log,
 │           configs/ms_nose_rot_caug_styleaug_config.json,
-│           ms_nose_rot_caug_styleaug_history.csv
+│           ms_nose_rot_caug_styleaug_history.csv（+ s43–46 histories）
 ├── plots/  p3d_proxy_shift_lines.png, p3d_worst_domain_summary.png
 └── reports/ domain_dataset_search_zh_TW.md, phase3D_domain_report_zh_TW.md（本檔）
 ```
+
+## 8. 附錄：Style-Aug Seed 驗證（5 seeds，rule-6 协议）
+
+**协议**（與 A6 相同，pre-declared）：selection score = VALID mean over
+{clean, contrast×0.7, contrast×0.5}；test 僅於選擇後報告。訓練 recipe
+與 D1 完全相同（仅 seed 不同）。
+
+| seed | valid selection | test clean | test ×0.7 | test ×0.5 |
+|---|---|---|---|---|
+| 42 | 0.9805 | 0.9900 | 0.9900 | 0.9843 |
+| 43 | 0.9905 | 0.9872 | 0.9915 | 0.9886 |
+| 44 | 0.9853 | 0.9929 | 0.9886 | 0.9744 |
+| 45 | 0.9796 | 0.9886 | 0.9872 | 0.9758 |
+| 46 | 0.9910 | 0.9886 | 0.9886 | 0.9858 |
+| **mean±std** | **0.9854±0.0054** | 0.9895 | 0.9892 | 0.9818 |
+
+**對照（A6，ms_nose_rot_caug 5 seeds）**：valid selection **0.9900±0.0026**、
+clean 0.9909、×0.7 0.9906、×0.5 0.9886。
+
+**結論**：styleaug 在 valid selection（−0.0046，std 為基礎模型 2.1 倍）
+與全部三個 test 條件（−0.0014 / −0.0014 / −0.0068）均**稍差或持平**；
+D2 單 seed 的 worst-domain 領先（0.9772）為 s42 特有，未在多 seed 下
+重現。**不 promoted**。可能原因（假設，未驗證）：單圖振幅 jitter 的
+風格扰動範圍小於 contrast jitter（既有），邊際資訊重叠；配對式
+FixStyle 或更大頻帶/強度掃描仍未嘗試——列為未来工作，不在本週期
+聲稱任何 DG 增益。
+
+**附帶觀察（协议正常運作例）**：s44 valid 0.9853 但 test clean 0.9929
+（全 seed 最高）——若用 test 選擇會挑中 s44；rule-6 下依 valid 選擇
+不會。這正是禁止 test-based selection 的具體意義。
