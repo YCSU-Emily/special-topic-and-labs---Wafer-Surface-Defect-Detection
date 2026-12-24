@@ -1,0 +1,25 @@
+[p2sel] env: torch=2.14.1+cu130 cuda=13.0 gpu=NVIDIA GeForce RTX 5090 seed=42
+[p2sel] [Center] done in 0.2 min | det=True (d=0.0e+00) | maha sel: cls=0.996 gap=0.796 penult=0.996 concat=0.997
+[p2sel] [Donut] done in 0.2 min | det=True (d=0.0e+00) | maha sel: cls=0.996 gap=0.735 penult=0.996 concat=0.996
+[p2sel] [Edge-Loc] done in 0.1 min | det=True (d=0.0e+00) | maha sel: cls=0.997 gap=0.769 penult=0.997 concat=0.997
+[p2sel] [Edge-Ring] done in 0.2 min | det=True (d=0.0e+00) | maha sel: cls=0.996 gap=0.729 penult=0.996 concat=0.996
+[p2sel] [Local] done in 0.1 min | det=True (d=0.0e+00) | maha sel: cls=0.996 gap=0.771 penult=0.996 concat=0.996
+[p2sel] [Near-Full] done in 0.1 min | det=True (d=0.0e+00) | maha sel: cls=0.996 gap=0.822 penult=0.997 concat=0.996
+[p2sel] [Normal] done in 0.2 min | det=True (d=0.0e+00) | maha sel: cls=0.994 gap=0.733 penult=0.994 concat=0.994
+[p2sel] [Random] done in 0.2 min | det=True (d=0.0e+00) | maha sel: cls=0.994 gap=0.836 penult=0.992 concat=0.995
+[p2sel] [Scratch] done in 0.2 min | det=True (d=0.0e+00) | maha sel: cls=0.996 gap=0.769 penult=0.996 concat=0.996
+[p2sel] total 1.4 min | saved /home/emily/Wafer_Defect_Project/project/phase4/results/p2_selection.json
+[p2sel] SELECTION (pseudo-OOD valid AUROC, mean of 72):
+[p2sel]   cls_maha         0.9957±0.0053 worst_fold=0.9939
+[p2sel]   cls_knn          0.9787±0.1082 worst_fold=0.8834
+[p2sel]   cls_cosine       0.9961±0.0060 worst_fold=0.9897
+[p2sel]   gap_maha         0.7733±0.1766 worst_fold=0.7288
+[p2sel]   gap_knn          0.7840±0.1466 worst_fold=0.7375
+[p2sel]   gap_cosine       0.8021±0.1629 worst_fold=0.7084
+[p2sel]   penult_maha      0.9957±0.0061 worst_fold=0.9924
+[p2sel]   penult_knn       0.9846±0.0912 worst_fold=0.9020
+[p2sel]   penult_cosine    0.9959±0.0061 worst_fold=0.9896
+[p2sel]   concat_maha      0.9959±0.0051 worst_fold=0.9939
+[p2sel]   concat_knn       0.9785±0.1082 worst_fold=0.8835
+[p2sel]   concat_cosine    0.9959±0.0062 worst_fold=0.9895
+[p2sel] maha rank: ['concat', 'cls', 'penult', 'gap'] -> candidates ['concat', 'cls', 'penult']
