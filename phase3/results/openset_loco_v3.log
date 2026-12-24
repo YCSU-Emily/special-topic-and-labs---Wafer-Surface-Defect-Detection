@@ -1,0 +1,303 @@
+
+===== LOCO v3 fold: hold out Center =====
+  [Center] epoch  1/20 val_acc=0.8910
+  [Center] epoch  2/20 val_acc=0.8013
+  [Center] epoch  3/20 val_acc=0.9167
+  [Center] epoch  4/20 val_acc=0.8734
+  [Center] epoch  5/20 val_acc=0.9519
+  [Center] epoch  6/20 val_acc=0.9696
+  [Center] epoch  7/20 val_acc=0.9696
+  [Center] epoch  8/20 val_acc=0.9728
+  [Center] epoch  9/20 val_acc=0.9728
+  [Center] epoch 10/20 val_acc=0.9391
+  [Center] epoch 11/20 val_acc=0.9904
+  [Center] epoch 12/20 val_acc=0.9728
+  [Center] epoch 13/20 val_acc=0.9487
+  [Center] epoch 14/20 val_acc=0.9583
+  [Center] epoch 15/20 val_acc=0.9712
+  [Center] epoch 16/20 val_acc=0.9712
+  [Center] epoch 17/20 val_acc=0.9888
+  [Center] epoch 18/20 val_acc=0.9615
+  [Center] epoch 19/20 val_acc=0.9696
+  [Center] epoch 20/20 val_acc=0.9824
+  [Center] maxprob    AUROC=0.215 FPR95=0.931 TPR@FPR5=0.000
+  [Center] entropy    AUROC=0.223 FPR95=0.947 TPR@FPR5=0.000
+  [Center] energy     AUROC=0.047 FPR95=1.000 TPR@FPR5=0.000
+  [Center] maha       AUROC=0.912 FPR95=0.268 TPR@FPR5=0.577
+  [Center] knn        AUROC=0.835 FPR95=0.502 TPR@FPR5=0.333
+  [Center] logit_norm AUROC=0.886 FPR95=0.197 TPR@FPR5=0.013
+  [Center] feat_norm  AUROC=0.777 FPR95=0.269 TPR@FPR5=0.000
+
+===== LOCO v3 fold: hold out Donut =====
+  [Donut] epoch  1/20 val_acc=0.8686
+  [Donut] epoch  2/20 val_acc=0.9151
+  [Donut] epoch  3/20 val_acc=0.9503
+  [Donut] epoch  4/20 val_acc=0.9103
+  [Donut] epoch  5/20 val_acc=0.8830
+  [Donut] epoch  6/20 val_acc=0.9792
+  [Donut] epoch  7/20 val_acc=0.9744
+  [Donut] epoch  8/20 val_acc=0.9744
+  [Donut] epoch  9/20 val_acc=0.9199
+  [Donut] epoch 10/20 val_acc=0.9824
+  [Donut] epoch 11/20 val_acc=0.9744
+  [Donut] epoch 12/20 val_acc=0.9119
+  [Donut] epoch 13/20 val_acc=0.9808
+  [Donut] epoch 14/20 val_acc=0.9728
+  [Donut] epoch 15/20 val_acc=0.9551
+  [Donut] epoch 16/20 val_acc=0.9728
+  [Donut] epoch 17/20 val_acc=0.9808
+  [Donut] epoch 18/20 val_acc=0.9776
+  [Donut] epoch 19/20 val_acc=0.9808
+  [Donut] epoch 20/20 val_acc=0.9904
+  [Donut] maxprob    AUROC=0.374 FPR95=0.960 TPR@FPR5=0.154
+  [Donut] entropy    AUROC=0.381 FPR95=0.963 TPR@FPR5=0.167
+  [Donut] energy     AUROC=0.271 FPR95=0.987 TPR@FPR5=0.000
+  [Donut] maha       AUROC=0.967 FPR95=0.152 TPR@FPR5=0.833
+  [Donut] knn        AUROC=0.957 FPR95=0.229 TPR@FPR5=0.833
+  [Donut] logit_norm AUROC=0.735 FPR95=0.438 TPR@FPR5=0.000
+  [Donut] feat_norm  AUROC=0.740 FPR95=0.362 TPR@FPR5=0.064
+
+===== LOCO v3 fold: hold out Edge-Loc =====
+  [Edge-Loc] epoch  1/20 val_acc=0.9375
+  [Edge-Loc] epoch  2/20 val_acc=0.9247
+  [Edge-Loc] epoch  3/20 val_acc=0.9712
+  [Edge-Loc] epoch  4/20 val_acc=0.9103
+  [Edge-Loc] epoch  5/20 val_acc=0.9792
+  [Edge-Loc] epoch  6/20 val_acc=0.9824
+  [Edge-Loc] epoch  7/20 val_acc=0.9696
+  [Edge-Loc] epoch  8/20 val_acc=0.9840
+  [Edge-Loc] epoch  9/20 val_acc=0.9663
+  [Edge-Loc] epoch 10/20 val_acc=0.9744
+  [Edge-Loc] epoch 11/20 val_acc=0.9968
+  [Edge-Loc] epoch 12/20 val_acc=0.9888
+  [Edge-Loc] epoch 13/20 val_acc=0.9904
+  [Edge-Loc] epoch 14/20 val_acc=0.9038
+  [Edge-Loc] epoch 15/20 val_acc=0.9679
+  [Edge-Loc] epoch 16/20 val_acc=0.9952
+  [Edge-Loc] epoch 17/20 val_acc=0.9776
+  [Edge-Loc] epoch 18/20 val_acc=0.9599
+  [Edge-Loc] epoch 19/20 val_acc=0.9904
+  [Edge-Loc] epoch 20/20 val_acc=0.9792
+  [Edge-Loc] maxprob    AUROC=0.504 FPR95=0.790 TPR@FPR5=0.000
+  [Edge-Loc] entropy    AUROC=0.536 FPR95=0.760 TPR@FPR5=0.013
+  [Edge-Loc] energy     AUROC=0.384 FPR95=0.997 TPR@FPR5=0.000
+  [Edge-Loc] maha       AUROC=0.808 FPR95=0.590 TPR@FPR5=0.372
+  [Edge-Loc] knn        AUROC=0.747 FPR95=0.755 TPR@FPR5=0.269
+  [Edge-Loc] logit_norm AUROC=0.775 FPR95=0.391 TPR@FPR5=0.038
+  [Edge-Loc] feat_norm  AUROC=0.753 FPR95=0.377 TPR@FPR5=0.000
+
+===== LOCO v3 fold: hold out Edge-Ring =====
+  [Edge-Ring] epoch  1/20 val_acc=0.9279
+  [Edge-Ring] epoch  2/20 val_acc=0.9760
+  [Edge-Ring] epoch  3/20 val_acc=0.8910
+  [Edge-Ring] epoch  4/20 val_acc=0.9744
+  [Edge-Ring] epoch  5/20 val_acc=0.8702
+  [Edge-Ring] epoch  6/20 val_acc=0.9423
+  [Edge-Ring] epoch  7/20 val_acc=0.9535
+  [Edge-Ring] epoch  8/20 val_acc=0.9728
+  [Edge-Ring] epoch  9/20 val_acc=0.9792
+  [Edge-Ring] epoch 10/20 val_acc=0.9647
+  [Edge-Ring] epoch 11/20 val_acc=0.9663
+  [Edge-Ring] epoch 12/20 val_acc=0.9728
+  [Edge-Ring] epoch 13/20 val_acc=0.9631
+  [Edge-Ring] epoch 14/20 val_acc=0.9776
+  [Edge-Ring] epoch 15/20 val_acc=0.9760
+  [Edge-Ring] epoch 16/20 val_acc=0.9728
+  [Edge-Ring] epoch 17/20 val_acc=0.9119
+  [Edge-Ring] epoch 18/20 val_acc=0.9920
+  [Edge-Ring] epoch 19/20 val_acc=0.9872
+  [Edge-Ring] epoch 20/20 val_acc=0.9920
+  [Edge-Ring] maxprob    AUROC=0.354 FPR95=0.949 TPR@FPR5=0.013
+  [Edge-Ring] entropy    AUROC=0.415 FPR95=0.944 TPR@FPR5=0.013
+  [Edge-Ring] energy     AUROC=0.667 FPR95=0.877 TPR@FPR5=0.308
+  [Edge-Ring] maha       AUROC=0.734 FPR95=0.571 TPR@FPR5=0.026
+  [Edge-Ring] knn        AUROC=0.778 FPR95=0.415 TPR@FPR5=0.077
+  [Edge-Ring] logit_norm AUROC=0.217 FPR95=0.968 TPR@FPR5=0.000
+  [Edge-Ring] feat_norm  AUROC=0.585 FPR95=0.652 TPR@FPR5=0.000
+
+===== LOCO v3 fold: hold out Local =====
+  [Local] epoch  1/20 val_acc=0.8958
+  [Local] epoch  2/20 val_acc=0.8942
+  [Local] epoch  3/20 val_acc=0.9231
+  [Local] epoch  4/20 val_acc=0.9263
+  [Local] epoch  5/20 val_acc=0.9760
+  [Local] epoch  6/20 val_acc=0.9615
+  [Local] epoch  7/20 val_acc=0.8942
+  [Local] epoch  8/20 val_acc=0.8846
+  [Local] epoch  9/20 val_acc=0.9631
+  [Local] epoch 10/20 val_acc=0.9760
+  [Local] epoch 11/20 val_acc=0.9744
+  [Local] epoch 12/20 val_acc=0.9808
+  [Local] epoch 13/20 val_acc=0.9583
+  [Local] epoch 14/20 val_acc=0.9920
+  [Local] epoch 15/20 val_acc=0.9647
+  [Local] epoch 16/20 val_acc=0.9728
+  [Local] epoch 17/20 val_acc=0.9808
+  [Local] epoch 18/20 val_acc=0.9856
+  [Local] epoch 19/20 val_acc=0.9776
+  [Local] epoch 20/20 val_acc=0.9888
+  [Local] maxprob    AUROC=0.721 FPR95=0.854 TPR@FPR5=0.244
+  [Local] entropy    AUROC=0.705 FPR95=0.870 TPR@FPR5=0.051
+  [Local] energy     AUROC=0.827 FPR95=0.412 TPR@FPR5=0.282
+  [Local] maha       AUROC=0.986 FPR95=0.034 TPR@FPR5=0.936
+  [Local] knn        AUROC=0.974 FPR95=0.088 TPR@FPR5=0.795
+  [Local] logit_norm AUROC=0.474 FPR95=0.942 TPR@FPR5=0.000
+  [Local] feat_norm  AUROC=0.249 FPR95=0.944 TPR@FPR5=0.000
+
+===== LOCO v3 fold: hold out Near-Full =====
+  [Near-Full] epoch  1/20 val_acc=0.8221
+  [Near-Full] epoch  2/20 val_acc=0.8478
+  [Near-Full] epoch  3/20 val_acc=0.9455
+  [Near-Full] epoch  4/20 val_acc=0.9311
+  [Near-Full] epoch  5/20 val_acc=0.9631
+  [Near-Full] epoch  6/20 val_acc=0.9407
+  [Near-Full] epoch  7/20 val_acc=0.7804
+  [Near-Full] epoch  8/20 val_acc=0.9679
+  [Near-Full] epoch  9/20 val_acc=0.9663
+  [Near-Full] epoch 10/20 val_acc=0.9599
+  [Near-Full] epoch 11/20 val_acc=0.9583
+  [Near-Full] epoch 12/20 val_acc=0.9679
+  [Near-Full] epoch 13/20 val_acc=0.9359
+  [Near-Full] epoch 14/20 val_acc=0.9471
+  [Near-Full] epoch 15/20 val_acc=0.9728
+  [Near-Full] epoch 16/20 val_acc=0.9728
+  [Near-Full] epoch 17/20 val_acc=0.9679
+  [Near-Full] epoch 18/20 val_acc=0.9519
+  [Near-Full] epoch 19/20 val_acc=0.9856
+  [Near-Full] epoch 20/20 val_acc=0.9712
+  [Near-Full] maxprob    AUROC=0.194 FPR95=0.928 TPR@FPR5=0.000
+  [Near-Full] entropy    AUROC=0.182 FPR95=0.929 TPR@FPR5=0.000
+  [Near-Full] energy     AUROC=0.559 FPR95=0.585 TPR@FPR5=0.000
+  [Near-Full] maha       AUROC=0.947 FPR95=0.155 TPR@FPR5=0.641
+  [Near-Full] knn        AUROC=0.914 FPR95=0.296 TPR@FPR5=0.513
+  [Near-Full] logit_norm AUROC=0.115 FPR95=0.968 TPR@FPR5=0.000
+  [Near-Full] feat_norm  AUROC=0.746 FPR95=0.476 TPR@FPR5=0.000
+
+===== LOCO v3 fold: hold out Normal =====
+  [Normal] epoch  1/20 val_acc=0.8349
+  [Normal] epoch  2/20 val_acc=0.8269
+  [Normal] epoch  3/20 val_acc=0.9647
+  [Normal] epoch  4/20 val_acc=0.7564
+  [Normal] epoch  5/20 val_acc=0.9631
+  [Normal] epoch  6/20 val_acc=0.9728
+  [Normal] epoch  7/20 val_acc=0.9840
+  [Normal] epoch  8/20 val_acc=0.9744
+  [Normal] epoch  9/20 val_acc=0.9856
+  [Normal] epoch 10/20 val_acc=0.9728
+  [Normal] epoch 11/20 val_acc=0.9471
+  [Normal] epoch 12/20 val_acc=0.9888
+  [Normal] epoch 13/20 val_acc=0.9872
+  [Normal] epoch 14/20 val_acc=0.9744
+  [Normal] epoch 15/20 val_acc=0.9808
+  [Normal] epoch 16/20 val_acc=0.9712
+  [Normal] epoch 17/20 val_acc=0.9728
+  [Normal] epoch 18/20 val_acc=0.9808
+  [Normal] epoch 19/20 val_acc=0.9904
+  [Normal] epoch 20/20 val_acc=0.9872
+  [Normal] maxprob    AUROC=0.984 FPR95=0.026 TPR@FPR5=1.000
+  [Normal] entropy    AUROC=0.991 FPR95=0.014 TPR@FPR5=1.000
+  [Normal] energy     AUROC=0.773 FPR95=0.303 TPR@FPR5=0.141
+  [Normal] maha       AUROC=0.636 FPR95=0.476 TPR@FPR5=0.128
+  [Normal] knn        AUROC=0.251 FPR95=0.989 TPR@FPR5=0.128
+  [Normal] logit_norm AUROC=0.211 FPR95=1.000 TPR@FPR5=0.000
+  [Normal] feat_norm  AUROC=0.113 FPR95=1.000 TPR@FPR5=0.000
+
+===== LOCO v3 fold: hold out Random =====
+  [Random] epoch  1/20 val_acc=0.8413
+  [Random] epoch  2/20 val_acc=0.9343
+  [Random] epoch  3/20 val_acc=0.9760
+  [Random] epoch  4/20 val_acc=0.9840
+  [Random] epoch  5/20 val_acc=0.9808
+  [Random] epoch  6/20 val_acc=0.9151
+  [Random] epoch  7/20 val_acc=0.9840
+  [Random] epoch  8/20 val_acc=0.8558
+  [Random] epoch  9/20 val_acc=0.9583
+  [Random] epoch 10/20 val_acc=0.9856
+  [Random] epoch 11/20 val_acc=0.9856
+  [Random] epoch 12/20 val_acc=0.9904
+  [Random] epoch 13/20 val_acc=0.9856
+  [Random] epoch 14/20 val_acc=0.9824
+  [Random] epoch 15/20 val_acc=0.9904
+  [Random] epoch 16/20 val_acc=0.9824
+  [Random] epoch 17/20 val_acc=0.9840
+  [Random] epoch 18/20 val_acc=0.9551
+  [Random] epoch 19/20 val_acc=0.9792
+  [Random] epoch 20/20 val_acc=0.9679
+  [Random] maxprob    AUROC=0.771 FPR95=0.764 TPR@FPR5=0.359
+  [Random] entropy    AUROC=0.809 FPR95=0.744 TPR@FPR5=0.526
+  [Random] energy     AUROC=0.911 FPR95=0.784 TPR@FPR5=0.833
+  [Random] maha       AUROC=0.942 FPR95=0.883 TPR@FPR5=0.923
+  [Random] knn        AUROC=0.933 FPR95=0.886 TPR@FPR5=0.910
+  [Random] logit_norm AUROC=0.095 FPR95=1.000 TPR@FPR5=0.000
+  [Random] feat_norm  AUROC=0.381 FPR95=0.861 TPR@FPR5=0.000
+
+===== LOCO v3 fold: hold out Scratch =====
+  [Scratch] epoch  1/20 val_acc=0.9054
+  [Scratch] epoch  2/20 val_acc=0.9087
+  [Scratch] epoch  3/20 val_acc=0.9663
+  [Scratch] epoch  4/20 val_acc=0.8590
+  [Scratch] epoch  5/20 val_acc=0.9679
+  [Scratch] epoch  6/20 val_acc=0.9343
+  [Scratch] epoch  7/20 val_acc=0.9696
+  [Scratch] epoch  8/20 val_acc=0.9888
+  [Scratch] epoch  9/20 val_acc=0.9888
+  [Scratch] epoch 10/20 val_acc=0.9583
+  [Scratch] epoch 11/20 val_acc=0.8413
+  [Scratch] epoch 12/20 val_acc=0.9679
+  [Scratch] epoch 13/20 val_acc=0.9904
+  [Scratch] epoch 14/20 val_acc=0.9631
+  [Scratch] epoch 15/20 val_acc=0.9744
+  [Scratch] epoch 16/20 val_acc=0.9888
+  [Scratch] epoch 17/20 val_acc=0.9631
+  [Scratch] epoch 18/20 val_acc=0.9840
+  [Scratch] epoch 19/20 val_acc=0.9776
+  [Scratch] epoch 20/20 val_acc=0.9824
+  [Scratch] maxprob    AUROC=0.944 FPR95=0.274 TPR@FPR5=0.744
+  [Scratch] entropy    AUROC=0.943 FPR95=0.367 TPR@FPR5=0.795
+  [Scratch] energy     AUROC=0.935 FPR95=0.260 TPR@FPR5=0.744
+  [Scratch] maha       AUROC=0.985 FPR95=0.077 TPR@FPR5=0.923
+  [Scratch] knn        AUROC=0.979 FPR95=0.151 TPR@FPR5=0.910
+  [Scratch] logit_norm AUROC=0.549 FPR95=0.734 TPR@FPR5=0.000
+  [Scratch] feat_norm  AUROC=0.119 FPR95=0.950 TPR@FPR5=0.000
+
+=== LOCO v3 means ===
+{
+  "mean_auroc": {
+    "maxprob": 0.5623,
+    "entropy": 0.5761,
+    "energy": 0.5971,
+    "maha": 0.8798,
+    "knn": 0.8185,
+    "logit_norm": 0.4508,
+    "feat_norm": 0.4959
+  },
+  "mean_fpr95": {
+    "maxprob": 0.7195,
+    "entropy": 0.7265,
+    "energy": 0.6893,
+    "maha": 0.3561,
+    "knn": 0.479,
+    "logit_norm": 0.7375,
+    "feat_norm": 0.6546
+  },
+  "mean_tpr_at_fpr5": {
+    "maxprob": 0.2792,
+    "entropy": 0.2849,
+    "energy": 0.2564,
+    "maha": 0.5954,
+    "knn": 0.5299,
+    "logit_norm": 0.0057,
+    "feat_norm": 0.0071
+  },
+  "mean_known_class_accuracy": 0.9858,
+  "mean_ece_known": {
+    "t1": 0.4376,
+    "tstar": 0.4918
+  },
+  "sanity_vs_phase2_v2": {
+    "checked": true,
+    "n_mismatch": 0,
+    "mismatches": []
+  }
+}
+saved /home/emily/Wafer_Defect_Project/project/phase3/results/openset_loco_v3.csv and /home/emily/Wafer_Defect_Project/project/phase3/results/openset_loco_v3.json

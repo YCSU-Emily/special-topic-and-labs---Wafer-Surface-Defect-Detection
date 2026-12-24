@@ -235,5 +235,6 @@ phase3/
 │           seed_stats_e7caug.{csv,json}, multi_seed_valid_selection.{csv,json},
 │           rot135_seeds_ms_nose_rot_caug.json, *_history.csv, configs/,
 │           train_contrast_aug.log, train_seeds_p3.log, train_seeds_e7caug.log
+├── plots/  p3a_contrast_condition_bars.png, p3a_seed_distribution.png
 └── reports/ phase3_research_plan_zh_TW.md, phase3A_contrast_report_zh_TW.md（本檔）
 ```

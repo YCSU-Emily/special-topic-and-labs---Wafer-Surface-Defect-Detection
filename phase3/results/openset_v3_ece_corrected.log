@@ -1,0 +1,18 @@
+[ece] Center     T*=0.281 ECE@T1=0.1188 ECE@T*=0.0110 conf=0.8636 acc=0.9824 en_AUROC=0.0467 npz_match=True
+[ece] Donut      T*=0.416 ECE@T1=0.0743 ECE@T*=0.0099 conf=0.9124 acc=0.9840 en_AUROC=0.2712 npz_match=True
+[ece] Edge-Loc   T*=0.272 ECE@T1=0.0693 ECE@T*=0.0171 conf=0.9098 acc=0.9792 en_AUROC=0.3839 npz_match=True
+[ece] Edge-Ring  T*=0.408 ECE@T1=0.0816 ECE@T*=0.0111 conf=0.9075 acc=0.9840 en_AUROC=0.6666 npz_match=True
+[ece] Local      T*=0.388 ECE@T1=0.0858 ECE@T*=0.0104 conf=0.9068 acc=0.9856 en_AUROC=0.8267 npz_match=True
+[ece] Near-Full  T*=0.521 ECE@T1=0.0788 ECE@T*=0.0177 conf=0.9110 acc=0.9888 en_AUROC=0.5590 npz_match=True
+[ece] Normal     T*=0.495 ECE@T1=0.0661 ECE@T*=0.0060 conf=0.9270 acc=0.9904 en_AUROC=0.7733 npz_match=True
+[ece] Random     T*=0.442 ECE@T1=0.0783 ECE@T*=0.0087 conf=0.9179 acc=0.9952 en_AUROC=0.9114 npz_match=True
+[ece] Scratch    T*=0.410 ECE@T1=0.1036 ECE@T*=0.0047 conf=0.8788 acc=0.9824 en_AUROC=0.9349 npz_match=True
+
+=== SUMMARY === {
+  "note": "ECE corrected (8-class label remap). First-run ECE values in openset_loco_v3.json are INVALID (bug); all other v3 metrics unaffected.",
+  "mean_ece_known_t1": 0.0841,
+  "mean_ece_known_tstar": 0.0107,
+  "mean_conf_known": 0.9039,
+  "n_npz_reproduced": 9
+}
+saved /home/emily/Wafer_Defect_Project/project/phase3/results/openset_v3_ece_corrected.json and /home/emily/Wafer_Defect_Project/project/phase3/results/openset_v3_ece_corrected.csv

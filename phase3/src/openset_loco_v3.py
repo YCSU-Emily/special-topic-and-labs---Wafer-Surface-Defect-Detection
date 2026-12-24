@@ -242,10 +242,16 @@ def main():
                           for i in test_y])
         known_acc = float((pred8[known_mask] == true8[known_mask]).mean())
 
+        # ECE on KNOWN test samples — labels MUST be remapped to the
+        # 8-class space first (test_y holds 9-class indices; comparing
+        # them against 8-class predictions inflates ECE — caught in v3
+        # first run, corrected values in openset_v3_ece_corrected.json).
+        true8_known = np.array([keep.index(CLASSES[i])
+                                for i in test_y[known_mask]])
         ece_t1 = ece(F.softmax(test_logits, 1)[known_mask].cpu(),
-                    torch.from_numpy(test_y[known_mask]))
+                    torch.from_numpy(true8_known))
         ece_tS = ece(probs_T[known_mask].cpu(),
-                     torch.from_numpy(test_y[known_mask]))
+                     torch.from_numpy(true8_known))
 
         # ---- per-score metrics ----
         from sklearn.metrics import average_precision_score
