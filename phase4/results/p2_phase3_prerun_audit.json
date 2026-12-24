@@ -1,0 +1,303 @@
+{
+  "verdict": "PASS",
+  "n_pass": 59,
+  "n_fail": 0,
+  "checks": [
+    {
+      "name": "V1 CEIL_TPR == 0.999",
+      "ok": true,
+      "detail": "0.999"
+    },
+    {
+      "name": "V2 D_EPS == 1e-8",
+      "ok": true,
+      "detail": "1e-08"
+    },
+    {
+      "name": "V3 Q_VALID == 0.95",
+      "ok": true,
+      "detail": "0.95"
+    },
+    {
+      "name": "V4 C1_GATE == 0.50",
+      "ok": true,
+      "detail": "0.5"
+    },
+    {
+      "name": "V5 N_HARD == 4",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "V6 anchor == cls|shared|0.0",
+      "ok": true,
+      "detail": "cls|shared|0.0"
+    },
+    {
+      "name": "V7 whitelist has no test keys",
+      "ok": true,
+      "detail": "10 keys"
+    },
+    {
+      "name": "V8 whitelist exactly as specified",
+      "ok": true,
+      "detail": "diff=set()"
+    },
+    {
+      "name": "V9 grid == 45 configs",
+      "ok": true,
+      "detail": "45"
+    },
+    {
+      "name": "U1 quantile convention (arange(100), q95 == 94.05)",
+      "ok": true,
+      "detail": "94.05"
+    },
+    {
+      "name": "U1b Phase-1/2 use np.quantile(..., 0.95)",
+      "ok": true,
+      "detail": "convention match"
+    },
+    {
+      "name": "U2 TPR strict > (boundary excluded)",
+      "ok": true,
+      "detail": "0.5"
+    },
+    {
+      "name": "U2b TPR all-above == 1.0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "U2c TPR all-below == 0.0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "U3 d' symmetric-var case",
+      "ok": true,
+      "detail": "3.674234614 vs 3.674234614"
+    },
+    {
+      "name": "U3b d' asymmetric-var case (pooled=2, d'=1)",
+      "ok": true,
+      "detail": "1.0"
+    },
+    {
+      "name": "U3c d' zero-variance -> 0.0 + affected record",
+      "ok": true,
+      "detail": "val=0.0 rec={'pooled_std': 0.0, 'mu_U': 2.0, 'mu_K': 0.0}"
+    },
+    {
+      "name": "U3d d' identical-constant -> 0.0 + record",
+      "ok": true,
+      "detail": "pooled=0.0"
+    },
+    {
+      "name": "U4 hardest-four selection (ascending, no tie)",
+      "ok": true,
+      "detail": "[3, 1, 6, 0] boundary=0.99 tie=False"
+    },
+    {
+      "name": "U4b hardest-four tie at boundary -> smaller index wins, tie=True",
+      "ok": true,
+      "detail": "[0, 1, 2, 3] boundary=0.8 tie=True"
+    },
+    {
+      "name": "U5 agg_C: W=per-fold min, S=mean_f W",
+      "ok": true,
+      "detail": "S=0.933333"
+    },
+    {
+      "name": "U6 anomaly cell real class == Donut(idx1)",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "U6a agg_S(all) == 71/72",
+      "ok": true,
+      "detail": "0.9861111111111112"
+    },
+    {
+      "name": "U6b A C4a == 0.111111 (descriptive)",
+      "ok": true,
+      "detail": "0.111111"
+    },
+    {
+      "name": "U6c A C4b max == 1/72 (drop anomalous class)",
+      "ok": true,
+      "detail": "0.013889"
+    },
+    {
+      "name": "U6d C WCR S == 8/9",
+      "ok": true,
+      "detail": "0.8888888888888888"
+    },
+    {
+      "name": "U6e C C4b max == 1/9 (min concentration)",
+      "ok": true,
+      "detail": "0.111111"
+    },
+    {
+      "name": "U6f B S == 8/9",
+      "ok": true,
+      "detail": "0.8888888888888888"
+    },
+    {
+      "name": "U6g B C4b max == 8/9 (drop class 0 -> lone anomalous cell)",
+      "ok": true,
+      "detail": "0.888889"
+    },
+    {
+      "name": "U6h C4a degenerate across A/B/C (same cell set)",
+      "ok": true,
+      "detail": "A=0.111111"
+    },
+    {
+      "name": "U6i D flat matrix -> C4a 0, C4b 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "U6j C1 A == 71/72 FAIL_saturated",
+      "ok": true,
+      "detail": "0.986111"
+    },
+    {
+      "name": "U6k C1 B == 8/9 FAIL_saturated",
+      "ok": true,
+      "detail": "0.888889"
+    },
+    {
+      "name": "U6l C1 C == 8/9 FAIL_saturated",
+      "ok": true,
+      "detail": "0.888889"
+    },
+    {
+      "name": "U6m C1 D auto_pass_no_ceiling",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "U6n A frac(==1.0) == 71/72",
+      "ok": true,
+      "detail": "0.986111"
+    },
+    {
+      "name": "U7 ranking: S primary beats min-fold (winner cls|shared|0.0)",
+      "ok": true,
+      "detail": "cls|shared|0.0"
+    },
+    {
+      "name": "U7b S values as hand-computed",
+      "ok": true,
+      "detail": "0.966667/0.960000"
+    },
+    {
+      "name": "U7c C1 PASS path (0.019753 < 0.5)",
+      "ok": true,
+      "detail": "0.019753"
+    },
+    {
+      "name": "U8 real_class_matrix matches construction",
+      "ok": true,
+      "detail": "9x8"
+    },
+    {
+      "name": "S1 no NpzFile .files enumeration",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "S2 no test data-key string constants outside docstrings",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "S3 exactly 2 np.load sites",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "S4 npz literal-key subscripts all whitelisted",
+      "ok": true,
+      "detail": "npz vars={'z'} bad=[]"
+    },
+    {
+      "name": "S5 no model-loading or Phase-2 load_fold calls (.load restricted to np/json)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "S6 no direct research_models/research_eval import",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "S7 four approved protocols present in code",
+      "ok": true,
+      "detail": "['A_CBT', 'B_HC', 'C_WCR', 'D_MGN']"
+    },
+    {
+      "name": "S7b no BND/E protocol string in code",
+      "ok": true,
+      "detail": "E excluded"
+    },
+    {
+      "name": "S8 spec constants in source",
+      "ok": true,
+      "detail": "literal scan"
+    },
+    {
+      "name": "D1 all 9 folds load through guard",
+      "ok": true,
+      "detail": "9 folds"
+    },
+    {
+      "name": "D2 ACCESS_LOG subset of whitelist",
+      "ok": true,
+      "detail": "10 distinct keys"
+    },
+    {
+      "name": "D3 zero test_* reads logged",
+      "ok": true,
+      "detail": "0 test reads"
+    },
+    {
+      "name": "D4 read count == 90 (10 keys x 9 folds)",
+      "ok": true,
+      "detail": "90"
+    },
+    {
+      "name": "D5 shapes/keep/labels consistent",
+      "ok": true,
+      "detail": "valid=624, train 4000-5300, dims ok"
+    },
+    {
+      "name": "D6 no NaN/Inf in loaded features",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F1 snapshot exists (run --freeze-only first)",
+      "ok": true,
+      "detail": "/home/emily/Wafer_Defect_Project/project/phase4/results/p2_phase3_frozen_hardness.json"
+    },
+    {
+      "name": "F2 artifact sha256 matches snapshot",
+      "ok": true,
+      "detail": "690a289a6bf25aaa"
+    },
+    {
+      "name": "F3 per-fold tables complete (9 x 8 per_c, 4 hard)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F4 re-derivation idempotent",
+      "ok": true,
+      "detail": "hardness stable"
+    }
+  ],
+  "note": "pre-run audit; experiment execution requires user confirmation after this report"
+}

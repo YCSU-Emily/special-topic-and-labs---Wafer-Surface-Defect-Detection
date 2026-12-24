@@ -180,3 +180,21 @@ mean72 與 ceiling-cell（≥0.999）比例的 Pearson **r=+0.599**：平均分�
 3. **C1 gate 阈值 50%** ceiling-cell 比例：是否接受？
 4. **比較準則順序**（C1 gate → C2 std → C3 fold std → C4 balance）：是否接受？
 5. **BND 的 20% boundary 比例**（若 E 核准）：是否接受？
+
+---
+
+## 9. 修訂 v2（2026-12-24 批准，冻结）
+
+**決議**：執行核心 A–D；**E (BND) 本輪不納入，不得自行加入**。hardness anchor 固定為 `cls|shared|0.0`，使用既有 valid-only artifact（`p2_phase2_selection.json`）選出每折最低四類，**執行前凍結名單**（快照 commit 於實驗之前；runner 重新推導並断言一致，不一致即中止）。比較規則維持 C1 → C2 → C3 → C4。核心矩陣 4 × 45 × 9 × 8 = 12,960 cells。
+
+**冻结補充規格**：
+
+1. **Ceiling-cell 定義**：TPR ≥ **0.999**（非 1.0）；另報 TPR = 1.0 比例。C1 量測每個協議**自身的決策單元**：A = 72 cells/config、B = 36 hard cells/config、C = 9 個 W 值/config，各自 ≥0.999 比例對 45 configs 平均；D 無 ceiling → gate 自動通過，改報 d' 分佈。
+2. **d′ 零變異處理**：pooled std = √((var_U+var_K)/2)，變異數採**母體慣例 ddof=0**（所有 std 同）。若 pooled < **D_EPS=1e-8** → d′ := 0.0（保守零分離，不 inflate 分數），且該 cell 記入 affected-cells 清單（fold、config、real class、pooled_std、mu_U、mu_K）。
+3. **C 原始矩陣保留**：完整 fold × pseudo-class TPR 矩陣（含 d′、threshold、known/unknown counts、hard_mask、real-class 對照）persist 於 `p2_phase3_protocols_cells.npz`，非僅聚合結果。
+4. **B 记录要求**：快照記錄 anchor config、artifact 路徑＋sha256、每折 per_c AUROC（排序依據）、 hardest four 名單（real class 名＋remapped index）、boundary 值與 tie 狀態。
+5. **C4 操作化定義（修訂）**：原「per-class mean deviation」對共用同一 cell 集合的協議（A/C/D）退化無判别力 → 保留為 **C4a 描述性**指標；排序使用 **C4b drop-class sensitivity**：對每个 **real class** C*，排除其全部 cell（B 僅排除其 hard cells；C 自 per-fold min 中移除）後重算 45-config 的 S_P，influence = mean|S_P^excl − S_P|，C4b = max（低者優）。注意 pseudo slot 與 real class 的映射（keep_classes）逐折不同，排除以 real class 為準。
+6. **非解讀性 caveat（冻结）**：valid-only protocol 分數**不得**解讀為真實 OOD 泛化能力的證明；本階段產出僅為協議可信度比較。
+7. **Pre-run audit（執行前强制）**：synthetic unit-checks（threshold/TPR 嚴格不等號、d′ 公式與 ε 處理、worst-class、hard-mean、hardest-four tie-break、ranking sort key）＋ source scan（AST：無 `.files` 列舉、無 test_* 字串常量、npz 存取僅經白名單 guard、無模型載入呼叫、無 E/BND 協議注册）＋ 資料存取 audit（9 折 dry-run：ACCESS_LOG ⊆ 白名單、無 test_*、shape/NaN 检查）＋ hardness freeze 验证。全部通過前**不得執行實驗**。
+
+**執行流程**：本节与 runner 规格 commit 冻结 → pre-run audit 通過 → （使用者確認後）執行實驗 → 回報協議比較＋完整 audit＋異常紀錄 → 停止。

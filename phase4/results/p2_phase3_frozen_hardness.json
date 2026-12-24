@@ -1,0 +1,342 @@
+{
+  "anchor_config": "cls|shared|0.0",
+  "artifact": "/home/emily/Wafer_Defect_Project/project/phase4/results/p2_phase2_selection.json",
+  "artifact_sha256": "690a289a6bf25aaaf1af0234848baee2ecf3d4eeb645d43ae1dac373ac0c1e09",
+  "n_hard_per_fold": 4,
+  "frozen": true,
+  "per_fold": {
+    "Center": {
+      "per_c_by_remap": [
+        0.999131,
+        0.998615,
+        0.993308,
+        0.998168,
+        0.99899,
+        0.995797,
+        0.995445,
+        0.990068
+      ],
+      "keep_classes": [
+        "Donut",
+        "Edge-Loc",
+        "Edge-Ring",
+        "Local",
+        "Near-Full",
+        "Normal",
+        "Random",
+        "Scratch"
+      ],
+      "ranking_basis": "per_c AUROC ascending, ties by smaller remapped index",
+      "hard_remap_indices": [
+        7,
+        2,
+        6,
+        5
+      ],
+      "hard_classes": [
+        "Scratch",
+        "Edge-Ring",
+        "Random",
+        "Normal"
+      ],
+      "boundary_value": 0.995797,
+      "tie_at_boundary": false
+    },
+    "Donut": {
+      "per_c_by_remap": [
+        1.0,
+        0.995609,
+        0.983399,
+        0.99784,
+        1.0,
+        1.0,
+        0.999343,
+        0.994834
+      ],
+      "keep_classes": [
+        "Center",
+        "Edge-Loc",
+        "Edge-Ring",
+        "Local",
+        "Near-Full",
+        "Normal",
+        "Random",
+        "Scratch"
+      ],
+      "ranking_basis": "per_c AUROC ascending, ties by smaller remapped index",
+      "hard_remap_indices": [
+        2,
+        7,
+        1,
+        3
+      ],
+      "hard_classes": [
+        "Edge-Ring",
+        "Scratch",
+        "Edge-Loc",
+        "Local"
+      ],
+      "boundary_value": 0.99784,
+      "tie_at_boundary": false
+    },
+    "Edge-Loc": {
+      "per_c_by_remap": [
+        1.0,
+        0.999718,
+        1.0,
+        0.992815,
+        0.999883,
+        0.987978,
+        0.998756,
+        0.994365
+      ],
+      "keep_classes": [
+        "Center",
+        "Donut",
+        "Edge-Ring",
+        "Local",
+        "Near-Full",
+        "Normal",
+        "Random",
+        "Scratch"
+      ],
+      "ranking_basis": "per_c AUROC ascending, ties by smaller remapped index",
+      "hard_remap_indices": [
+        5,
+        3,
+        7,
+        6
+      ],
+      "hard_classes": [
+        "Normal",
+        "Local",
+        "Scratch",
+        "Random"
+      ],
+      "boundary_value": 0.998756,
+      "tie_at_boundary": false
+    },
+    "Edge-Ring": {
+      "per_c_by_remap": [
+        0.997628,
+        0.996267,
+        0.998098,
+        0.994764,
+        0.999648,
+        0.999389,
+        0.993637,
+        0.985512
+      ],
+      "keep_classes": [
+        "Center",
+        "Donut",
+        "Edge-Loc",
+        "Local",
+        "Near-Full",
+        "Normal",
+        "Random",
+        "Scratch"
+      ],
+      "ranking_basis": "per_c AUROC ascending, ties by smaller remapped index",
+      "hard_remap_indices": [
+        7,
+        6,
+        3,
+        1
+      ],
+      "hard_classes": [
+        "Scratch",
+        "Random",
+        "Local",
+        "Donut"
+      ],
+      "boundary_value": 0.996267,
+      "tie_at_boundary": false
+    },
+    "Local": {
+      "per_c_by_remap": [
+        0.999319,
+        0.999695,
+        0.99737,
+        0.987039,
+        0.999906,
+        0.99197,
+        0.994623,
+        0.999836
+      ],
+      "keep_classes": [
+        "Center",
+        "Donut",
+        "Edge-Loc",
+        "Edge-Ring",
+        "Near-Full",
+        "Normal",
+        "Random",
+        "Scratch"
+      ],
+      "ranking_basis": "per_c AUROC ascending, ties by smaller remapped index",
+      "hard_remap_indices": [
+        3,
+        5,
+        6,
+        2
+      ],
+      "hard_classes": [
+        "Edge-Ring",
+        "Normal",
+        "Random",
+        "Edge-Loc"
+      ],
+      "boundary_value": 0.99737,
+      "tie_at_boundary": false
+    },
+    "Near-Full": {
+      "per_c_by_remap": [
+        0.99899,
+        0.999389,
+        0.994881,
+        0.988847,
+        0.99784,
+        0.997769,
+        0.998403,
+        0.993144
+      ],
+      "keep_classes": [
+        "Center",
+        "Donut",
+        "Edge-Loc",
+        "Edge-Ring",
+        "Local",
+        "Normal",
+        "Random",
+        "Scratch"
+      ],
+      "ranking_basis": "per_c AUROC ascending, ties by smaller remapped index",
+      "hard_remap_indices": [
+        3,
+        7,
+        2,
+        5
+      ],
+      "hard_classes": [
+        "Edge-Ring",
+        "Scratch",
+        "Edge-Loc",
+        "Normal"
+      ],
+      "boundary_value": 0.997769,
+      "tie_at_boundary": false
+    },
+    "Normal": {
+      "per_c_by_remap": [
+        1.0,
+        0.998286,
+        0.987297,
+        0.977599,
+        0.99784,
+        0.999648,
+        0.996454,
+        0.994247
+      ],
+      "keep_classes": [
+        "Center",
+        "Donut",
+        "Edge-Loc",
+        "Edge-Ring",
+        "Local",
+        "Near-Full",
+        "Random",
+        "Scratch"
+      ],
+      "ranking_basis": "per_c AUROC ascending, ties by smaller remapped index",
+      "hard_remap_indices": [
+        3,
+        2,
+        7,
+        6
+      ],
+      "hard_classes": [
+        "Edge-Ring",
+        "Edge-Loc",
+        "Scratch",
+        "Random"
+      ],
+      "boundary_value": 0.996454,
+      "tie_at_boundary": false
+    },
+    "Random": {
+      "per_c_by_remap": [
+        1.0,
+        1.0,
+        0.997558,
+        0.989316,
+        0.99899,
+        1.0,
+        0.972692,
+        0.994318
+      ],
+      "keep_classes": [
+        "Center",
+        "Donut",
+        "Edge-Loc",
+        "Edge-Ring",
+        "Local",
+        "Near-Full",
+        "Normal",
+        "Scratch"
+      ],
+      "ranking_basis": "per_c AUROC ascending, ties by smaller remapped index",
+      "hard_remap_indices": [
+        6,
+        3,
+        7,
+        2
+      ],
+      "hard_classes": [
+        "Normal",
+        "Edge-Ring",
+        "Scratch",
+        "Edge-Loc"
+      ],
+      "boundary_value": 0.997558,
+      "tie_at_boundary": false
+    },
+    "Scratch": {
+      "per_c_by_remap": [
+        0.998896,
+        0.998004,
+        0.994834,
+        0.988166,
+        0.998168,
+        0.996525,
+        0.998168,
+        0.996314
+      ],
+      "keep_classes": [
+        "Center",
+        "Donut",
+        "Edge-Loc",
+        "Edge-Ring",
+        "Local",
+        "Near-Full",
+        "Normal",
+        "Random"
+      ],
+      "ranking_basis": "per_c AUROC ascending, ties by smaller remapped index",
+      "hard_remap_indices": [
+        3,
+        2,
+        7,
+        5
+      ],
+      "hard_classes": [
+        "Edge-Ring",
+        "Edge-Loc",
+        "Random",
+        "Near-Full"
+      ],
+      "boundary_value": 0.996525,
+      "tie_at_boundary": false
+    }
+  }
+}

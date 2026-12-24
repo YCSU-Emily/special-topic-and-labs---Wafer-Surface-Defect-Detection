@@ -1,0 +1,77 @@
+[p2p3pre] === V: frozen constants (spec v2) ===
+[PASS] V1 CEIL_TPR == 0.999 | 0.999
+[PASS] V2 D_EPS == 1e-8 | 1e-08
+[PASS] V3 Q_VALID == 0.95 | 0.95
+[PASS] V4 C1_GATE == 0.50 | 0.5
+[PASS] V5 N_HARD == 4 | 4
+[PASS] V6 anchor == cls|shared|0.0 | cls|shared|0.0
+[PASS] V7 whitelist has no test keys | 10 keys
+[PASS] V8 whitelist exactly as specified | diff=set()
+[PASS] V9 grid == 45 configs | 45
+[p2p3pre] === U: synthetic unit-checks ===
+[PASS] U1 quantile convention (arange(100), q95 == 94.05) | 94.05
+[PASS] U1b Phase-1/2 use np.quantile(..., 0.95) | convention match
+[PASS] U2 TPR strict > (boundary excluded) | 0.5
+[PASS] U2b TPR all-above == 1.0
+[PASS] U2c TPR all-below == 0.0
+[PASS] U3 d' symmetric-var case | 3.674234614 vs 3.674234614
+[PASS] U3b d' asymmetric-var case (pooled=2, d'=1) | 1.0
+[PASS] U3c d' zero-variance -> 0.0 + affected record | val=0.0 rec={'pooled_std': 0.0, 'mu_U': 2.0, 'mu_K': 0.0}
+[PASS] U3d d' identical-constant -> 0.0 + record | pooled=0.0
+[PASS] U4 hardest-four selection (ascending, no tie) | [3, 1, 6, 0] boundary=0.99 tie=False
+[PASS] U4b hardest-four tie at boundary -> smaller index wins, tie=True | [0, 1, 2, 3] boundary=0.8 tie=True
+[PASS] U5 agg_C: W=per-fold min, S=mean_f W | S=0.933333
+[PASS] U6 anomaly cell real class == Donut(idx1) | 1
+[PASS] U6a agg_S(all) == 71/72 | 0.9861111111111112
+[PASS] U6b A C4a == 0.111111 (descriptive) | 0.111111
+[PASS] U6c A C4b max == 1/72 (drop anomalous class) | 0.013889
+[PASS] U6d C WCR S == 8/9 | 0.8888888888888888
+[PASS] U6e C C4b max == 1/9 (min concentration) | 0.111111
+[PASS] U6f B S == 8/9 | 0.8888888888888888
+[PASS] U6g B C4b max == 8/9 (drop class 0 -> lone anomalous cell) | 0.888889
+[PASS] U6h C4a degenerate across A/B/C (same cell set) | A=0.111111
+[PASS] U6i D flat matrix -> C4a 0, C4b 0
+[PASS] U6j C1 A == 71/72 FAIL_saturated | 0.986111
+[PASS] U6k C1 B == 8/9 FAIL_saturated | 0.888889
+[PASS] U6l C1 C == 8/9 FAIL_saturated | 0.888889
+[PASS] U6m C1 D auto_pass_no_ceiling
+[PASS] U6n A frac(==1.0) == 71/72 | 0.986111
+[PASS] U7 ranking: S primary beats min-fold (winner cls|shared|0.0) | cls|shared|0.0
+[PASS] U7b S values as hand-computed | 0.966667/0.960000
+[PASS] U7c C1 PASS path (0.019753 < 0.5) | 0.019753
+[PASS] U8 real_class_matrix matches construction | 9x8
+[p2p3pre] === S: source scan (AST) ===
+[PASS] S1 no NpzFile .files enumeration
+[PASS] S2 no test data-key string constants outside docstrings
+[PASS] S3 exactly 2 np.load sites | 2
+[PASS] S4 npz literal-key subscripts all whitelisted | npz vars={'z'} bad=[]
+[PASS] S5 no model-loading or Phase-2 load_fold calls (.load restricted to np/json)
+[PASS] S6 no direct research_models/research_eval import
+[PASS] S7 four approved protocols present in code | ['A_CBT', 'B_HC', 'C_WCR', 'D_MGN']
+[PASS] S7b no BND/E protocol string in code | E excluded
+[PASS] S8 spec constants in source | literal scan
+[p2p3pre] === D: data-access dry-run ===
+[PASS] D1 all 9 folds load through guard | 9 folds
+[PASS] D2 ACCESS_LOG subset of whitelist | 10 distinct keys
+[PASS] D3 zero test_* reads logged | 0 test reads
+[PASS] D4 read count == 90 (10 keys x 9 folds) | 90
+[PASS] D5 shapes/keep/labels consistent | valid=624, train 4000-5300, dims ok
+[PASS] D6 no NaN/Inf in loaded features
+[p2p3pre] === F: hardness freeze verification ===
+[PASS] F1 snapshot exists (run --freeze-only first) | /home/emily/Wafer_Defect_Project/project/phase4/results/p2_phase3_frozen_hardness.json
+[PASS] F2 artifact sha256 matches snapshot | 690a289a6bf25aaa
+[PASS] F3 per-fold tables complete (9 x 8 per_c, 4 hard)
+[PASS] F4 re-derivation idempotent | hardness stable
+[p2p3pre] frozen hardest-four per fold:
+[p2p3pre]   [Center] ['Scratch', 'Edge-Ring', 'Random', 'Normal'] boundary=0.995797 tie=False
+[p2p3pre]   [Donut] ['Edge-Ring', 'Scratch', 'Edge-Loc', 'Local'] boundary=0.99784 tie=False
+[p2p3pre]   [Edge-Loc] ['Normal', 'Local', 'Scratch', 'Random'] boundary=0.998756 tie=False
+[p2p3pre]   [Edge-Ring] ['Scratch', 'Random', 'Local', 'Donut'] boundary=0.996267 tie=False
+[p2p3pre]   [Local] ['Edge-Ring', 'Normal', 'Random', 'Edge-Loc'] boundary=0.99737 tie=False
+[p2p3pre]   [Near-Full] ['Edge-Ring', 'Scratch', 'Edge-Loc', 'Normal'] boundary=0.997769 tie=False
+[p2p3pre]   [Normal] ['Edge-Ring', 'Edge-Loc', 'Scratch', 'Random'] boundary=0.996454 tie=False
+[p2p3pre]   [Random] ['Normal', 'Edge-Ring', 'Scratch', 'Edge-Loc'] boundary=0.997558 tie=False
+[p2p3pre]   [Scratch] ['Edge-Ring', 'Edge-Loc', 'Random', 'Near-Full'] boundary=0.996525 tie=False
+[p2p3pre] === VERDICT: PASS (59 PASS / 0 FAIL) ===
+[p2p3pre] experiment must NOT run until this verdict is PASS and the user confirms
+[p2p3pre] saved /home/emily/Wafer_Defect_Project/project/phase4/src/../results/p2_phase3_prerun_audit.json

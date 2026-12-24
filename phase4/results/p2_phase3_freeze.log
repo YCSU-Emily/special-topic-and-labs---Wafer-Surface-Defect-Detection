@@ -1,0 +1,10 @@
+[p2p3] frozen hardness snapshot -> /home/emily/Wafer_Defect_Project/project/phase4/src/../results/p2_phase3_frozen_hardness.json
+[p2p3]   [Center] hard=['Scratch', 'Edge-Ring', 'Random', 'Normal'] boundary=0.995797 tie=False
+[p2p3]   [Donut] hard=['Edge-Ring', 'Scratch', 'Edge-Loc', 'Local'] boundary=0.99784 tie=False
+[p2p3]   [Edge-Loc] hard=['Normal', 'Local', 'Scratch', 'Random'] boundary=0.998756 tie=False
+[p2p3]   [Edge-Ring] hard=['Scratch', 'Random', 'Local', 'Donut'] boundary=0.996267 tie=False
+[p2p3]   [Local] hard=['Edge-Ring', 'Normal', 'Random', 'Edge-Loc'] boundary=0.99737 tie=False
+[p2p3]   [Near-Full] hard=['Edge-Ring', 'Scratch', 'Edge-Loc', 'Normal'] boundary=0.997769 tie=False
+[p2p3]   [Normal] hard=['Edge-Ring', 'Edge-Loc', 'Scratch', 'Random'] boundary=0.996454 tie=False
+[p2p3]   [Random] hard=['Normal', 'Edge-Ring', 'Scratch', 'Edge-Loc'] boundary=0.997558 tie=False
+[p2p3]   [Scratch] hard=['Edge-Ring', 'Edge-Loc', 'Random', 'Near-Full'] boundary=0.996525 tie=False
