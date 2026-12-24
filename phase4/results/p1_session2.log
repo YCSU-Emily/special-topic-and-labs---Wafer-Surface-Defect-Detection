@@ -1,0 +1,28 @@
+[p1s2] env: NVIDIA GeForce RTX 5090 torch 2.14.1+cu130 cuda 13.0
+[p1s2] eager_bs1: steady median=0.6938ms p95=0.761ms thr=1455.3img/s compile=0.28s peak=453.8MiB
+[p1s2] eager_bs8: steady median=0.7654ms p95=0.9824ms thr=9915.7img/s compile=0.03s peak=549.5MiB
+[p1s2] eager_bs16: steady median=1.4608ms p95=1.7343ms thr=10817.2img/s compile=0.01s peak=646.1MiB
+[p1s2] eager_bs32: steady median=3.1074ms p95=3.4223ms thr=10239.0img/s compile=0.01s peak=851.3MiB
+[p1s2] default_bs1: steady median=0.5401ms p95=0.6503ms thr=1839.4img/s compile=1.47s peak=449.2MiB
+[p1s2] default_bs8: steady median=0.661ms p95=0.8799ms thr=11473.4img/s compile=0.76s peak=549.5MiB
+[p1s2] default_bs16: steady median=1.1176ms p95=1.3532ms thr=13849.0img/s compile=0.0s peak=598.2MiB
+[p1s2] default_bs32: steady median=2.376ms p95=2.6055ms thr=13381.9img/s compile=0.0s peak=754.4MiB
+[p1s2] reduce-overhead_bs1: steady median=0.2583ms p95=0.3796ms thr=3704.8img/s compile=0.43s peak=409.5MiB
+[p1s2] reduce-overhead_bs8: steady median=0.5912ms p95=0.82ms thr=12755.6img/s compile=0.4s peak=413.5MiB
+[p1s2] reduce-overhead_bs16: steady median=1.0692ms p95=1.3047ms thr=14506.0img/s compile=0.01s peak=418.1MiB
+[p1s2] reduce-overhead_bs32: steady median=2.3146ms p95=2.5411ms thr=13734.6img/s compile=0.0s peak=427.3MiB
+[p1s2] max-autotune-no-cudagraphs_bs1: steady median=0.5014ms p95=0.5573ms thr=2023.7img/s compile=0.5s peak=449.2MiB
+[p1s2] max-autotune-no-cudagraphs_bs8: steady median=0.7482ms p95=0.9613ms thr=10244.9img/s compile=0.59s peak=519.1MiB
+[p1s2] max-autotune-no-cudagraphs_bs16: steady median=1.2659ms p95=1.471ms thr=12555.2img/s compile=0.01s peak=598.2MiB
+[p1s2] max-autotune-no-cudagraphs_bs32: steady median=2.5043ms p95=2.7808ms thr=12712.0img/s compile=0.0s peak=754.4MiB
+[p1s2] max-autotune_bs1: steady median=0.2536ms p95=0.3642ms thr=3791.3img/s compile=3.98s peak=409.5MiB
+[p1s2] max-autotune_bs8: steady median=0.6941ms p95=0.9221ms thr=10916.0img/s compile=2.83s peak=413.5MiB
+[p1s2] max-autotune_bs16: steady median=1.1271ms p95=1.4074ms thr=13558.2img/s compile=0.01s peak=418.1MiB
+[p1s2] max-autotune_bs32: steady median=2.453ms p95=2.7404ms thr=12934.5img/s compile=0.0s peak=427.3MiB
+[p1s2] utilization phase: eager bs32 ...
+[p1s2]   mean util=98.2%
+[p1s2] utilization phase: reduce-overhead bs32 ...
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/_inductor/cudagraph_trees.py:3040: UserWarning: Unable to hit fast path of CUDAGraphs because outputs from a previous step still require backward. Ensure backward() is invoked or detach outputs. You may also call torch.compiler.cudagraph_mark_step_begin() before each model invocation.
+  warnings.warn(
+[p1s2]   mean util=61.7%
+[p1s2] saved /home/emily/Wafer_Defect_Project/project/phase4/results/p1_session2_latency.json (20 rows, 0 errors)

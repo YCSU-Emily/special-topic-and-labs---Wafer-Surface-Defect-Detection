@@ -1,0 +1,350 @@
+{
+  "model": "ms_nose_rot_caug (seed42)",
+  "n_test": 702,
+  "classes": [
+    "Center",
+    "Donut",
+    "Edge-Loc",
+    "Edge-Ring",
+    "Local",
+    "Near-Full",
+    "Normal",
+    "Random",
+    "Scratch"
+  ],
+  "eager": {
+    "accuracy": 0.9857549857549858,
+    "macro_f1": 0.9856974137685641
+  },
+  "modes": {
+    "default": {
+      "compile_s": 7.51,
+      "logits_max_abs_err": 0.0063321590423583984,
+      "logits_mae": 0.000262787481271681,
+      "mean_rel_err_elementwise": 0.0005324434066045426,
+      "p99_rel_err_elementwise": 0.006598035662596385,
+      "normalized_rel_err": 8.467849757995654e-05,
+      "argmax_agreement": 1.0,
+      "compiled": {
+        "accuracy": 0.9857549857549858,
+        "macro_f1": 0.9856974137685641
+      },
+      "accuracy_lossless": true,
+      "macro_f1_lossless": true,
+      "n_flips": 0,
+      "flip_examples": [],
+      "per_class": {
+        "Center": {
+          "n_eager": 78,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 1.0,
+          "accuracy_compiled": 1.0,
+          "recall_eager": 1.0
+        },
+        "Donut": {
+          "n_eager": 78,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 1.0,
+          "accuracy_compiled": 1.0,
+          "recall_eager": 1.0
+        },
+        "Edge-Loc": {
+          "n_eager": 76,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 1.0,
+          "accuracy_compiled": 1.0,
+          "recall_eager": 0.974359
+        },
+        "Edge-Ring": {
+          "n_eager": 79,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.987342,
+          "accuracy_compiled": 0.987342,
+          "recall_eager": 1.0
+        },
+        "Local": {
+          "n_eager": 77,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 1.0,
+          "accuracy_compiled": 1.0,
+          "recall_eager": 0.987179
+        },
+        "Near-Full": {
+          "n_eager": 79,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.962025,
+          "accuracy_compiled": 0.962025,
+          "recall_eager": 0.974359
+        },
+        "Normal": {
+          "n_eager": 80,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.975,
+          "accuracy_compiled": 0.975,
+          "recall_eager": 1.0
+        },
+        "Random": {
+          "n_eager": 75,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.973333,
+          "accuracy_compiled": 0.973333,
+          "recall_eager": 0.935897
+        },
+        "Scratch": {
+          "n_eager": 80,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.975,
+          "accuracy_compiled": 0.975,
+          "recall_eager": 1.0
+        }
+      }
+    },
+    "reduce-overhead": {
+      "compile_s": 2.84,
+      "logits_max_abs_err": 0.0063321590423583984,
+      "logits_mae": 0.000262787481271681,
+      "mean_rel_err_elementwise": 0.0005324434066045426,
+      "p99_rel_err_elementwise": 0.006598035662596385,
+      "normalized_rel_err": 8.467849757995654e-05,
+      "argmax_agreement": 1.0,
+      "compiled": {
+        "accuracy": 0.9857549857549858,
+        "macro_f1": 0.9856974137685641
+      },
+      "accuracy_lossless": true,
+      "macro_f1_lossless": true,
+      "n_flips": 0,
+      "flip_examples": [],
+      "per_class": {
+        "Center": {
+          "n_eager": 78,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 1.0,
+          "accuracy_compiled": 1.0,
+          "recall_eager": 1.0
+        },
+        "Donut": {
+          "n_eager": 78,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 1.0,
+          "accuracy_compiled": 1.0,
+          "recall_eager": 1.0
+        },
+        "Edge-Loc": {
+          "n_eager": 76,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 1.0,
+          "accuracy_compiled": 1.0,
+          "recall_eager": 0.974359
+        },
+        "Edge-Ring": {
+          "n_eager": 79,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.987342,
+          "accuracy_compiled": 0.987342,
+          "recall_eager": 1.0
+        },
+        "Local": {
+          "n_eager": 77,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 1.0,
+          "accuracy_compiled": 1.0,
+          "recall_eager": 0.987179
+        },
+        "Near-Full": {
+          "n_eager": 79,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.962025,
+          "accuracy_compiled": 0.962025,
+          "recall_eager": 0.974359
+        },
+        "Normal": {
+          "n_eager": 80,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.975,
+          "accuracy_compiled": 0.975,
+          "recall_eager": 1.0
+        },
+        "Random": {
+          "n_eager": 75,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.973333,
+          "accuracy_compiled": 0.973333,
+          "recall_eager": 0.935897
+        },
+        "Scratch": {
+          "n_eager": 80,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.975,
+          "accuracy_compiled": 0.975,
+          "recall_eager": 1.0
+        }
+      }
+    },
+    "max-autotune-no-cudagraphs": {
+      "compile_s": 325.39,
+      "logits_max_abs_err": 0.0063332319259643555,
+      "logits_mae": 0.00026279307687233504,
+      "mean_rel_err_elementwise": 0.0005323783086386106,
+      "p99_rel_err_elementwise": 0.0066050163670344,
+      "normalized_rel_err": 8.468030066073553e-05,
+      "argmax_agreement": 1.0,
+      "compiled": {
+        "accuracy": 0.9857549857549858,
+        "macro_f1": 0.9856974137685641
+      },
+      "accuracy_lossless": true,
+      "macro_f1_lossless": true,
+      "n_flips": 0,
+      "flip_examples": [],
+      "per_class": {
+        "Center": {
+          "n_eager": 78,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 1.0,
+          "accuracy_compiled": 1.0,
+          "recall_eager": 1.0
+        },
+        "Donut": {
+          "n_eager": 78,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 1.0,
+          "accuracy_compiled": 1.0,
+          "recall_eager": 1.0
+        },
+        "Edge-Loc": {
+          "n_eager": 76,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 1.0,
+          "accuracy_compiled": 1.0,
+          "recall_eager": 0.974359
+        },
+        "Edge-Ring": {
+          "n_eager": 79,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.987342,
+          "accuracy_compiled": 0.987342,
+          "recall_eager": 1.0
+        },
+        "Local": {
+          "n_eager": 77,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 1.0,
+          "accuracy_compiled": 1.0,
+          "recall_eager": 0.987179
+        },
+        "Near-Full": {
+          "n_eager": 79,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.962025,
+          "accuracy_compiled": 0.962025,
+          "recall_eager": 0.974359
+        },
+        "Normal": {
+          "n_eager": 80,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.975,
+          "accuracy_compiled": 0.975,
+          "recall_eager": 1.0
+        },
+        "Random": {
+          "n_eager": 75,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.973333,
+          "accuracy_compiled": 0.973333,
+          "recall_eager": 0.935897
+        },
+        "Scratch": {
+          "n_eager": 80,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.975,
+          "accuracy_compiled": 0.975,
+          "recall_eager": 1.0
+        }
+      }
+    },
+    "max-autotune": {
+      "compile_s": 11.27,
+      "logits_max_abs_err": 0.0063332319259643555,
+      "logits_mae": 0.00026279307687233504,
+      "mean_rel_err_elementwise": 0.0005323783086386106,
+      "p99_rel_err_elementwise": 0.0066050163670344,
+      "normalized_rel_err": 8.468030066073553e-05,
+      "argmax_agreement": 1.0,
+      "compiled": {
+        "accuracy": 0.9857549857549858,
+        "macro_f1": 0.9856974137685641
+      },
+      "accuracy_lossless": true,
+      "macro_f1_lossless": true,
+      "n_flips": 0,
+      "flip_examples": [],
+      "per_class": {
+        "Center": {
+          "n_eager": 78,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 1.0,
+          "accuracy_compiled": 1.0,
+          "recall_eager": 1.0
+        },
+        "Donut": {
+          "n_eager": 78,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 1.0,
+          "accuracy_compiled": 1.0,
+          "recall_eager": 1.0
+        },
+        "Edge-Loc": {
+          "n_eager": 76,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 1.0,
+          "accuracy_compiled": 1.0,
+          "recall_eager": 0.974359
+        },
+        "Edge-Ring": {
+          "n_eager": 79,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.987342,
+          "accuracy_compiled": 0.987342,
+          "recall_eager": 1.0
+        },
+        "Local": {
+          "n_eager": 77,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 1.0,
+          "accuracy_compiled": 1.0,
+          "recall_eager": 0.987179
+        },
+        "Near-Full": {
+          "n_eager": 79,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.962025,
+          "accuracy_compiled": 0.962025,
+          "recall_eager": 0.974359
+        },
+        "Normal": {
+          "n_eager": 80,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.975,
+          "accuracy_compiled": 0.975,
+          "recall_eager": 1.0
+        },
+        "Random": {
+          "n_eager": 75,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.973333,
+          "accuracy_compiled": 0.973333,
+          "recall_eager": 0.935897
+        },
+        "Scratch": {
+          "n_eager": 80,
+          "conditional_agreement": 1.0,
+          "accuracy_eager": 0.975,
+          "accuracy_compiled": 0.975,
+          "recall_eager": 1.0
+        }
+      }
+    }
+  },
+  "total_s": 382.1
+}

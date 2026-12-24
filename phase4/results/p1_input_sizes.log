@@ -1,0 +1,7 @@
+[p1sizes] pos_embed shape=(1, 197, 128) (1 cls + 196 tokens), grid=14, d_model=128, use_se=False
+[p1sizes] size=224: pool14x14=True tokens196=True det=True(Δ0.0e+00) eager=0.7033ms ro=0.2557ms acc=0.9858/0.9858 ec_agree=1.000000 overlap224=None
+[p1sizes] size=128: pool14x14=True tokens196=True det=True(Δ0.0e+00) eager=0.8723ms ro=0.2372ms acc=0.6795/0.6795 ec_agree=1.000000 overlap224=0.6766381766381766
+[p1sizes] size=160: pool14x14=True tokens196=True det=True(Δ0.0e+00) eager=0.7361ms ro=0.2475ms acc=0.7977/0.7977 ec_agree=1.000000 overlap224=0.8005698005698005
+[p1sizes] size=288: pool14x14=True tokens196=True det=True(Δ0.0e+00) eager=0.7611ms ro=0.2845ms acc=0.9430/0.9430 ec_agree=1.000000 overlap224=0.9458689458689459
+[p1sizes] size=320: pool14x14=True tokens196=True det=True(Δ0.0e+00) eager=0.7669ms ro=0.3089ms acc=0.9587/0.9587 ec_agree=1.000000 overlap224=0.9643874643874644
+[p1sizes] saved /home/emily/Wafer_Defect_Project/project/phase4/results/p1_input_sizes.json

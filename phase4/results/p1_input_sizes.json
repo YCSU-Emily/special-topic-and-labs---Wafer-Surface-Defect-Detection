@@ -1,0 +1,148 @@
+{
+  "model": "ms_nose_rot_caug (seed42)",
+  "pos_embed_shape": [
+    1,
+    197,
+    128
+  ],
+  "native_training_size": 224,
+  "interpolation_variant": "UNNECESSARY — AdaptiveAvgPool2d pins fused map to 14x14 at every input size (hook-verified below); original architecture used as-is",
+  "honesty_note": "variable-size support != accuracy improvement; non-224 sizes are UNTRAINED operating points (characterization only)",
+  "sizes": {
+    "224": {
+      "pool_output_shapes_observed": [
+        "(1, 128, 14, 14)"
+      ],
+      "pool_14x14_verified": true,
+      "token_count_196_verified": true,
+      "logits_shape_verified": true,
+      "logits_shapes_observed": [
+        "(1, 9)"
+      ],
+      "determinism_same_argmax": true,
+      "determinism_max_logit_delta": 0.0,
+      "latency_bs1_eager_median_ms": 0.7033,
+      "latency_bs1_eager_p95_ms": 0.8005,
+      "latency_bs1_eager_mean_ms": 0.708,
+      "latency_bs1_ro_median_ms": 0.2557,
+      "first_call_eager_s": 0.001,
+      "first_call_reduce_overhead_s": 0.936,
+      "test_accuracy_eager": 0.9858,
+      "test_accuracy_compiled": 0.9858,
+      "test_macro_f1_eager": 0.9857,
+      "test_macro_f1_compiled": 0.9857,
+      "eager_vs_compiled_agreement": 1.0,
+      "eager_vs_compiled_max_logit_delta": 0.0068433284759521484,
+      "overlap_with_native224_preds": null,
+      "accuracy_label": "native (trained size)"
+    },
+    "128": {
+      "pool_output_shapes_observed": [
+        "(1, 128, 14, 14)"
+      ],
+      "pool_14x14_verified": true,
+      "token_count_196_verified": true,
+      "logits_shape_verified": true,
+      "logits_shapes_observed": [
+        "(1, 9)"
+      ],
+      "determinism_same_argmax": true,
+      "determinism_max_logit_delta": 0.0,
+      "latency_bs1_eager_median_ms": 0.8723,
+      "latency_bs1_eager_p95_ms": 3.0371,
+      "latency_bs1_eager_mean_ms": 1.4154,
+      "latency_bs1_ro_median_ms": 0.2372,
+      "first_call_eager_s": 0.002,
+      "first_call_reduce_overhead_s": 0.934,
+      "test_accuracy_eager": 0.6795,
+      "test_accuracy_compiled": 0.6795,
+      "test_macro_f1_eager": 0.635,
+      "test_macro_f1_compiled": 0.635,
+      "eager_vs_compiled_agreement": 1.0,
+      "eager_vs_compiled_max_logit_delta": 0.005785226821899414,
+      "overlap_with_native224_preds": 0.6766381766381766,
+      "accuracy_label": "characterization — UNTRAINED size, not for selection"
+    },
+    "160": {
+      "pool_output_shapes_observed": [
+        "(1, 128, 14, 14)"
+      ],
+      "pool_14x14_verified": true,
+      "token_count_196_verified": true,
+      "logits_shape_verified": true,
+      "logits_shapes_observed": [
+        "(1, 9)"
+      ],
+      "determinism_same_argmax": true,
+      "determinism_max_logit_delta": 0.0,
+      "latency_bs1_eager_median_ms": 0.7361,
+      "latency_bs1_eager_p95_ms": 0.8628,
+      "latency_bs1_eager_mean_ms": 0.7432,
+      "latency_bs1_ro_median_ms": 0.2475,
+      "first_call_eager_s": 0.001,
+      "first_call_reduce_overhead_s": 0.509,
+      "test_accuracy_eager": 0.7977,
+      "test_accuracy_compiled": 0.7977,
+      "test_macro_f1_eager": 0.7809,
+      "test_macro_f1_compiled": 0.7809,
+      "eager_vs_compiled_agreement": 1.0,
+      "eager_vs_compiled_max_logit_delta": 0.0050618648529052734,
+      "overlap_with_native224_preds": 0.8005698005698005,
+      "accuracy_label": "characterization — UNTRAINED size, not for selection"
+    },
+    "288": {
+      "pool_output_shapes_observed": [
+        "(1, 128, 14, 14)"
+      ],
+      "pool_14x14_verified": true,
+      "token_count_196_verified": true,
+      "logits_shape_verified": true,
+      "logits_shapes_observed": [
+        "(1, 9)"
+      ],
+      "determinism_same_argmax": true,
+      "determinism_max_logit_delta": 0.0,
+      "latency_bs1_eager_median_ms": 0.7611,
+      "latency_bs1_eager_p95_ms": 0.8897,
+      "latency_bs1_eager_mean_ms": 0.7624,
+      "latency_bs1_ro_median_ms": 0.2845,
+      "first_call_eager_s": 0.001,
+      "first_call_reduce_overhead_s": 0.781,
+      "test_accuracy_eager": 0.943,
+      "test_accuracy_compiled": 0.943,
+      "test_macro_f1_eager": 0.9418,
+      "test_macro_f1_compiled": 0.9418,
+      "eager_vs_compiled_agreement": 1.0,
+      "eager_vs_compiled_max_logit_delta": 0.004340529441833496,
+      "overlap_with_native224_preds": 0.9458689458689459,
+      "accuracy_label": "characterization — UNTRAINED size, not for selection"
+    },
+    "320": {
+      "pool_output_shapes_observed": [
+        "(1, 128, 14, 14)"
+      ],
+      "pool_14x14_verified": true,
+      "token_count_196_verified": true,
+      "logits_shape_verified": true,
+      "logits_shapes_observed": [
+        "(1, 9)"
+      ],
+      "determinism_same_argmax": true,
+      "determinism_max_logit_delta": 0.0,
+      "latency_bs1_eager_median_ms": 0.7669,
+      "latency_bs1_eager_p95_ms": 0.8789,
+      "latency_bs1_eager_mean_ms": 0.771,
+      "latency_bs1_ro_median_ms": 0.3089,
+      "first_call_eager_s": 0.001,
+      "first_call_reduce_overhead_s": 0.532,
+      "test_accuracy_eager": 0.9587,
+      "test_accuracy_compiled": 0.9587,
+      "test_macro_f1_eager": 0.9585,
+      "test_macro_f1_compiled": 0.9585,
+      "eager_vs_compiled_agreement": 1.0,
+      "eager_vs_compiled_max_logit_delta": 0.003307819366455078,
+      "overlap_with_native224_preds": 0.9643874643874644,
+      "accuracy_label": "characterization — UNTRAINED size, not for selection"
+    }
+  }
+}

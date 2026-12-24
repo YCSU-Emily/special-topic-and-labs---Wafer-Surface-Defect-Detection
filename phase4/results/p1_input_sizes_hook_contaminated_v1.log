@@ -1,0 +1,103 @@
+[p1sizes] pos_embed shape=(1, 197, 128) (1 cls + 196 tokens), grid=14, d_model=128, use_se=False
+W1224 14:45:03.099000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] torch._dynamo hit config.recompile_limit (8)
+W1224 14:45:03.099000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]    function: 'forward' (/home/emily/Wafer_Defect_Project/project/src/research_models.py:156)
+W1224 14:45:03.099000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]    last reason: 0/7: len(self._modules['head']._forward_hooks[list(dict.keys(self._modules['head']._forward_hooks))[0]].__closure__[0].cell_contents) == 160  # logits_shapes.append(tuple(out.shape))  # Wafer_Defect_Project/project/phase4/src/p1_input_sizes.py:96 in head_hook (HINT: guard on "logits_shapes")
+W1224 14:45:03.099000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] User stack trace:
+W1224 14:45:03.099000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/Wafer_Defect_Project/project/src/research_models.py", line 172, in forward
+W1224 14:45:03.099000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     return self.head(cls_out)
+W1224 14:45:03.099000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+W1224 14:45:03.099000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     return self._call_impl(*args, **kwargs)
+W1224 14:45:03.099000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1886, in _call_impl
+W1224 14:45:03.099000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     return inner()
+W1224 14:45:03.099000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1850, in inner
+W1224 14:45:03.099000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     hook_result = hook(self, args, result)
+W1224 14:45:03.099000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/Wafer_Defect_Project/project/phase4/src/p1_input_sizes.py", line 96, in head_hook
+W1224 14:45:03.099000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     logits_shapes.append(tuple(out.shape))
+W1224 14:45:03.099000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1224 14:45:03.099000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+W1224 14:45:11.552000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] torch._dynamo hit config.recompile_limit (8)
+W1224 14:45:11.552000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]    function: 'forward' (/home/emily/Wafer_Defect_Project/project/src/research_models.py:156)
+W1224 14:45:11.552000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]    last reason: 0/7: len(self._modules['head']._forward_hooks[list(dict.keys(self._modules['head']._forward_hooks))[0]].__closure__[0].cell_contents) == 322  # logits_shapes.append(tuple(out.shape))  # Wafer_Defect_Project/project/phase4/src/p1_input_sizes.py:96 in head_hook (HINT: guard on "logits_shapes")
+W1224 14:45:11.552000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] User stack trace:
+W1224 14:45:11.552000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/Wafer_Defect_Project/project/src/research_models.py", line 172, in forward
+W1224 14:45:11.552000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     return self.head(cls_out)
+W1224 14:45:11.552000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+W1224 14:45:11.552000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     return self._call_impl(*args, **kwargs)
+W1224 14:45:11.552000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1886, in _call_impl
+W1224 14:45:11.552000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     return inner()
+W1224 14:45:11.552000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1850, in inner
+W1224 14:45:11.552000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     hook_result = hook(self, args, result)
+W1224 14:45:11.552000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/Wafer_Defect_Project/project/phase4/src/p1_input_sizes.py", line 96, in head_hook
+W1224 14:45:11.552000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     logits_shapes.append(tuple(out.shape))
+W1224 14:45:11.552000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1224 14:45:11.552000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+[p1sizes] size=224: pool14x14=True tokens196=True det=True(Δ0.0e+00) eager=0.7126ms ro=0.8025ms acc=0.9858/0.9858 ec_agree=1.000000 overlap224=None
+W1224 14:45:20.289000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] torch._dynamo hit config.recompile_limit (8)
+W1224 14:45:20.289000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]    function: 'forward' (/home/emily/Wafer_Defect_Project/project/src/research_models.py:156)
+W1224 14:45:20.289000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]    last reason: 0/7: len(self._modules['head']._forward_hooks[list(dict.keys(self._modules['head']._forward_hooks))[0]].__closure__[0].cell_contents) == 322  # logits_shapes.append(tuple(out.shape))  # Wafer_Defect_Project/project/phase4/src/p1_input_sizes.py:96 in head_hook (HINT: guard on "logits_shapes")
+W1224 14:45:20.289000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] User stack trace:
+W1224 14:45:20.289000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/Wafer_Defect_Project/project/src/research_models.py", line 172, in forward
+W1224 14:45:20.289000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     return self.head(cls_out)
+W1224 14:45:20.289000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+W1224 14:45:20.289000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     return self._call_impl(*args, **kwargs)
+W1224 14:45:20.289000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1886, in _call_impl
+W1224 14:45:20.289000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     return inner()
+W1224 14:45:20.289000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1850, in inner
+W1224 14:45:20.289000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     hook_result = hook(self, args, result)
+W1224 14:45:20.289000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/Wafer_Defect_Project/project/phase4/src/p1_input_sizes.py", line 96, in head_hook
+W1224 14:45:20.289000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     logits_shapes.append(tuple(out.shape))
+W1224 14:45:20.289000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1224 14:45:20.289000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+[p1sizes] size=128: pool14x14=True tokens196=True det=True(Δ0.0e+00) eager=0.6957ms ro=0.7724ms acc=0.6795/0.6795 ec_agree=1.000000 overlap224=0.6766381766381766
+W1224 14:45:29.071000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] torch._dynamo hit config.recompile_limit (8)
+W1224 14:45:29.071000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]    function: 'forward' (/home/emily/Wafer_Defect_Project/project/src/research_models.py:156)
+W1224 14:45:29.071000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]    last reason: 0/7: len(self._modules['head']._forward_hooks[list(dict.keys(self._modules['head']._forward_hooks))[0]].__closure__[0].cell_contents) == 322  # logits_shapes.append(tuple(out.shape))  # Wafer_Defect_Project/project/phase4/src/p1_input_sizes.py:96 in head_hook (HINT: guard on "logits_shapes")
+W1224 14:45:29.071000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] User stack trace:
+W1224 14:45:29.071000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/Wafer_Defect_Project/project/src/research_models.py", line 172, in forward
+W1224 14:45:29.071000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     return self.head(cls_out)
+W1224 14:45:29.071000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+W1224 14:45:29.071000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     return self._call_impl(*args, **kwargs)
+W1224 14:45:29.071000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1886, in _call_impl
+W1224 14:45:29.071000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     return inner()
+W1224 14:45:29.071000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1850, in inner
+W1224 14:45:29.071000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     hook_result = hook(self, args, result)
+W1224 14:45:29.071000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/Wafer_Defect_Project/project/phase4/src/p1_input_sizes.py", line 96, in head_hook
+W1224 14:45:29.071000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     logits_shapes.append(tuple(out.shape))
+W1224 14:45:29.071000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1224 14:45:29.071000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+[p1sizes] size=160: pool14x14=True tokens196=True det=True(Δ0.0e+00) eager=0.7057ms ro=0.7665ms acc=0.7977/0.7977 ec_agree=1.000000 overlap224=0.8005698005698005
+W1224 14:45:38.016000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] torch._dynamo hit config.recompile_limit (8)
+W1224 14:45:38.016000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]    function: 'forward' (/home/emily/Wafer_Defect_Project/project/src/research_models.py:156)
+W1224 14:45:38.016000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]    last reason: 0/7: len(self._modules['head']._forward_hooks[list(dict.keys(self._modules['head']._forward_hooks))[0]].__closure__[0].cell_contents) == 322  # logits_shapes.append(tuple(out.shape))  # Wafer_Defect_Project/project/phase4/src/p1_input_sizes.py:96 in head_hook (HINT: guard on "logits_shapes")
+W1224 14:45:38.016000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] User stack trace:
+W1224 14:45:38.016000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/Wafer_Defect_Project/project/src/research_models.py", line 172, in forward
+W1224 14:45:38.016000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     return self.head(cls_out)
+W1224 14:45:38.016000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+W1224 14:45:38.016000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     return self._call_impl(*args, **kwargs)
+W1224 14:45:38.016000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1886, in _call_impl
+W1224 14:45:38.016000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     return inner()
+W1224 14:45:38.016000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1850, in inner
+W1224 14:45:38.016000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     hook_result = hook(self, args, result)
+W1224 14:45:38.016000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/Wafer_Defect_Project/project/phase4/src/p1_input_sizes.py", line 96, in head_hook
+W1224 14:45:38.016000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     logits_shapes.append(tuple(out.shape))
+W1224 14:45:38.016000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1224 14:45:38.016000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+[p1sizes] size=288: pool14x14=True tokens196=True det=True(Δ0.0e+00) eager=0.7074ms ro=0.8082ms acc=0.9430/0.9430 ec_agree=1.000000 overlap224=0.9458689458689459
+W1224 14:45:46.824000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] torch._dynamo hit config.recompile_limit (8)
+W1224 14:45:46.824000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]    function: 'forward' (/home/emily/Wafer_Defect_Project/project/src/research_models.py:156)
+W1224 14:45:46.824000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]    last reason: 0/7: len(self._modules['head']._forward_hooks[list(dict.keys(self._modules['head']._forward_hooks))[0]].__closure__[0].cell_contents) == 322  # logits_shapes.append(tuple(out.shape))  # Wafer_Defect_Project/project/phase4/src/p1_input_sizes.py:96 in head_hook (HINT: guard on "logits_shapes")
+W1224 14:45:46.824000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] User stack trace:
+W1224 14:45:46.824000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/Wafer_Defect_Project/project/src/research_models.py", line 172, in forward
+W1224 14:45:46.824000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     return self.head(cls_out)
+W1224 14:45:46.824000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+W1224 14:45:46.824000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     return self._call_impl(*args, **kwargs)
+W1224 14:45:46.824000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1886, in _call_impl
+W1224 14:45:46.824000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     return inner()
+W1224 14:45:46.824000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1850, in inner
+W1224 14:45:46.824000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     hook_result = hook(self, args, result)
+W1224 14:45:46.824000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]   File "/home/emily/Wafer_Defect_Project/project/phase4/src/p1_input_sizes.py", line 96, in head_hook
+W1224 14:45:46.824000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8]     logits_shapes.append(tuple(out.shape))
+W1224 14:45:46.824000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1224 14:45:46.824000 823001 site-packages/torch/_dynamo/convert_frame.py:2008] [0/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+[p1sizes] size=320: pool14x14=True tokens196=True det=True(Δ0.0e+00) eager=0.6808ms ro=0.7587ms acc=0.9587/0.9587 ec_agree=1.000000 overlap224=0.9643874643874644
+[p1sizes] saved /home/emily/Wafer_Defect_Project/project/phase4/results/p1_input_sizes.json
