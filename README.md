@@ -330,20 +330,7 @@ python proxy_domain_shift.py                     # 10 imaging-condition shifts
 python phase2_finalize.py                        # final tables + 5 figures
 ```
 
-## Reports
 
-**Phase 1** (root `reports/`): `research_upgrade_zh_TW.md` (main research
-report, 繁體中文), `final_report.md` / `final_report_zh_TW.md`,
-`tutorial_zh_TW.md`, `README_phase1_original.md` (archived original README).
-
-**Phase 2** (`phase2/reports/`, 繁體中文): `phase2_final_report_zh_TW.md`
-(final report — audit, statistics, equivariance, DTP, open-set, proxy shift,
-conclusions), `research_audit_zh_TW.md` (26-check audit),
-`cross_dataset_feasibility_zh_TW.md` (WM-811K / cross-fab feasibility).
-
-**Final evidence tables**: `phase2/results/phase2_final_results.csv` (442
-rows, every row carries its evidence file) and
-`phase2/results/phase2_final_summary.json`.
 
 ## Model Checkpoints
 
