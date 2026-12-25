@@ -1,0 +1,6 @@
+# P3 可再生特征缓存（授权 §18：大型可再生 cache 不提交）
+# OOD 特征萃取 npz 可由冻结 checkpoint + data 重新生成（~1.3 GB）。
+# 可审计的原始结果（scores npz、fold JSON、分类 logits、benchmark、
+# calibration manifest、audit）全部提交；仅排除此特征缓存。
+# 先例：P2 提交 p2_phase1_scores_*.npz，未提交 p2_feats_*.npz。
+results/ood/p3_ood_feats_*.npz

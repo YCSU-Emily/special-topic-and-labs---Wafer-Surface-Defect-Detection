@@ -1,0 +1,69 @@
+{
+ "target": "cpu",
+ "session": 1,
+ "variant": "cpu_dyn_int8",
+ "rows": [
+  {
+   "variant": "cpu_dyn_int8",
+   "bs": 1,
+   "first_call_s": 0.014,
+   "zone_seconds": 2.2,
+   "mean_ms": 7.1837,
+   "median_ms": 7.1734,
+   "p95_ms": 7.5016,
+   "std_ms": 0.1776,
+   "min_ms": 6.8051,
+   "throughput_mean_img_s": 139.3,
+   "throughput_median_img_s": 139.4
+  },
+  {
+   "variant": "cpu_dyn_int8",
+   "bs": 8,
+   "first_call_s": 0.08,
+   "zone_seconds": 16.1,
+   "mean_ms": 80.4506,
+   "median_ms": 79.8187,
+   "p95_ms": 81.5868,
+   "std_ms": 5.1551,
+   "min_ms": 77.2878,
+   "throughput_mean_img_s": 99.7,
+   "throughput_median_img_s": 100.2
+  },
+  {
+   "variant": "cpu_dyn_int8",
+   "bs": 16,
+   "first_call_s": 0.165,
+   "zone_seconds": 99.5,
+   "mean_ms": 497.5002,
+   "median_ms": 508.3713,
+   "p95_ms": 815.1056,
+   "std_ms": 238.1178,
+   "min_ms": 165.9181,
+   "throughput_mean_img_s": 44.9,
+   "throughput_median_img_s": 31.5
+  },
+  {
+   "variant": "cpu_dyn_int8",
+   "bs": 32,
+   "first_call_s": 0.938,
+   "zone_seconds": 80.1,
+   "mean_ms": 533.6725,
+   "median_ms": 367.7207,
+   "p95_ms": 956.4097,
+   "std_ms": 248.0418,
+   "min_ms": 338.7267,
+   "throughput_mean_img_s": 71.2,
+   "throughput_median_img_s": 87.0
+  }
+ ],
+ "env": {
+  "torch": "2.14.1+cu130",
+  "threads": 14,
+  "cpu_count": 20
+ },
+ "accounting": {
+  "quantized_modules": 8,
+  "total_parameters": 431520
+ },
+ "peak_rss_mib": 1365.1
+}

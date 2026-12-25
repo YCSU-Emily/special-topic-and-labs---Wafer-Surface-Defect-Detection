@@ -1,0 +1,11 @@
+{
+ "target": "cpu",
+ "session": 1,
+ "variant": "__baseline",
+ "rows": [],
+ "env": {
+  "torch": "2.14.1+cu130",
+  "threads": 14
+ },
+ "peak_rss_mib": 793.0
+}

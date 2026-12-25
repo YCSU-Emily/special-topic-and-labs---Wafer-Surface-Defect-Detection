@@ -1,0 +1,7 @@
+fold ckpt: num_classes=8 held_out=Center kwargs={'use_se': True}
+fold params=651,064 se keys=['se.fc.0.weight', 'se.fc.0.bias', 'se.fc.2.weight', 'se.fc.2.bias']
+PrunedHybridMS(use_se=True) round-trip max|d| = 0.0 (must be 0.0)
+conv mask check: b1 has 32 out-channels; top-29 importance range recorded
+FX fold: attrs={'head': True, 'norm': True, 'se': True} hook_ok=False dims=None
+dyn fold: {'n_quantized_modules': 10, 'hook_ok': True, 'feat_dims': {'cls': [128], 'penult': [128], 'gap': [128]}, 'logit_max_abs_diff_vs_fp32': 0.0194}
+OOD probe COMPLETE

@@ -430,30 +430,70 @@ class P3RepHook:
     """Mirror of the frozen p2_phase1.MultiRepHook (same three capture
     points, same spatial-mean gap) with dequantize-on-capture so FX
     graph-mode static INT8 models can feed the SAME P2 OOD pipeline.
-    For float models this is behaviorally identical to MultiRepHook."""
+    For float models this is behaviorally identical to MultiRepHook.
+
+    FX functionalization fallback (probe evidence: p3_ood_probe.json /
+    p3_ood_probe.log): in FX graph mode the `se` module is functionalized
+    and its forward hook NEVER fires, while head/norm/proj remain called
+    modules. The proj module's input is exactly the SE output tokens
+    ((B,196,128) == se_output.flatten(2).transpose(1,2) per HybridMS
+    forward), so when the se hook did not fire, GAP is recovered from the
+    proj pre-hook input via reshape+spatial mean — the SAME mathematical
+    capture point as P2's gap (verified: grid=14, 196=14*14)."""
 
     def __init__(self, model):
         self.cls = self.penult = self.gap = None
+        self._gap_proj_input = None
+        self._se_fired = False
         self.h1 = model.head.register_forward_pre_hook(
             lambda m, i: setattr(self, "cls", _to_float(i[0])))
         self.h2 = model.norm.register_forward_pre_hook(
             lambda m, i: setattr(self, "penult", _to_float(i[0])))
-        self.h3 = model.se.register_forward_hook(
-            lambda m, i, o: setattr(self, "gap",
-                                    _to_float(o).mean(dim=(2, 3))))
+        se = getattr(model, "se", None)
+        if se is not None and not isinstance(se, torch.nn.Identity):
+            def _se_hook(m, i, o):
+                self.gap = _to_float(o).mean(dim=(2, 3))
+                self._se_fired = True
+            self.h3 = se.register_forward_hook(_se_hook)
+        else:
+            self.h3 = None
+        proj = getattr(model, "proj", None)
+        if proj is not None:
+            self.h4 = proj.register_forward_pre_hook(
+                lambda m, i: setattr(self, "_gap_proj_input",
+                                    _to_float(i[0])))
+        else:
+            self.h4 = None
+
+    def finalize(self):
+        """Call after each forward: when the se hook never fired (FX
+        functionalization), recompute gap from THIS batch's proj input —
+        overwriting, never re-appending a stale previous-batch tensor."""
+        if not self._se_fired and self._gap_proj_input is not None:
+            t = self._gap_proj_input
+            B, T, D = t.shape
+            grid = int(round(T ** 0.5))
+            if grid * grid == T:
+                self.gap = (t.transpose(1, 2)
+                            .reshape(B, D, grid, grid).mean(dim=(2, 3)))
 
     def remove(self):
         self.h1.remove()
         self.h2.remove()
-        self.h3.remove()
+        if self.h3 is not None:
+            self.h3.remove()
+        if self.h4 is not None:
+            self.h4.remove()
 
 
 @torch.no_grad()
 def extract_feats(model, split, device, bs=64, in_dtype=None, script="?",
-                  hook_cls=None):
+                  hook_cls=None, cast_inputs=False):
     """Device-aware replica of p2_phase1.extract_multirep (same hook
     capture points, transforms, bs). hook_cls: MultiRepHook (frozen FP32
-    path) or P3RepHook (quantized variants). Returns (logits, feats, ys)."""
+    path) or P3RepHook (quantized variants). Returns (logits, feats, ys).
+    cast_inputs=True -> weight-cast model: inputs cast, plain forward
+    (no autocast), mirroring classify_logits semantics."""
     from torch.utils.data import DataLoader
     ds = imagefolder(split, common.get_transforms(False), script=script)
     loader = DataLoader(ds, batch_size=bs, shuffle=False, num_workers=4)
@@ -463,22 +503,36 @@ def extract_feats(model, split, device, bs=64, in_dtype=None, script="?",
     hook = HookCls(model)
     for x, yb in loader:
         x = x.to(dev_model)
-        if in_dtype is not None and dev_model.type == "cuda":
+        if in_dtype is not None and dev_model.type == "cuda" \
+                and not cast_inputs:
             with torch.autocast(dev_model.type, dtype=in_dtype):
                 lg = model(x)
         else:
             if in_dtype is not None:
                 x = x.to(in_dtype)
             lg = model(x)
+        if hasattr(hook, "finalize"):
+            hook.finalize()   # FX gap-from-proj fallback (P3RepHook only)
         logits_l.append(lg.detach().float().cpu())
-        cls_l.append(hook.cls.detach().float().cpu())
-        pen_l.append(hook.penult.detach().float().cpu())
-        gap_l.append(hook.gap.detach().float().cpu())
+        for name, lst in (("cls", cls_l), ("penult", pen_l), ("gap", gap_l)):
+            v = getattr(hook, name, None)
+            if v is not None:
+                lst.append(v.detach().float().cpu())
         ys.append(yb.numpy())
     hook.remove()
-    cat = lambda ls: torch.cat(ls)          # noqa: E731
-    feats = {"cls": cat(cls_l), "penult": cat(pen_l), "gap": cat(gap_l),
-             "concat": torch.cat([cat(cls_l), cat(gap_l)], dim=1)}
+    cat = lambda ls: torch.cat(ls)
+    # Reps whose hook never fired (FX functionalization) are simply
+    # absent from feats; ood_fold_metrics computes over present reps and
+    # the caller records the missing ones as N/A (never silently dropped)
+    feats = {}
+    if cls_l:
+        feats["cls"] = cat(cls_l)
+    if pen_l:
+        feats["penult"] = cat(pen_l)
+    if gap_l:
+        feats["gap"] = cat(gap_l)
+    if cls_l and gap_l:
+        feats["concat"] = torch.cat([cat(cls_l), cat(gap_l)], dim=1)
     return cat(logits_l), feats, np.concatenate(ys)
 
 
@@ -491,21 +545,33 @@ def ood_fold_metrics(feats, ys9, logits, held_idx, keep):
     va_mask = ys9["valid"] != held_idx
     tr_y = np.array([keep.index(CLASSES[i]) for i in ys9["train"][tr_mask]])
     va_y = np.array([keep.index(CLASSES[i]) for i in ys9["valid"][va_mask]])
-    train_feats = {r: feats["train"][r][tr_mask] for r in REPS}
-    valid_feats = {r: feats["valid"][r][va_mask] for r in REPS}
-    test_feats = {r: feats["test"][r] for r in REPS}
+    # FX graph-mode functionalizes the SE module -> gap/concat hooks never
+    # fire (probe evidence: p3_ood_probe.json). Variants may supply a
+    # SUBSET of REPS; metrics are computed for the reps present, and the
+    # missing ones are reported as N/A (recorded, never silently dropped).
+    reps = [r for r in REPS
+            if r in feats.get("train", {}) and feats["train"][r] is not None]
+    train_feats = {r: feats["train"][r][tr_mask] for r in reps}
+    valid_feats = {r: feats["valid"][r][va_mask] for r in reps}
+    test_feats = {r: feats["test"][r] for r in reps}
     te_y9 = ys9["test"]
     unknown = (te_y9 == held_idx).astype(int)
     known_mask = unknown == 0
     true8 = np.array([keep.index(CLASSES[i]) if i != held_idx else -1
                        for i in te_y9])
-    known_acc = float((logits.argmax(1).numpy()[known_mask]
-                       == true8[known_mask]).mean())
+    if logits is not None:
+        known_acc = float((logits.argmax(1).numpy()[known_mask]
+                           == true8[known_mask]).mean())
+        known_acc = round(known_acc, 4)
+    else:
+        # logits not available (P2 cache path) -> caller cites P2's
+        # stored per-fold known_class_accuracy instead
+        known_acc = None
     fold = {"held_out": CLASSES[held_idx], "n_known_test": int(known_mask.sum()),
             "n_unknown_test": int(unknown.sum()),
-            "known_class_accuracy": round(known_acc, 4)}
+            "known_class_accuracy": known_acc}
     dump = {"y_test": te_y9, "y_valid": ys9["valid"], "held_idx": held_idx}
-    for r in REPS:
+    for r in reps:
         means, P = fit_maha(train_feats[r], tr_y, len(keep))
         bank = train_feats[r]
         for split, fts in (("test", test_feats[r]), ("valid", valid_feats[r])):

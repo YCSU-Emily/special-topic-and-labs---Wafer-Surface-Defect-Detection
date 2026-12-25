@@ -1,0 +1,1679 @@
+{
+ "experiment": "P3 final test evaluation (single pass)",
+ "frozen_at": "2026-12-25T14:04:48",
+ "git_head": "2e63778",
+ "thresholds": {
+  "source": "design doc §13 (P3.2/P3.3) + authorization §12; frozen BEFORE any test evaluation",
+  "classification_accuracy_min_drop_pp": 0.5,
+  "classification_macro_f1_min_drop": 0.005,
+  "classification_worst_recall_min_drop": 0.01,
+  "ood_maha_cls_auroc_mean_min": 0.8698,
+  "ood_maha_cls_tpr_at_fpr5_mean_min": 0.5754,
+  "latency_degradation_max_pct": 5.0,
+  "e0_test_consistency_targets": {
+   "accuracy": 0.9858,
+   "macro_f1": 0.9857,
+   "ood_auroc_mean": 0.8798,
+   "ood_tpr_fpr5_mean": 0.5954,
+   "source": "p1_input_sizes.json / Phase 3 / P2 aggregate"
+  }
+ },
+ "results": {
+  "fp32_baseline": {
+   "accuracy": 0.9858,
+   "macro_f1": 0.9857,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9744,
+    "Edge-Ring": 1.0,
+    "Local": 0.9872,
+    "Near-Full": 0.9744,
+    "Normal": 1.0,
+    "Random": 0.9359,
+    "Scratch": 1.0
+   },
+   "worst_class_recall": 0.9359,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     76,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     77,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     76,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     2,
+     73,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78
+    ]
+   ],
+   "n": 702,
+   "device": "cuda",
+   "compute_dtype": "fp32-weights",
+   "integrity_random_batch": {
+    "finite": true,
+    "logit_absmax": 4.3442
+   },
+   "eval_seconds": 1.4,
+   "nan_inf_logits": 0
+  },
+  "e1a_fp16_cast": {
+   "accuracy": 0.9858,
+   "macro_f1": 0.9857,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9744,
+    "Edge-Ring": 1.0,
+    "Local": 0.9872,
+    "Near-Full": 0.9744,
+    "Normal": 1.0,
+    "Random": 0.9359,
+    "Scratch": 1.0
+   },
+   "worst_class_recall": 0.9359,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     76,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     77,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     76,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     2,
+     73,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78
+    ]
+   ],
+   "n": 702,
+   "prediction_agreement_with_ref": 1.0,
+   "logit_mae_vs_ref": 0.001454,
+   "logit_max_abs_diff_vs_ref": 0.015129,
+   "device": "cuda",
+   "compute_dtype": "torch.float16",
+   "integrity_random_batch": {
+    "finite": true,
+    "logit_absmax": 4.418
+   },
+   "eval_seconds": 1.4,
+   "nan_inf_logits": 0
+  },
+  "e1b_bf16_cast": {
+   "accuracy": 0.9858,
+   "macro_f1": 0.9857,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9744,
+    "Edge-Ring": 1.0,
+    "Local": 0.9872,
+    "Near-Full": 0.9744,
+    "Normal": 1.0,
+    "Random": 0.9359,
+    "Scratch": 1.0
+   },
+   "worst_class_recall": 0.9359,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     76,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     77,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     76,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     2,
+     73,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78
+    ]
+   ],
+   "n": 702,
+   "prediction_agreement_with_ref": 1.0,
+   "logit_mae_vs_ref": 0.0082,
+   "logit_max_abs_diff_vs_ref": 0.071564,
+   "device": "cuda",
+   "compute_dtype": "torch.bfloat16",
+   "integrity_random_batch": {
+    "finite": true,
+    "logit_absmax": 4.4375
+   },
+   "eval_seconds": 1.1,
+   "nan_inf_logits": 0
+  },
+  "e1a_fp16_autocast": {
+   "accuracy": 0.9858,
+   "macro_f1": 0.9857,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9744,
+    "Edge-Ring": 1.0,
+    "Local": 0.9872,
+    "Near-Full": 0.9744,
+    "Normal": 1.0,
+    "Random": 0.9359,
+    "Scratch": 1.0
+   },
+   "worst_class_recall": 0.9359,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     76,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     77,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     76,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     2,
+     73,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78
+    ]
+   ],
+   "n": 702,
+   "prediction_agreement_with_ref": 1.0,
+   "logit_mae_vs_ref": 0.001315,
+   "logit_max_abs_diff_vs_ref": 0.015129,
+   "device": "cuda",
+   "compute_dtype": "torch.float16",
+   "integrity_random_batch": {
+    "finite": true,
+    "logit_absmax": 4.4385
+   },
+   "eval_seconds": 1.1,
+   "nan_inf_logits": 0
+  },
+  "e1b_bf16_autocast": {
+   "accuracy": 0.9858,
+   "macro_f1": 0.9857,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9744,
+    "Edge-Ring": 1.0,
+    "Local": 0.9872,
+    "Near-Full": 0.9744,
+    "Normal": 1.0,
+    "Random": 0.9359,
+    "Scratch": 1.0
+   },
+   "worst_class_recall": 0.9359,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     76,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     77,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     76,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     2,
+     73,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78
+    ]
+   ],
+   "n": 702,
+   "prediction_agreement_with_ref": 1.0,
+   "logit_mae_vs_ref": 0.007422,
+   "logit_max_abs_diff_vs_ref": 0.056166,
+   "device": "cuda",
+   "compute_dtype": "torch.bfloat16",
+   "integrity_random_batch": {
+    "finite": true,
+    "logit_absmax": 4.4284
+   },
+   "eval_seconds": 1.0,
+   "nan_inf_logits": 0
+  },
+  "e2a_dynamic_int8": {
+   "accuracy": 0.9858,
+   "macro_f1": 0.9857,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9744,
+    "Edge-Ring": 1.0,
+    "Local": 0.9872,
+    "Near-Full": 0.9744,
+    "Normal": 1.0,
+    "Random": 0.9359,
+    "Scratch": 1.0
+   },
+   "worst_class_recall": 0.9359,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     76,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     77,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     76,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     2,
+     73,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78
+    ]
+   ],
+   "n": 702,
+   "prediction_agreement_with_ref": 1.0,
+   "logit_mae_vs_ref": 0.026113,
+   "logit_max_abs_diff_vs_ref": 0.286111,
+   "device": "cpu",
+   "compute_dtype": "fp32-weights",
+   "integrity_random_batch": {
+    "finite": true,
+    "logit_absmax": 4.4019
+   },
+   "eval_seconds": 10.2,
+   "nan_inf_logits": 0
+  },
+  "e2b_static_fx_full": {
+   "accuracy": 0.9843,
+   "macro_f1": 0.9843,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9744,
+    "Edge-Ring": 0.9872,
+    "Local": 0.9872,
+    "Near-Full": 0.9744,
+    "Normal": 1.0,
+    "Random": 0.9359,
+    "Scratch": 1.0
+   },
+   "worst_class_recall": 0.9359,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     76,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     77,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     77,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     76,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     2,
+     73,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78
+    ]
+   ],
+   "n": 702,
+   "prediction_agreement_with_ref": 0.9986,
+   "logit_mae_vs_ref": 0.068477,
+   "logit_max_abs_diff_vs_ref": 0.579083,
+   "device": "cpu",
+   "compute_dtype": "fp32-weights",
+   "integrity_random_batch": {
+    "finite": true,
+    "logit_absmax": 6.0847
+   },
+   "eval_seconds": 26.7,
+   "nan_inf_logits": 0
+  },
+  "e2b_static_fx_conv_only": {
+   "accuracy": 0.9843,
+   "macro_f1": 0.9843,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9744,
+    "Edge-Ring": 0.9872,
+    "Local": 0.9872,
+    "Near-Full": 0.9744,
+    "Normal": 1.0,
+    "Random": 0.9359,
+    "Scratch": 1.0
+   },
+   "worst_class_recall": 0.9359,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     76,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     77,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     77,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     76,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     2,
+     73,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78
+    ]
+   ],
+   "n": 702,
+   "prediction_agreement_with_ref": 0.9986,
+   "logit_mae_vs_ref": 0.012608,
+   "logit_max_abs_diff_vs_ref": 0.303194,
+   "device": "cpu",
+   "compute_dtype": "fp32-weights",
+   "integrity_random_batch": {
+    "finite": true,
+    "logit_absmax": 6.1665
+   },
+   "eval_seconds": 25.7,
+   "nan_inf_logits": 0
+  },
+  "e3_pruned_conv_10pct_ft": {
+   "accuracy": 0.9929,
+   "macro_f1": 0.9929,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9872,
+    "Edge-Ring": 1.0,
+    "Local": 0.9872,
+    "Near-Full": 1.0,
+    "Normal": 1.0,
+    "Random": 0.9615,
+    "Scratch": 1.0
+   },
+   "worst_class_recall": 0.9615,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     77,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     77,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     75,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78
+    ]
+   ],
+   "n": 702,
+   "prediction_agreement_with_ref": 0.9929,
+   "logit_mae_vs_ref": 0.602396,
+   "logit_max_abs_diff_vs_ref": 4.319711,
+   "device": "cuda",
+   "compute_dtype": "fp32-weights",
+   "integrity_random_batch": {
+    "finite": true,
+    "logit_absmax": 4.0197
+   },
+   "eval_seconds": 1.1,
+   "nan_inf_logits": 0
+  },
+  "e4a_pruned_fp16": {
+   "accuracy": 0.9929,
+   "macro_f1": 0.9929,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9872,
+    "Edge-Ring": 1.0,
+    "Local": 0.9872,
+    "Near-Full": 1.0,
+    "Normal": 1.0,
+    "Random": 0.9615,
+    "Scratch": 1.0
+   },
+   "worst_class_recall": 0.9615,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     77,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     77,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     75,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78
+    ]
+   ],
+   "n": 702,
+   "prediction_agreement_with_ref": 0.9929,
+   "logit_mae_vs_ref": 0.602469,
+   "logit_max_abs_diff_vs_ref": 4.319193,
+   "device": "cuda",
+   "compute_dtype": "torch.float16",
+   "integrity_random_batch": {
+    "finite": true,
+    "logit_absmax": 4.0039
+   },
+   "eval_seconds": 1.0,
+   "nan_inf_logits": 0
+  },
+  "e4b_pruned_dynint8": {
+   "accuracy": 0.9929,
+   "macro_f1": 0.9929,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9872,
+    "Edge-Ring": 1.0,
+    "Local": 0.9872,
+    "Near-Full": 1.0,
+    "Normal": 1.0,
+    "Random": 0.9615,
+    "Scratch": 1.0
+   },
+   "worst_class_recall": 0.9615,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     77,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     77,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     75,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78
+    ]
+   ],
+   "n": 702,
+   "prediction_agreement_with_ref": 0.9929,
+   "logit_mae_vs_ref": 0.602832,
+   "logit_max_abs_diff_vs_ref": 4.352177,
+   "device": "cpu",
+   "compute_dtype": "fp32-weights",
+   "integrity_random_batch": {
+    "finite": true,
+    "logit_absmax": 4.0949
+   },
+   "eval_seconds": 10.1,
+   "nan_inf_logits": 0
+  },
+  "e4c_pruned_fxstatic": {
+   "accuracy": 0.9915,
+   "macro_f1": 0.9915,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9872,
+    "Edge-Ring": 1.0,
+    "Local": 0.9872,
+    "Near-Full": 1.0,
+    "Normal": 1.0,
+    "Random": 0.9615,
+    "Scratch": 0.9872
+   },
+   "worst_class_recall": 0.9615,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     77,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     77,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     0,
+     75,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     77
+    ]
+   ],
+   "n": 702,
+   "prediction_agreement_with_ref": 0.9915,
+   "logit_mae_vs_ref": 0.607192,
+   "logit_max_abs_diff_vs_ref": 4.271005,
+   "device": "cpu",
+   "compute_dtype": "fp32-weights",
+   "integrity_random_batch": {
+    "finite": true,
+    "logit_absmax": 5.3916
+   },
+   "eval_seconds": 24.3,
+   "nan_inf_logits": 0
+  },
+  "_fp32_consistency": {
+   "target_accuracy": 0.9858,
+   "measured_accuracy": 0.9858,
+   "target_macro_f1": 0.9857,
+   "measured_macro_f1": 0.9857,
+   "accuracy_matches": true,
+   "note": "MHA fastpath disabled globally in P3 (needed for dynamic-INT8 variants); any tiny numeric deviation vs P1/P3 is recorded, not hidden"
+  }
+ },
+ "acceptance": {
+  "e1a_fp16_cast": {
+   "accuracy_drop_pp": 0.0,
+   "accuracy_ok": true,
+   "macro_f1_drop": 0.0,
+   "macro_f1_ok": true,
+   "worst_recall_drop": 0.0,
+   "worst_recall_ok": true,
+   "classification_verdict": "PASS"
+  },
+  "e1b_bf16_cast": {
+   "accuracy_drop_pp": 0.0,
+   "accuracy_ok": true,
+   "macro_f1_drop": 0.0,
+   "macro_f1_ok": true,
+   "worst_recall_drop": 0.0,
+   "worst_recall_ok": true,
+   "classification_verdict": "PASS"
+  },
+  "e1a_fp16_autocast": {
+   "accuracy_drop_pp": 0.0,
+   "accuracy_ok": true,
+   "macro_f1_drop": 0.0,
+   "macro_f1_ok": true,
+   "worst_recall_drop": 0.0,
+   "worst_recall_ok": true,
+   "classification_verdict": "PASS"
+  },
+  "e1b_bf16_autocast": {
+   "accuracy_drop_pp": 0.0,
+   "accuracy_ok": true,
+   "macro_f1_drop": 0.0,
+   "macro_f1_ok": true,
+   "worst_recall_drop": 0.0,
+   "worst_recall_ok": true,
+   "classification_verdict": "PASS"
+  },
+  "e2a_dynamic_int8": {
+   "accuracy_drop_pp": 0.0,
+   "accuracy_ok": true,
+   "macro_f1_drop": 0.0,
+   "macro_f1_ok": true,
+   "worst_recall_drop": 0.0,
+   "worst_recall_ok": true,
+   "classification_verdict": "PASS"
+  },
+  "e2b_static_fx_full": {
+   "accuracy_drop_pp": 0.15,
+   "accuracy_ok": true,
+   "macro_f1_drop": 0.0014,
+   "macro_f1_ok": true,
+   "worst_recall_drop": 0.0,
+   "worst_recall_ok": true,
+   "classification_verdict": "PASS"
+  },
+  "e2b_static_fx_conv_only": {
+   "accuracy_drop_pp": 0.15,
+   "accuracy_ok": true,
+   "macro_f1_drop": 0.0014,
+   "macro_f1_ok": true,
+   "worst_recall_drop": 0.0,
+   "worst_recall_ok": true,
+   "classification_verdict": "PASS"
+  },
+  "e3_pruned_conv_10pct_ft": {
+   "accuracy_drop_pp": -0.71,
+   "accuracy_ok": true,
+   "macro_f1_drop": -0.0072,
+   "macro_f1_ok": true,
+   "worst_recall_drop": -0.0256,
+   "worst_recall_ok": true,
+   "classification_verdict": "PASS"
+  },
+  "e4a_pruned_fp16": {
+   "accuracy_drop_pp": -0.71,
+   "accuracy_ok": true,
+   "macro_f1_drop": -0.0072,
+   "macro_f1_ok": true,
+   "worst_recall_drop": -0.0256,
+   "worst_recall_ok": true,
+   "classification_verdict": "PASS"
+  },
+  "e4b_pruned_dynint8": {
+   "accuracy_drop_pp": -0.71,
+   "accuracy_ok": true,
+   "macro_f1_drop": -0.0072,
+   "macro_f1_ok": true,
+   "worst_recall_drop": -0.0256,
+   "worst_recall_ok": true,
+   "classification_verdict": "PASS"
+  },
+  "e4c_pruned_fxstatic": {
+   "accuracy_drop_pp": -0.57,
+   "accuracy_ok": true,
+   "macro_f1_drop": -0.0058,
+   "macro_f1_ok": true,
+   "worst_recall_drop": -0.0256,
+   "worst_recall_ok": true,
+   "classification_verdict": "PASS"
+  }
+ },
+ "total_seconds": 24.3,
+ "test_access_note": "one pass per variant, fixed order; access_log.jsonl contains the test entries with POST-FREEZE purpose"
+}

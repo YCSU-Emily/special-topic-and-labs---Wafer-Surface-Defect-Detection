@@ -1,0 +1,148 @@
+{
+ "variant": "pruned_ft",
+ "fold": "Normal",
+ "note": "E3-selected conv_10pct pruning applied per-fold with each fold's own importance masks + E3-protocol FT (deployable post-FT form); pre-FT acc recorded as diagnostic",
+ "dims": {
+  "c1": 29,
+  "c2": 58,
+  "c3": 86
+ },
+ "pre_ft_valid_acc": 0.9679,
+ "post_ft_best_valid_acc": 0.992,
+ "checkpoint": "/home/emily/Wafer_Defect_Project/project/phase4/p3/checkpoints/pruning/folds/ms_pruned_conv_10pct_ft_fold_Normal.pth",
+ "accounting": {
+  "quantized_modules": 0,
+  "total_parameters": 623698
+ },
+ "reps_captured": [
+  "cls",
+  "concat",
+  "gap",
+  "penult"
+ ],
+ "gap_source": "se hook",
+ "fold_metrics": {
+  "held_out": "Normal",
+  "n_known_test": 624,
+  "n_unknown_test": 78,
+  "known_class_accuracy": 0.9904,
+  "auroc_cls_maha": 0.6391,
+  "aupr_cls_maha": 0.1766,
+  "fpr95_cls_maha": 0.4663,
+  "tpr_at_fpr5_cls_maha": 0.0641,
+  "thr_valid_cls_maha": 146.6994,
+  "auroc_cls_knn": 0.2039,
+  "aupr_cls_knn": 0.1114,
+  "fpr95_cls_knn": 0.984,
+  "tpr_at_fpr5_cls_knn": 0.0769,
+  "thr_valid_cls_knn": 1.7914,
+  "auroc_cls_cosine": 0.997,
+  "aupr_cls_cosine": 0.9582,
+  "fpr95_cls_cosine": 0.008,
+  "tpr_at_fpr5_cls_cosine": 1.0,
+  "thr_valid_cls_cosine": 0.0774,
+  "auroc_gap_maha": 0.9693,
+  "aupr_gap_maha": 0.7775,
+  "fpr95_gap_maha": 0.141,
+  "tpr_at_fpr5_gap_maha": 0.7308,
+  "thr_valid_gap_maha": 41.176,
+  "auroc_gap_knn": 0.7861,
+  "aupr_gap_knn": 0.2133,
+  "fpr95_gap_knn": 0.2228,
+  "tpr_at_fpr5_gap_knn": 0.0,
+  "thr_valid_gap_knn": 0.23,
+  "auroc_gap_cosine": 0.8536,
+  "aupr_gap_cosine": 0.2744,
+  "fpr95_gap_cosine": 0.2372,
+  "tpr_at_fpr5_gap_cosine": 0.0,
+  "thr_valid_gap_cosine": 0.0518,
+  "auroc_penult_maha": 0.5211,
+  "aupr_penult_maha": 0.204,
+  "fpr95_penult_maha": 0.7596,
+  "tpr_at_fpr5_penult_maha": 0.1282,
+  "thr_valid_penult_maha": 313.5731,
+  "auroc_penult_knn": 0.2247,
+  "aupr_penult_knn": 0.1187,
+  "fpr95_penult_knn": 0.9856,
+  "tpr_at_fpr5_penult_knn": 0.0769,
+  "thr_valid_penult_knn": 28.1228,
+  "auroc_penult_cosine": 0.997,
+  "aupr_penult_cosine": 0.9579,
+  "fpr95_penult_cosine": 0.008,
+  "tpr_at_fpr5_penult_cosine": 1.0,
+  "thr_valid_penult_cosine": 0.0796,
+  "auroc_concat_maha": 0.8752,
+  "aupr_concat_maha": 0.3382,
+  "fpr95_concat_maha": 0.1587,
+  "tpr_at_fpr5_concat_maha": 0.0769,
+  "thr_valid_concat_maha": 158.4572,
+  "auroc_concat_knn": 0.2,
+  "aupr_concat_knn": 0.1108,
+  "fpr95_concat_knn": 0.984,
+  "tpr_at_fpr5_concat_knn": 0.0769,
+  "thr_valid_concat_knn": 1.8189,
+  "auroc_concat_cosine": 0.997,
+  "aupr_concat_cosine": 0.9593,
+  "fpr95_concat_cosine": 0.008,
+  "tpr_at_fpr5_concat_cosine": 1.0,
+  "thr_valid_concat_cosine": 0.0817
+ },
+ "per_class_cls_maha": {
+  "threshold_valid_q95": 146.6994,
+  "known": {
+   "Center": {
+    "n": 78,
+    "mean_score": 89.6863,
+    "flag_rate_at_thr": 0.1282
+   },
+   "Donut": {
+    "n": 78,
+    "mean_score": 56.5542,
+    "flag_rate_at_thr": 0.0385
+   },
+   "Edge-Loc": {
+    "n": 78,
+    "mean_score": 61.3543,
+    "flag_rate_at_thr": 0.0385
+   },
+   "Edge-Ring": {
+    "n": 78,
+    "mean_score": 24.3214,
+    "flag_rate_at_thr": 0.0128
+   },
+   "Local": {
+    "n": 78,
+    "mean_score": 71.6114,
+    "flag_rate_at_thr": 0.0385
+   },
+   "Near-Full": {
+    "n": 78,
+    "mean_score": 58.0393,
+    "flag_rate_at_thr": 0.0385
+   },
+   "Random": {
+    "n": 78,
+    "mean_score": 76.9989,
+    "flag_rate_at_thr": 0.1154
+   },
+   "Scratch": {
+    "n": 78,
+    "mean_score": 46.7884,
+    "flag_rate_at_thr": 0.0385
+   }
+  },
+  "unknown": {
+   "n": 78,
+   "mean_score": 87.2702,
+   "flag_rate_at_thr": 0.0641
+  }
+ },
+ "drift_vs_fp32": {
+  "cos_mean": 0.982806,
+  "cos_min": 0.845118,
+  "spearman_scores": 0.923586,
+  "score_mean_shift": -5.551567,
+  "score_std_ratio": 0.820298
+ },
+ "seconds": 150.3
+}

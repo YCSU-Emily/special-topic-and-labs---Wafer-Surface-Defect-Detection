@@ -42,3 +42,314 @@
 {"t": "2026-12-25T13:56:03", "script": "p3_e4_combined", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
 {"t": "2026-12-25T13:56:13", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
 {"t": "2026-12-25T13:56:35", "script": "p3_e4_combined", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:08:18", "script": "p3_classification_eval", "split": "test", "purpose": "POST-FREEZE single-pass test evaluation (12 frozen variants, fixed order)", "n_files": 702}
+{"t": "2026-12-25T14:08:18", "script": "p3_classification_eval", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:09:36", "script": "p3_classification_eval", "split": "test", "purpose": "POST-FREEZE single-pass test evaluation (12 frozen variants, fixed order)", "n_files": 702}
+{"t": "2026-12-25T14:09:37", "script": "p3_classification_eval", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:09:38", "script": "p3_classification_eval", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:09:39", "script": "p3_classification_eval", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:09:40", "script": "p3_classification_eval", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:09:41", "script": "p3_classification_eval", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:09:51", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T14:10:14", "script": "p3_classification_eval", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:10:18", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T14:10:39", "script": "p3_classification_eval", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:10:43", "script": "p3_classification_eval", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:10:45", "script": "p3_classification_eval", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:10:46", "script": "p3_classification_eval", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:11:40", "script": "p3_classification_eval", "split": "test", "purpose": "POST-FREEZE single-pass test evaluation (12 frozen variants, fixed order)", "n_files": 702}
+{"t": "2026-12-25T14:11:40", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T14:12:01", "script": "p3_classification_eval", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:15:03", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T14:17:22", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T14:40:00", "script": "smoke", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:40:01", "script": "smoke", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:40:11", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T14:40:32", "script": "smoke", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:42:01", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T14:42:22", "script": "smoke", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:42:25", "script": "smoke", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:42:46", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:42:53", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:42:59", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:43:00", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:43:01", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:43:02", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:43:04", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:43:10", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:43:11", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:49:53", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:49:59", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:50:01", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:50:02", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:50:08", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:50:09", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:50:10", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:50:17", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:50:18", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:50:19", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:50:24", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:50:25", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:50:27", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:50:32", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:50:33", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:50:34", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:50:40", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:50:41", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:50:42", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:50:48", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:50:49", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:50:50", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:50:55", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:50:56", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:50:57", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:51:04", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:51:05", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:51:06", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:51:12", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:51:13", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:51:14", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:51:21", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:51:22", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:51:23", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:51:29", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:51:30", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:51:31", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:51:38", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:51:39", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:51:40", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:51:46", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:51:47", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:51:49", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:51:55", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:51:55", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:51:57", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:52:04", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:52:05", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:52:06", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:52:12", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:52:13", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:52:14", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:52:21", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:52:22", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:52:23", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:53:43", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:53:52", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:54:01", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:55:14", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:55:23", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:55:32", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:56:46", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:56:54", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:57:03", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:58:18", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:58:27", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:58:36", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T14:59:48", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T14:59:57", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:00:06", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:01:21", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:01:31", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:01:41", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:01:44", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "pruned-fold finetune loader (8-class subset, train-only)", "n_files": 5607}
+{"t": "2026-12-25T15:01:44", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "pruned-fold finetune best-selection", "n_files": 702}
+{"t": "2026-12-25T15:02:31", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "pruned-fold finetune loader (8-class subset, train-only)", "n_files": 5607}
+{"t": "2026-12-25T15:02:31", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "pruned-fold finetune best-selection", "n_files": 702}
+{"t": "2026-12-25T15:03:32", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:03:47", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:04:03", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:05:36", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:05:50", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:05:52", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:05:57", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "pruned-fold finetune loader (8-class subset, train-only)", "n_files": 5607}
+{"t": "2026-12-25T15:05:57", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "pruned-fold finetune best-selection", "n_files": 702}
+{"t": "2026-12-25T15:06:11", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:06:25", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:06:40", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:08:44", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:08:59", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:08:59", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:09:14", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:09:15", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:09:16", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:09:23", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "pruned-fold finetune loader (8-class subset, train-only)", "n_files": 5607}
+{"t": "2026-12-25T15:09:23", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "pruned-fold finetune best-selection", "n_files": 702}
+{"t": "2026-12-25T15:10:02", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:11:01", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:11:09", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:11:18", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:11:56", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:12:03", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:12:08", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:12:10", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:12:15", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "pruned-fold finetune loader (8-class subset, train-only)", "n_files": 5607}
+{"t": "2026-12-25T15:12:15", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "pruned-fold finetune best-selection", "n_files": 702}
+{"t": "2026-12-25T15:13:07", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:13:14", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:13:24", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:14:09", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:14:42", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:14:54", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:14:57", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:15:03", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "pruned-fold finetune loader (8-class subset, train-only)", "n_files": 5607}
+{"t": "2026-12-25T15:15:03", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "pruned-fold finetune best-selection", "n_files": 702}
+{"t": "2026-12-25T15:15:07", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:15:15", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:15:23", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:16:12", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:17:15", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:17:24", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:17:26", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:17:33", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:17:38", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:17:40", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:17:45", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "pruned-fold finetune loader (8-class subset, train-only)", "n_files": 5607}
+{"t": "2026-12-25T15:17:45", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "pruned-fold finetune best-selection", "n_files": 702}
+{"t": "2026-12-25T15:18:17", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:19:19", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:19:28", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:19:35", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:20:15", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:20:22", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:20:27", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:20:30", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:20:35", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "pruned-fold finetune loader (8-class subset, train-only)", "n_files": 5607}
+{"t": "2026-12-25T15:20:35", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "pruned-fold finetune best-selection", "n_files": 702}
+{"t": "2026-12-25T15:21:21", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:21:28", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:21:35", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:22:15", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:22:48", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:23:00", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:23:01", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:23:05", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:23:05", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "pruned-fold finetune loader (8-class subset, train-only)", "n_files": 5607}
+{"t": "2026-12-25T15:23:05", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "pruned-fold finetune best-selection", "n_files": 702}
+{"t": "2026-12-25T15:23:12", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:23:18", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:23:55", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:24:46", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:24:53", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:24:59", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:25:10", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:25:21", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:25:23", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:25:28", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "pruned-fold finetune loader (8-class subset, train-only)", "n_files": 5607}
+{"t": "2026-12-25T15:25:28", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "pruned-fold finetune best-selection", "n_files": 702}
+{"t": "2026-12-25T15:25:39", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:26:25", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:26:30", "script": "phase4/p3/scripts/p3_ood_eval.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:27:05", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:27:10", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:27:11", "script": "phase4/p3/scripts/p3_ood_eval_pruned.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:29:47", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:29:52", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:29:53", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:29:54", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:29:59", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:29:59", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:30:00", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:30:05", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:30:06", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:30:07", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:30:12", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:30:13", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:30:14", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:30:18", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:30:19", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:30:20", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:30:25", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:30:26", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:30:27", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:30:32", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:30:32", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:30:33", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:30:38", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:30:39", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:30:40", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:30:45", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:30:46", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:30:47", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:31:48", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:31:56", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:32:03", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:33:02", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:33:10", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:33:17", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:34:15", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:34:23", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:34:30", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:35:28", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:35:36", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:35:43", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:36:41", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:36:49", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:36:56", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:37:55", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:38:02", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:38:09", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:39:07", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:39:15", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:39:22", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:40:20", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:40:28", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:40:35", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:41:33", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:41:40", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:41:48", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:42:04", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:42:24", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:42:27", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:42:30", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:42:45", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:43:05", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:43:08", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:43:11", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:43:27", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:43:47", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:43:50", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:43:53", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:44:08", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:44:28", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:44:31", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:44:34", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:44:49", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:45:09", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:45:12", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:45:15", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:45:30", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:45:51", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:45:54", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:45:56", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:46:12", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:46:32", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:46:35", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:46:38", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:46:53", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:47:14", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:47:16", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:47:19", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:47:35", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "train", "purpose": "ImageFolder load", "n_files": 5607}
+{"t": "2026-12-25T15:47:55", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "valid", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:47:58", "script": "phase4/p3/scripts/p3_ood_eval_pruned_combo.py", "split": "test", "purpose": "ImageFolder load", "n_files": 702}
+{"t": "2026-12-25T15:51:25", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:52:29", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:53:30", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:56:01", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:57:06", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:58:01", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T15:59:36", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T16:00:39", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T16:03:59", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T16:04:30", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T16:04:41", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T16:05:39", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T16:12:05", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T16:13:06", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T16:18:27", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T16:25:19", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T16:25:36", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T16:25:53", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T16:29:22", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T16:29:39", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}
+{"t": "2026-12-25T16:29:56", "script": "calibration", "split": "train", "purpose": "calibration loader (manifest)", "n_files": 1026}

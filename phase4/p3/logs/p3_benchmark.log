@@ -1,0 +1,172 @@
+=== gpu_eager session 1 ===
+[p3 15:49:26] fp32_baseline_bs1: median=0.7758ms p95=0.8564ms thr=1290.7img/s compile=0.19s peak=47.3MiB
+[p3 15:49:26] fp32_baseline_bs8: median=0.7903ms p95=0.9794ms thr=9646.9img/s compile=0.07s peak=143.1MiB
+[p3 15:49:26] fp32_baseline_bs16: median=1.5247ms p95=1.7068ms thr=10377.3img/s compile=0.01s peak=239.7MiB
+[p3 15:49:27] fp32_baseline_bs32: median=3.0887ms p95=3.3986ms thr=10314.5img/s compile=0.0s peak=444.8MiB
+[p3 15:49:27] e1a_fp16_cast_bs1: median=0.787ms p95=0.8996ms thr=1307.5img/s compile=0.14s peak=40.4MiB
+[p3 15:49:28] e1a_fp16_cast_bs8: median=0.8322ms p95=0.9332ms thr=9681.9img/s compile=0.01s peak=91.7MiB
+[p3 15:49:28] e1a_fp16_cast_bs16: median=0.827ms p95=1.0405ms thr=18825.0img/s compile=0.01s peak=149.9MiB
+[p3 15:49:28] e1a_fp16_cast_bs32: median=1.6984ms p95=1.8901ms thr=19095.2img/s compile=0.01s peak=262.9MiB
+[p3 15:49:29] e1b_bf16_cast_bs1: median=0.7894ms p95=0.9689ms thr=1251.6img/s compile=0.11s peak=40.4MiB
+[p3 15:49:29] e1b_bf16_cast_bs8: median=0.8081ms p95=0.8783ms thr=9851.1img/s compile=0.01s peak=91.7MiB
+[p3 15:49:29] e1b_bf16_cast_bs16: median=0.8349ms p95=1.4575ms thr=17497.2img/s compile=0.01s peak=149.9MiB
+[p3 15:49:29] e1b_bf16_cast_bs32: median=1.6755ms p95=2.0259ms thr=18814.0img/s compile=0.01s peak=262.9MiB
+[p3 15:49:30] e1a_fp16_autocast_bs1: median=1.1222ms p95=1.2284ms thr=888.4img/s compile=0.0s peak=41.9MiB
+[p3 15:49:30] e1a_fp16_autocast_bs8: median=1.1629ms p95=1.3094ms thr=6828.2img/s compile=0.0s peak=95.2MiB
+[p3 15:49:30] e1a_fp16_autocast_bs16: median=1.171ms p95=1.2705ms thr=13687.6img/s compile=0.0s peak=153.9MiB
+[p3 15:49:31] e1a_fp16_autocast_bs32: median=1.7456ms p95=2.0116ms thr=18089.3img/s compile=0.0s peak=273.3MiB
+[p3 15:49:31] e1b_bf16_autocast_bs1: median=1.1231ms p95=1.2191ms thr=887.6img/s compile=0.0s peak=41.9MiB
+[p3 15:49:32] e1b_bf16_autocast_bs8: median=1.2342ms p95=1.5576ms thr=6295.7img/s compile=0.0s peak=95.2MiB
+[p3 15:49:32] e1b_bf16_autocast_bs16: median=1.1819ms p95=1.3291ms thr=13455.3img/s compile=0.0s peak=153.9MiB
+[p3 15:49:32] e1b_bf16_autocast_bs32: median=1.8285ms p95=1.9829ms thr=17663.0img/s compile=0.0s peak=273.3MiB
+[p3 15:49:33] e3_pruned_conv_10pct_ft_bs1: median=0.8227ms p95=0.931ms thr=1206.2img/s compile=0.03s peak=46.0MiB
+[p3 15:49:33] e3_pruned_conv_10pct_ft_bs8: median=0.8743ms p95=0.9803ms thr=9111.4img/s compile=0.0s peak=127.8MiB
+[p3 15:49:33] e3_pruned_conv_10pct_ft_bs16: median=1.4526ms p95=1.6943ms thr=10844.8img/s compile=0.0s peak=221.2MiB
+[p3 15:49:34] e3_pruned_conv_10pct_ft_bs32: median=3.0384ms p95=3.2811ms thr=10561.6img/s compile=0.0s peak=408.0MiB
+[p3 15:49:34] e4a_pruned_fp16_bs1: median=0.815ms p95=0.8938ms thr=1230.6img/s compile=0.01s peak=39.7MiB
+[p3 15:49:34] e4a_pruned_fp16_bs8: median=0.864ms p95=0.9565ms thr=9202.2img/s compile=0.01s peak=85.5MiB
+[p3 15:49:35] e4a_pruned_fp16_bs16: median=0.8291ms p95=1.0709ms thr=18157.1img/s compile=0.01s peak=137.7MiB
+[p3 15:49:35] e4a_pruned_fp16_bs32: median=1.511ms p95=1.7913ms thr=20247.4img/s compile=0.0s peak=242.2MiB
+[p3 15:49:35] saved /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_gpu_eager_session1.json (28 rows, 0 err)
+=== gpu_eager session 2 ===
+[p3 15:49:39] fp32_baseline_bs1: median=0.7866ms p95=0.8611ms thr=1271.9img/s compile=0.21s peak=47.3MiB
+[p3 15:49:39] fp32_baseline_bs8: median=0.8485ms p95=0.9521ms thr=9378.8img/s compile=0.01s peak=143.1MiB
+[p3 15:49:39] fp32_baseline_bs16: median=1.5292ms p95=1.7184ms thr=10366.7img/s compile=0.01s peak=239.7MiB
+[p3 15:49:40] fp32_baseline_bs32: median=3.1219ms p95=3.3503ms thr=10282.9img/s compile=0.0s peak=444.8MiB
+[p3 15:49:41] e1a_fp16_cast_bs1: median=0.7757ms p95=0.8603ms thr=1297.5img/s compile=0.14s peak=40.4MiB
+[p3 15:49:41] e1a_fp16_cast_bs8: median=0.8053ms p95=0.9088ms thr=9878.2img/s compile=0.01s peak=91.7MiB
+[p3 15:49:41] e1a_fp16_cast_bs16: median=0.8268ms p95=1.0658ms thr=18403.8img/s compile=0.0s peak=149.9MiB
+[p3 15:49:41] e1a_fp16_cast_bs32: median=1.6373ms p95=1.8288ms thr=19215.3img/s compile=0.0s peak=262.9MiB
+[p3 15:49:42] e1b_bf16_cast_bs1: median=0.7538ms p95=0.8385ms thr=1328.6img/s compile=0.11s peak=40.4MiB
+[p3 15:49:42] e1b_bf16_cast_bs8: median=0.801ms p95=0.9051ms thr=9939.6img/s compile=0.01s peak=91.7MiB
+[p3 15:49:42] e1b_bf16_cast_bs16: median=0.8301ms p95=1.038ms thr=18554.2img/s compile=0.0s peak=149.9MiB
+[p3 15:49:43] e1b_bf16_cast_bs32: median=1.6471ms p95=1.8894ms thr=19065.9img/s compile=0.01s peak=262.9MiB
+[p3 15:49:43] e1a_fp16_autocast_bs1: median=1.118ms p95=1.1971ms thr=897.8img/s compile=0.0s peak=41.9MiB
+[p3 15:49:43] e1a_fp16_autocast_bs8: median=1.1397ms p95=1.2191ms thr=7011.5img/s compile=0.0s peak=95.2MiB
+[p3 15:49:44] e1a_fp16_autocast_bs16: median=1.1666ms p95=1.7265ms thr=13659.3img/s compile=0.0s peak=153.9MiB
+[p3 15:49:44] e1a_fp16_autocast_bs32: median=1.7432ms p95=2.0553ms thr=17905.7img/s compile=0.0s peak=273.3MiB
+[p3 15:49:44] e1b_bf16_autocast_bs1: median=1.1195ms p95=1.195ms thr=894.7img/s compile=0.0s peak=41.9MiB
+[p3 15:49:45] e1b_bf16_autocast_bs8: median=1.1722ms p95=1.2478ms thr=6865.5img/s compile=0.0s peak=95.2MiB
+[p3 15:49:45] e1b_bf16_autocast_bs16: median=1.1177ms p95=1.2496ms thr=14239.2img/s compile=0.0s peak=153.9MiB
+[p3 15:49:45] e1b_bf16_autocast_bs32: median=1.6828ms p95=1.9355ms thr=18233.7img/s compile=0.0s peak=273.3MiB
+[p3 15:49:46] e3_pruned_conv_10pct_ft_bs1: median=0.804ms p95=0.9038ms thr=1242.2img/s compile=0.03s peak=46.0MiB
+[p3 15:49:46] e3_pruned_conv_10pct_ft_bs8: median=0.8085ms p95=0.9739ms thr=9419.0img/s compile=0.0s peak=127.8MiB
+[p3 15:49:46] e3_pruned_conv_10pct_ft_bs16: median=1.3678ms p95=1.6136ms thr=11193.8img/s compile=0.0s peak=221.2MiB
+[p3 15:49:47] e3_pruned_conv_10pct_ft_bs32: median=3.0412ms p95=3.2621ms thr=10513.0img/s compile=0.0s peak=408.0MiB
+[p3 15:49:47] e4a_pruned_fp16_bs1: median=0.7973ms p95=0.8724ms thr=1253.4img/s compile=0.01s peak=39.7MiB
+[p3 15:49:47] e4a_pruned_fp16_bs8: median=0.8518ms p95=0.9842ms thr=9235.6img/s compile=0.0s peak=85.5MiB
+[p3 15:49:48] e4a_pruned_fp16_bs16: median=0.8292ms p95=1.0934ms thr=17987.3img/s compile=0.01s peak=137.7MiB
+[p3 15:49:48] e4a_pruned_fp16_bs32: median=1.6102ms p95=1.8241ms thr=19799.2img/s compile=0.0s peak=242.2MiB
+[p3 15:49:48] saved /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_gpu_eager_session2.json (28 rows, 0 err)
+=== gpu_compile ===
+[p3 15:49:57] fp32_baseline_default_bs1: median=0.4468ms p95=0.5646ms thr=2187.9img/s compile=4.73s peak=42.7MiB
+[p3 15:50:02] fp32_baseline_default_bs8: median=0.6544ms p95=0.8582ms thr=11628.8img/s compile=4.75s peak=142.7MiB
+[p3 15:50:02] fp32_baseline_default_bs16: median=1.0976ms p95=1.3241ms thr=13923.1img/s compile=0.0s peak=190.7MiB
+[p3 15:50:02] fp32_baseline_default_bs32: median=2.3184ms p95=2.5719ms thr=13799.7img/s compile=0.0s peak=346.9MiB
+[p3 15:50:04] fp32_baseline_reduce-overhead_bs1: median=0.2516ms p95=0.3652ms thr=3826.2img/s compile=1.75s peak=3.0MiB
+[p3 15:50:08] fp32_baseline_reduce-overhead_bs8: median=0.5645ms p95=0.7664ms thr=13473.8img/s compile=3.38s peak=7.1MiB
+[p3 15:50:08] fp32_baseline_reduce-overhead_bs16: median=1.0339ms p95=1.3344ms thr=14409.8img/s compile=0.0s peak=11.7MiB
+[p3 15:50:09] fp32_baseline_reduce-overhead_bs32: median=2.2487ms p95=2.5216ms thr=14225.8img/s compile=0.0s peak=20.8MiB
+[p3 15:50:11] e3_pruned_conv_10pct_ft_default_bs1: median=0.5098ms p95=0.6257ms thr=1968.3img/s compile=2.04s peak=43.6MiB
+[p3 15:50:15] e3_pruned_conv_10pct_ft_default_bs8: median=0.6654ms p95=0.8568ms thr=11490.4img/s compile=3.7s peak=107.5MiB
+[p3 15:50:15] e3_pruned_conv_10pct_ft_default_bs16: median=1.0806ms p95=1.3235ms thr=14423.0img/s compile=0.0s peak=180.7MiB
+[p3 15:50:16] e3_pruned_conv_10pct_ft_default_bs32: median=2.3501ms p95=2.6343ms thr=13573.3img/s compile=0.0s peak=326.9MiB
+[p3 15:50:17] e3_pruned_conv_10pct_ft_reduce-overhead_bs1: median=0.2536ms p95=0.3673ms thr=3797.9img/s compile=1.8s peak=2.9MiB
+[p3 15:50:21] e3_pruned_conv_10pct_ft_reduce-overhead_bs8: median=0.5726ms p95=0.7847ms thr=13181.5img/s compile=3.48s peak=7.0MiB
+[p3 15:50:21] e3_pruned_conv_10pct_ft_reduce-overhead_bs16: median=0.9969ms p95=1.289ms thr=15138.5img/s compile=0.0s peak=11.6MiB
+[p3 15:50:22] e3_pruned_conv_10pct_ft_reduce-overhead_bs32: median=2.2126ms p95=2.3978ms thr=14473.7img/s compile=0.0s peak=20.7MiB
+[p3 15:50:26] e4a_pruned_fp16_default_bs1: median=0.488ms p95=0.5629ms thr=2059.3img/s compile=3.54s peak=37.9MiB
+[p3 15:50:30] e4a_pruned_fp16_default_bs8: median=0.4776ms p95=0.6046ms thr=16814.3img/s compile=4.57s peak=70.6MiB
+[p3 15:50:30] e4a_pruned_fp16_default_bs16: median=0.6042ms p95=0.8203ms thr=25103.1img/s compile=0.0s peak=107.9MiB
+[p3 15:50:31] e4a_pruned_fp16_default_bs32: median=1.1165ms p95=1.3282ms thr=27904.1img/s compile=0.0s peak=182.5MiB
+[p3 15:50:33] e4a_pruned_fp16_reduce-overhead_bs1: median=0.1447ms p95=0.1451ms thr=6912.6img/s compile=2.05s peak=1.5MiB
+[p3 15:50:36] e4a_pruned_fp16_reduce-overhead_bs8: median=0.3144ms p95=0.44ms thr=24377.4img/s compile=3.04s peak=3.5MiB
+[p3 15:50:36] e4a_pruned_fp16_reduce-overhead_bs16: median=0.5503ms p95=0.7765ms thr=27353.0img/s compile=0.0s peak=5.8MiB
+[p3 15:50:36] e4a_pruned_fp16_reduce-overhead_bs32: median=1.0364ms p95=1.3334ms thr=28475.8img/s compile=0.0s peak=10.4MiB
+[p3 15:50:36] saved /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_gpu_compile_session1.json (24 rows, 0 err)
+=== cpu session 1 ===
+[p3 15:50:41] launching cpu subprocess: __baseline
+[p3 15:50:44]   __baseline| [p3 15:50:43] cpu baseline RSS=793.0MiB (threads=14)
+[p3 15:50:44] launching cpu subprocess: cpu_fp32
+[p3 15:55:14]   cpu_fp32| [p3 15:53:18] cpu cpu_fp32/bs16: median=650.9864ms thr=33.9img/s (119.9s)
+[p3 15:55:14]   cpu_fp32| [p3 15:55:14] cpu cpu_fp32/bs32: median=371.6718ms thr=79.0img/s (66.8s)
+[p3 15:55:14]   cpu_fp32| [p3 15:55:14] saved /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_cpu_session1_cpu_fp32.json (peak_rss=1312.8MiB)
+[p3 15:55:14] launching cpu subprocess: cpu_dyn_int8
+[p3 15:59:34]   cpu_dyn_int8| [p3 15:57:28] cpu cpu_dyn_int8/bs16: median=508.3713ms thr=44.9img/s (99.5s)
+[p3 15:59:34]   cpu_dyn_int8| [p3 15:59:33] cpu cpu_dyn_int8/bs32: median=367.7207ms thr=71.2img/s (80.1s)
+[p3 15:59:34]   cpu_dyn_int8| [p3 15:59:33] saved /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_cpu_session1_cpu_dyn_int8.json (peak_rss=1365.1MiB)
+[p3 15:59:34] launching cpu subprocess: cpu_fx_full
+[p3 16:00:37]   cpu_fx_full| [p3 16:00:14] cpu cpu_fx_full/bs16: median=46.4109ms thr=340.9img/s (9.5s)
+[p3 16:00:37]   cpu_fx_full| [p3 16:00:36] cpu cpu_fx_full/bs32: median=109.3715ms thr=290.3img/s (16.6s)
+[p3 16:00:37]   cpu_fx_full| [p3 16:00:36] saved /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_cpu_session1_cpu_fx_full.json (peak_rss=1802.5MiB)
+[p3 16:00:37] launching cpu subprocess: cpu_fx_conv_only
+[p3 16:01:43]   cpu_fx_conv_only| [p3 16:01:19] cpu cpu_fx_conv_only/bs16: median=50.8677ms thr=312.9img/s (10.3s)
+[p3 16:01:43]   cpu_fx_conv_only| [p3 16:01:43] cpu cpu_fx_conv_only/bs32: median=118.4322ms thr=269.7img/s (17.8s)
+[p3 16:01:43]   cpu_fx_conv_only| [p3 16:01:43] saved /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_cpu_session1_cpu_fx_conv_only.json (peak_rss=1802.7MiB)
+[p3 16:01:43] launching cpu subprocess: cpu_pruned_fp32
+[p3 16:04:20]   cpu_pruned_fp32| [p3 16:02:53] cpu cpu_pruned_fp32/bs16: median=173.3925ms thr=91.7img/s (35.0s)
+[p3 16:04:20]   cpu_pruned_fp32| [p3 16:04:19] cpu cpu_pruned_fp32/bs32: median=360.7945ms thr=80.2img/s (67.3s)
+[p3 16:04:20]   cpu_pruned_fp32| [p3 16:04:19] saved /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_cpu_session1_cpu_pruned_fp32.json (peak_rss=1388.4MiB)
+[p3 16:04:20] launching cpu subprocess: cpu_pruned_dynint8
+[p3 16:04:26]   cpu_pruned_dynint8: FAILED rc=1
+: copying a param with shape torch.Size([29]) from checkpoint, the shape in current model is torch.Size([32]).
+	size mismatch for b2.0.weight: copying a param with shape torch.Size([58, 29, 3, 3]) from checkpoint, the shape in current model is torch.Size([64, 32, 3, 3]).
+	size mismatch for b2.0.bias: copying a param with shape torch.Size([58]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for b3.0.weight: copying a param with shape torch.Size([86, 58, 3, 3]) from checkpoint, the shape in current model is torch.Size([96, 64, 3, 3]).
+	size mismatch for b3.0.bias: copying a param with shape torch.Size([86]) from checkpoint, the shape in current model is torch.Size([96]).
+	size mismatch for b4.0.weight: copying a param with shape torch.Size([128, 86, 3, 3]) from checkpoint, the shape in current model is torch.Size([128, 96, 3, 3]).
+	size mismatch for lat2.weight: copying a param with shape torch.Size([128, 58, 1, 1]) from checkpoint, the shape in current model is torch.Size([128, 64, 1, 1]).
+	size mismatch for lat3.weight: copying a param with shape torch.Size([128, 86, 1, 1]) from checkpoint, the shape in current model is torch.Size([128, 96, 1, 1]).
+
+[p3 16:04:26] launching cpu subprocess: cpu_pruned_fxstatic
+[p3 16:07:19]   cpu_pruned_fxstatic| [p3 16:06:57] cpu cpu_pruned_fxstatic/bs16: median=46.7109ms thr=342.4img/s (9.3s)
+[p3 16:07:19]   cpu_pruned_fxstatic| [p3 16:07:18] cpu cpu_pruned_fxstatic/bs32: median=101.728ms thr=313.0img/s (15.4s)
+[p3 16:07:19]   cpu_pruned_fxstatic| [p3 16:07:18] saved /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_cpu_session1_cpu_pruned_fxstatic.json (peak_rss=1767.7MiB)
+[p3 16:07:19] CPU session 1 merged -> /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_cpu_session1.json
+=== cpu session 2 ===
+[p3 16:07:22] launching cpu subprocess: __baseline
+[p3 16:07:24]   __baseline| [p3 16:07:24] cpu baseline RSS=793.9MiB (threads=14)
+[p3 16:07:24] launching cpu subprocess: cpu_fp32
+[p3 16:09:47]   cpu_fp32| [p3 16:08:35] cpu cpu_fp32/bs16: median=184.5821ms thr=85.9img/s (37.4s)
+[p3 16:09:47]   cpu_fp32| [p3 16:09:47] cpu cpu_fp32/bs32: median=354.0076ms thr=89.8img/s (53.5s)
+[p3 16:09:47]   cpu_fp32| [p3 16:09:47] saved /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_cpu_session2_cpu_fp32.json (peak_rss=1369.2MiB)
+[p3 16:09:47] launching cpu subprocess: cpu_dyn_int8
+[p3 16:12:03]   cpu_dyn_int8| [p3 16:10:53] cpu cpu_dyn_int8/bs16: median=168.2051ms thr=93.5img/s (34.3s)
+[p3 16:12:03]   cpu_dyn_int8| [p3 16:12:03] cpu cpu_dyn_int8/bs32: median=344.0864ms thr=92.4img/s (52.0s)
+[p3 16:12:03]   cpu_dyn_int8| [p3 16:12:03] saved /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_cpu_session2_cpu_dyn_int8.json (peak_rss=1365.4MiB)
+[p3 16:12:03] launching cpu subprocess: cpu_fx_full
+[p3 16:13:04]   cpu_fx_full| [p3 16:12:42] cpu cpu_fx_full/bs16: median=46.9132ms thr=341.5img/s (9.4s)
+[p3 16:13:04]   cpu_fx_full| [p3 16:13:04] cpu cpu_fx_full/bs32: median=106.2955ms thr=300.9img/s (16.0s)
+[p3 16:13:04]   cpu_fx_full| [p3 16:13:04] saved /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_cpu_session2_cpu_fx_full.json (peak_rss=1802.8MiB)
+[p3 16:13:04] launching cpu subprocess: cpu_fx_conv_only
+[p3 16:14:07]   cpu_fx_conv_only| [p3 16:13:43] cpu cpu_fx_conv_only/bs16: median=48.1294ms thr=332.3img/s (9.6s)
+[p3 16:14:07]   cpu_fx_conv_only| [p3 16:14:06] cpu cpu_fx_conv_only/bs32: median=115.3548ms thr=277.2img/s (17.3s)
+[p3 16:14:07]   cpu_fx_conv_only| [p3 16:14:06] saved /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_cpu_session2_cpu_fx_conv_only.json (peak_rss=1802.1MiB)
+[p3 16:14:07] launching cpu subprocess: cpu_pruned_fp32
+[p3 16:16:14]   cpu_pruned_fp32| [p3 16:15:07] cpu cpu_pruned_fp32/bs16: median=151.9995ms thr=103.5img/s (31.1s)
+[p3 16:16:14]   cpu_pruned_fp32| [p3 16:16:13] cpu cpu_pruned_fp32/bs32: median=329.1115ms thr=96.8img/s (49.6s)
+[p3 16:16:14]   cpu_pruned_fp32| [p3 16:16:13] saved /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_cpu_session2_cpu_pruned_fp32.json (peak_rss=1341.7MiB)
+[p3 16:16:14] launching cpu subprocess: cpu_pruned_dynint8
+[p3 16:18:25]   cpu_pruned_dynint8| [p3 16:17:17] cpu cpu_pruned_dynint8/bs16: median=157.6352ms thr=100.7img/s (31.9s)
+[p3 16:18:25]   cpu_pruned_dynint8| [p3 16:18:24] cpu cpu_pruned_dynint8/bs32: median=330.1343ms thr=96.4img/s (49.8s)
+[p3 16:18:25]   cpu_pruned_dynint8| [p3 16:18:24] saved /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_cpu_session2_cpu_pruned_dynint8.json (peak_rss=1336.2MiB)
+[p3 16:18:25] launching cpu subprocess: cpu_pruned_fxstatic
+[p3 16:19:23]   cpu_pruned_fxstatic| [p3 16:19:02] cpu cpu_pruned_fxstatic/bs16: median=46.1482ms thr=346.8img/s (9.2s)
+[p3 16:19:23]   cpu_pruned_fxstatic| [p3 16:19:22] cpu cpu_pruned_fxstatic/bs32: median=100.5733ms thr=315.6img/s (15.2s)
+[p3 16:19:23]   cpu_pruned_fxstatic| [p3 16:19:22] saved /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_cpu_session2_cpu_pruned_fxstatic.json (peak_rss=1767.8MiB)
+[p3 16:19:23] CPU session 2 merged -> /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_cpu_session2.json
+=== aggregate ===
+[p3 16:19:26] freeze manifest OK (frozen_at=2026-12-25T14:04:48, git=2e63778)
+[p3 16:19:26] benchmark aggregate -> /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_benchmark_results.json
+BENCH_SEQUENCE_DONE
+=== backfill cpu_pruned_dynint8 session 1 ===
+[p3 16:22:35] cpu cpu_pruned_dynint8/bs1: median=5.6104ms thr=177.9img/s (1.7s)
+[p3 16:22:52] cpu cpu_pruned_dynint8/bs8: median=68.0157ms thr=117.0img/s (13.7s)
+[p3 16:23:32] cpu cpu_pruned_dynint8/bs16: median=158.5138ms thr=100.1img/s (32.0s)
+[p3 16:24:39] cpu cpu_pruned_dynint8/bs32: median=331.1863ms thr=96.1img/s (50.0s)
+[p3 16:24:39] saved /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_bench_cpu_session1_cpu_pruned_dynint8.json (peak_rss=1341.1MiB)
+BACKFILL_OK
+=== re-aggregate ===
+[p3 16:24:42] freeze manifest OK (frozen_at=2026-12-25T14:04:48, git=2e63778)
+[p3 16:24:42] benchmark aggregate -> /home/emily/Wafer_Defect_Project/project/phase4/p3/results/benchmark/p3_benchmark_results.json
+AGGREGATE_OK

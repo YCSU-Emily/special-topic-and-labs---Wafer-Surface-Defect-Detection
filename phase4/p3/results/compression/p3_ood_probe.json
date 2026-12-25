@@ -1,0 +1,72 @@
+{
+ "fold_ckpt": {
+  "keys": [
+   "T_star",
+   "held_out",
+   "keep_classes",
+   "model_kwargs",
+   "model_type",
+   "num_classes",
+   "seed",
+   "state_dict",
+   "val_accuracy"
+  ],
+  "num_classes": 8,
+  "held_out": "Center",
+  "keep_classes": [
+   "Donut",
+   "Edge-Loc",
+   "Edge-Ring",
+   "Local",
+   "Near-Full",
+   "Normal",
+   "Random",
+   "Scratch"
+  ],
+  "model_kwargs": {
+   "use_se": true
+  },
+  "n_state_entries": 60,
+  "params": 651064,
+  "se_keys": [
+   "se.fc.0.weight",
+   "se.fc.0.bias",
+   "se.fc.2.weight",
+   "se.fc.2.bias"
+  ]
+ },
+ "pruned_se_roundtrip_max_abs_diff": 0.0,
+ "conv_mask_check": {
+  "b1_out_channels": 32,
+  "kept_29_min_max_importance": [
+   2.5,
+   3.46
+  ]
+ },
+ "fx_hook_error": "AttributeError: 'NoneType' object has no attribute 'shape'",
+ "fx_fold": {
+  "attr_exposed": {
+   "head": true,
+   "norm": true,
+   "se": true
+  },
+  "hook_ok": false,
+  "feat_dims": null
+ },
+ "dyn_fold": {
+  "n_quantized_modules": 10,
+  "hook_ok": true,
+  "feat_dims": {
+   "cls": [
+    128
+   ],
+   "penult": [
+    128
+   ],
+   "gap": [
+    128
+   ]
+  },
+  "logit_max_abs_diff_vs_fp32": 0.0194
+ }
+}

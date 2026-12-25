@@ -1,0 +1,54 @@
+{
+ "fold": "Center",
+ "ckpt": "/home/emily/Wafer_Defect_Project/project/phase3/models/loco_v3_Center_best.pth",
+ "splits": {
+  "train": {
+   "vs_p2_cache_max_abs_diff": {
+    "cls": 0.0005590915679931641,
+    "gap": 0.0,
+    "penult": 0.0035181045532226562,
+    "concat": 0.0005590915679931641
+   },
+   "p3hook_vs_multirep_max_abs_diff": {
+    "cls": 0.0,
+    "gap": 0.0,
+    "penult": 0.0,
+    "concat": 0.0
+   },
+   "labels_match_cache": true,
+   "seconds": 12.8
+  },
+  "valid": {
+   "vs_p2_cache_max_abs_diff": {
+    "cls": 0.0004023313522338867,
+    "gap": 0.0,
+    "penult": 0.002471923828125,
+    "concat": 0.0004023313522338867
+   },
+   "p3hook_vs_multirep_max_abs_diff": {
+    "cls": 0.0,
+    "gap": 0.0,
+    "penult": 0.0,
+    "concat": 0.0
+   },
+   "labels_match_cache": true,
+   "seconds": 2.0
+  },
+  "test": {
+   "vs_p2_cache_max_abs_diff": {
+    "cls": 0.0004070401191711426,
+    "gap": 0.0,
+    "penult": 0.0024366378784179688,
+    "concat": 0.0004070401191711426
+   },
+   "p3hook_vs_multirep_max_abs_diff": {
+    "cls": 0.0,
+    "gap": 0.0,
+    "penult": 0.0,
+    "concat": 0.0
+   },
+   "labels_match_cache": true,
+   "seconds": 2.1
+  }
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "accuracy": 0.9843,
+ "macro_f1": 0.9843,
+ "per_class_recall": {
+  "Center": 1.0,
+  "Donut": 1.0,
+  "Edge-Loc": 0.9744,
+  "Edge-Ring": 0.9872,
+  "Local": 0.9872,
+  "Near-Full": 0.9744,
+  "Normal": 1.0,
+  "Random": 0.9359,
+  "Scratch": 1.0
+ },
+ "worst_class_recall": 0.9359,
+ "confusion_matrix": [
+  [
+   78,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   78,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   76,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   0,
+   1,
+   77,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   77,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   76,
+   0,
+   2,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   78,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   2,
+   73,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   78
+  ]
+ ],
+ "n": 702,
+ "prediction_agreement_with_ref": 0.9986,
+ "logit_mae_vs_ref": 0.068477,
+ "logit_max_abs_diff_vs_ref": 0.579083,
+ "device": "cpu",
+ "compute_dtype": "fp32-weights",
+ "integrity_random_batch": {
+  "finite": true,
+  "logit_absmax": 6.0847
+ },
+ "eval_seconds": 26.7,
+ "nan_inf_logits": 0
+}

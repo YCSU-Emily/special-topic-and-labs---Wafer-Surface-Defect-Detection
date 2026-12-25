@@ -1,0 +1,118 @@
+[p3 14:49:52] freeze manifest OK (frozen_at=2026-12-25T14:04:48, git=2e63778)
+[p3 14:49:52] canary already present — reusing (single-pass protocol)
+[p3 14:49:53] fp32_cache/Center: auroc_cls_maha=0.9124
+[p3 14:49:53] fp32_cache/Donut: auroc_cls_maha=0.9666
+[p3 14:49:53] fp32_cache/Edge-Loc: auroc_cls_maha=0.8079
+[p3 14:49:53] fp32_cache/Edge-Ring: auroc_cls_maha=0.7336
+[p3 14:49:53] fp32_cache/Local: auroc_cls_maha=0.9863
+[p3 14:49:53] fp32_cache/Near-Full: auroc_cls_maha=0.9472
+[p3 14:49:53] fp32_cache/Normal: auroc_cls_maha=0.6366
+[p3 14:49:53] fp32_cache/Random: auroc_cls_maha=0.9421
+[p3 14:49:53] fp32_cache/Scratch: auroc_cls_maha=0.9854
+[p3 14:49:53] P2 parity: max_abs_diff=3.33e-05
+[p3 14:50:02] fp16/Center: auroc_cls_maha=0.9127 tpr5=0.5769 reps=['cls', 'concat', 'gap', 'penult'] (8.3s)
+[p3 14:50:10] fp16/Donut: auroc_cls_maha=0.9664 tpr5=0.8333 reps=['cls', 'concat', 'gap', 'penult'] (8.5s)
+[p3 14:50:19] fp16/Edge-Loc: auroc_cls_maha=0.8081 tpr5=0.3718 reps=['cls', 'concat', 'gap', 'penult'] (8.5s)
+[p3 14:50:27] fp16/Edge-Ring: auroc_cls_maha=0.7336 tpr5=0.0256 reps=['cls', 'concat', 'gap', 'penult'] (7.9s)
+[p3 14:50:34] fp16/Local: auroc_cls_maha=0.9864 tpr5=0.9359 reps=['cls', 'concat', 'gap', 'penult'] (7.6s)
+[p3 14:50:42] fp16/Near-Full: auroc_cls_maha=0.9471 tpr5=0.6282 reps=['cls', 'concat', 'gap', 'penult'] (8.0s)
+[p3 14:50:50] fp16/Normal: auroc_cls_maha=0.6364 tpr5=0.1282 reps=['cls', 'concat', 'gap', 'penult'] (7.8s)
+[p3 14:50:57] fp16/Random: auroc_cls_maha=0.942 tpr5=0.9231 reps=['cls', 'concat', 'gap', 'penult'] (7.7s)
+[p3 14:51:06] fp16/Scratch: auroc_cls_maha=0.9854 tpr5=0.9231 reps=['cls', 'concat', 'gap', 'penult'] (8.8s)
+[p3 14:51:06] == fp16: verdict=PASS auroc_cls_maha=0.8798 tpr5_cls_maha=0.594 (min 0.8698/0.5754)
+[p3 14:51:14] bf16/Center: auroc_cls_maha=0.9076 tpr5=0.5769 reps=['cls', 'concat', 'gap', 'penult'] (8.0s)
+[p3 14:51:23] bf16/Donut: auroc_cls_maha=0.9653 tpr5=0.8205 reps=['cls', 'concat', 'gap', 'penult'] (8.8s)
+[p3 14:51:31] bf16/Edge-Loc: auroc_cls_maha=0.811 tpr5=0.3718 reps=['cls', 'concat', 'gap', 'penult'] (8.2s)
+[p3 14:51:40] bf16/Edge-Ring: auroc_cls_maha=0.7348 tpr5=0.0256 reps=['cls', 'concat', 'gap', 'penult'] (8.9s)
+[p3 14:51:48] bf16/Local: auroc_cls_maha=0.9866 tpr5=0.9103 reps=['cls', 'concat', 'gap', 'penult'] (8.3s)
+[p3 14:51:57] bf16/Near-Full: auroc_cls_maha=0.9462 tpr5=0.6282 reps=['cls', 'concat', 'gap', 'penult'] (8.1s)
+[p3 14:52:06] bf16/Normal: auroc_cls_maha=0.6323 tpr5=0.1282 reps=['cls', 'concat', 'gap', 'penult'] (9.3s)
+[p3 14:52:14] bf16/Random: auroc_cls_maha=0.9428 tpr5=0.9231 reps=['cls', 'concat', 'gap', 'penult'] (8.2s)
+[p3 14:52:23] bf16/Scratch: auroc_cls_maha=0.9856 tpr5=0.9231 reps=['cls', 'concat', 'gap', 'penult'] (9.2s)
+[p3 14:52:23] == bf16: verdict=PASS auroc_cls_maha=0.8791 tpr5_cls_maha=0.5897 (min 0.8698/0.5754)
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/nn/quantized/modules/utils.py:72: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  qweight = torch.quantize_per_tensor(
+[p3 14:54:01] dyn_int8/Center: auroc_cls_maha=0.9106 tpr5=0.5513 reps=['cls', 'concat', 'gap', 'penult'] (97.8s)
+[p3 14:55:32] dyn_int8/Donut: auroc_cls_maha=0.9638 tpr5=0.7821 reps=['cls', 'concat', 'gap', 'penult'] (90.8s)
+[p3 14:57:03] dyn_int8/Edge-Loc: auroc_cls_maha=0.8088 tpr5=0.3718 reps=['cls', 'concat', 'gap', 'penult'] (91.1s)
+[p3 14:58:36] dyn_int8/Edge-Ring: auroc_cls_maha=0.7433 tpr5=0.0256 reps=['cls', 'concat', 'gap', 'penult'] (92.5s)
+[p3 15:00:06] dyn_int8/Local: auroc_cls_maha=0.986 tpr5=0.9103 reps=['cls', 'concat', 'gap', 'penult'] (90.7s)
+[p3 15:01:41] dyn_int8/Near-Full: auroc_cls_maha=0.9498 tpr5=0.6154 reps=['cls', 'concat', 'gap', 'penult'] (94.2s)
+[p3 15:04:03] dyn_int8/Normal: auroc_cls_maha=0.6478 tpr5=0.141 reps=['cls', 'concat', 'gap', 'penult'] (142.7s)
+[p3 15:06:40] dyn_int8/Random: auroc_cls_maha=0.9421 tpr5=0.9231 reps=['cls', 'concat', 'gap', 'penult'] (156.9s)
+[p3 15:09:14] dyn_int8/Scratch: auroc_cls_maha=0.9835 tpr5=0.8974 reps=['cls', 'concat', 'gap', 'penult'] (154.2s)
+[p3 15:09:14] == dyn_int8: verdict=PASS auroc_cls_maha=0.8817 tpr5_cls_maha=0.5798 (min 0.8698/0.5754)
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/observer.py:1039: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  super().__init__(
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/fx/utils.py:990: UserWarning: QConfig must specify a FixedQParamsObserver or a FixedQParamsFakeQuantize for fixed qparams ops, ignoring QConfig(activation=functools.partial(<class 'torch.ao.quantization.observer.HistogramObserver'>, reduce_range=True){'factory_kwargs': <function _add_module_to_qconfig_obs_ctr.<locals>.get_factory_kwargs_based_on_module_device at 0x739aa9645da0>}, weight=functools.partial(<class 'torch.ao.quantization.observer.PerChannelMinMaxObserver'>, dtype=torch.qint8, qscheme=torch.per_channel_symmetric){'factory_kwargs': <function _add_module_to_qconfig_obs_ctr.<locals>.get_factory_kwargs_based_on_module_device at 0x739aa9645da0>}).
+Please use torch.ao.quantization.get_default_qconfig_mapping or torch.ao.quantization.get_default_qat_qconfig_mapping. Example:
+    qconfig_mapping = get_default_qconfig_mapping("fbgemm")
+    model = prepare_fx(model, qconfig_mapping, example_inputs)
+  _activation_post_process_satisfies_dtype_config_constraints(
+[p3 15:11:18] fx_full/Center: auroc_cls_maha=0.8162 tpr5=0.3077 reps=['cls', 'concat', 'gap', 'penult'] (123.4s)
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/observer.py:1039: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  super().__init__(
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/fx/utils.py:990: UserWarning: QConfig must specify a FixedQParamsObserver or a FixedQParamsFakeQuantize for fixed qparams ops, ignoring QConfig(activation=functools.partial(<class 'torch.ao.quantization.observer.HistogramObserver'>, reduce_range=True){'factory_kwargs': <function _add_module_to_qconfig_obs_ctr.<locals>.get_factory_kwargs_based_on_module_device at 0x739cb80e0a40>}, weight=functools.partial(<class 'torch.ao.quantization.observer.PerChannelMinMaxObserver'>, dtype=torch.qint8, qscheme=torch.per_channel_symmetric){'factory_kwargs': <function _add_module_to_qconfig_obs_ctr.<locals>.get_factory_kwargs_based_on_module_device at 0x739cb80e0a40>}).
+Please use torch.ao.quantization.get_default_qconfig_mapping or torch.ao.quantization.get_default_qat_qconfig_mapping. Example:
+    qconfig_mapping = get_default_qconfig_mapping("fbgemm")
+    model = prepare_fx(model, qconfig_mapping, example_inputs)
+  _activation_post_process_satisfies_dtype_config_constraints(
+[p3 15:13:24] fx_full/Donut: auroc_cls_maha=0.9617 tpr5=0.8077 reps=['cls', 'concat', 'gap', 'penult'] (126.4s)
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/observer.py:1039: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  super().__init__(
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/fx/utils.py:990: UserWarning: QConfig must specify a FixedQParamsObserver or a FixedQParamsFakeQuantize for fixed qparams ops, ignoring QConfig(activation=functools.partial(<class 'torch.ao.quantization.observer.HistogramObserver'>, reduce_range=True){'factory_kwargs': <function _add_module_to_qconfig_obs_ctr.<locals>.get_factory_kwargs_based_on_module_device at 0x739aa1635bc0>}, weight=functools.partial(<class 'torch.ao.quantization.observer.PerChannelMinMaxObserver'>, dtype=torch.qint8, qscheme=torch.per_channel_symmetric){'factory_kwargs': <function _add_module_to_qconfig_obs_ctr.<locals>.get_factory_kwargs_based_on_module_device at 0x739aa1635bc0>}).
+Please use torch.ao.quantization.get_default_qconfig_mapping or torch.ao.quantization.get_default_qat_qconfig_mapping. Example:
+    qconfig_mapping = get_default_qconfig_mapping("fbgemm")
+    model = prepare_fx(model, qconfig_mapping, example_inputs)
+  _activation_post_process_satisfies_dtype_config_constraints(
+[p3 15:15:23] fx_full/Edge-Loc: auroc_cls_maha=0.7986 tpr5=0.359 reps=['cls', 'concat', 'gap', 'penult'] (118.7s)
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/observer.py:1039: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  super().__init__(
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/fx/utils.py:990: UserWarning: QConfig must specify a FixedQParamsObserver or a FixedQParamsFakeQuantize for fixed qparams ops, ignoring QConfig(activation=functools.partial(<class 'torch.ao.quantization.observer.HistogramObserver'>, reduce_range=True){'factory_kwargs': <function _add_module_to_qconfig_obs_ctr.<locals>.get_factory_kwargs_based_on_module_device at 0x739aa15263e0>}, weight=functools.partial(<class 'torch.ao.quantization.observer.PerChannelMinMaxObserver'>, dtype=torch.qint8, qscheme=torch.per_channel_symmetric){'factory_kwargs': <function _add_module_to_qconfig_obs_ctr.<locals>.get_factory_kwargs_based_on_module_device at 0x739aa15263e0>}).
+Please use torch.ao.quantization.get_default_qconfig_mapping or torch.ao.quantization.get_default_qat_qconfig_mapping. Example:
+    qconfig_mapping = get_default_qconfig_mapping("fbgemm")
+    model = prepare_fx(model, qconfig_mapping, example_inputs)
+  _activation_post_process_satisfies_dtype_config_constraints(
+[p3 15:17:33] fx_full/Edge-Ring: auroc_cls_maha=0.7914 tpr5=0.0128 reps=['cls', 'concat', 'gap', 'penult'] (129.9s)
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/observer.py:1039: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  super().__init__(
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/fx/utils.py:990: UserWarning: QConfig must specify a FixedQParamsObserver or a FixedQParamsFakeQuantize for fixed qparams ops, ignoring QConfig(activation=functools.partial(<class 'torch.ao.quantization.observer.HistogramObserver'>, reduce_range=True){'factory_kwargs': <function _add_module_to_qconfig_obs_ctr.<locals>.get_factory_kwargs_based_on_module_device at 0x739aa02996c0>}, weight=functools.partial(<class 'torch.ao.quantization.observer.PerChannelMinMaxObserver'>, dtype=torch.qint8, qscheme=torch.per_channel_symmetric){'factory_kwargs': <function _add_module_to_qconfig_obs_ctr.<locals>.get_factory_kwargs_based_on_module_device at 0x739aa02996c0>}).
+Please use torch.ao.quantization.get_default_qconfig_mapping or torch.ao.quantization.get_default_qat_qconfig_mapping. Example:
+    qconfig_mapping = get_default_qconfig_mapping("fbgemm")
+    model = prepare_fx(model, qconfig_mapping, example_inputs)
+  _activation_post_process_satisfies_dtype_config_constraints(
+[p3 15:19:35] fx_full/Local: auroc_cls_maha=0.9587 tpr5=0.6795 reps=['cls', 'concat', 'gap', 'penult'] (122.3s)
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/observer.py:1039: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  super().__init__(
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/fx/utils.py:990: UserWarning: QConfig must specify a FixedQParamsObserver or a FixedQParamsFakeQuantize for fixed qparams ops, ignoring QConfig(activation=functools.partial(<class 'torch.ao.quantization.observer.HistogramObserver'>, reduce_range=True){'factory_kwargs': <function _add_module_to_qconfig_obs_ctr.<locals>.get_factory_kwargs_based_on_module_device at 0x739aa0258ea0>}, weight=functools.partial(<class 'torch.ao.quantization.observer.PerChannelMinMaxObserver'>, dtype=torch.qint8, qscheme=torch.per_channel_symmetric){'factory_kwargs': <function _add_module_to_qconfig_obs_ctr.<locals>.get_factory_kwargs_based_on_module_device at 0x739aa0258ea0>}).
+Please use torch.ao.quantization.get_default_qconfig_mapping or torch.ao.quantization.get_default_qat_qconfig_mapping. Example:
+    qconfig_mapping = get_default_qconfig_mapping("fbgemm")
+    model = prepare_fx(model, qconfig_mapping, example_inputs)
+  _activation_post_process_satisfies_dtype_config_constraints(
+[p3 15:21:35] fx_full/Near-Full: auroc_cls_maha=0.8511 tpr5=0.2821 reps=['cls', 'concat', 'gap', 'penult'] (119.9s)
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/observer.py:1039: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  super().__init__(
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/fx/utils.py:990: UserWarning: QConfig must specify a FixedQParamsObserver or a FixedQParamsFakeQuantize for fixed qparams ops, ignoring QConfig(activation=functools.partial(<class 'torch.ao.quantization.observer.HistogramObserver'>, reduce_range=True){'factory_kwargs': <function _add_module_to_qconfig_obs_ctr.<locals>.get_factory_kwargs_based_on_module_device at 0x739aa0198900>}, weight=functools.partial(<class 'torch.ao.quantization.observer.PerChannelMinMaxObserver'>, dtype=torch.qint8, qscheme=torch.per_channel_symmetric){'factory_kwargs': <function _add_module_to_qconfig_obs_ctr.<locals>.get_factory_kwargs_based_on_module_device at 0x739aa0198900>}).
+Please use torch.ao.quantization.get_default_qconfig_mapping or torch.ao.quantization.get_default_qat_qconfig_mapping. Example:
+    qconfig_mapping = get_default_qconfig_mapping("fbgemm")
+    model = prepare_fx(model, qconfig_mapping, example_inputs)
+  _activation_post_process_satisfies_dtype_config_constraints(
+[p3 15:23:18] fx_full/Normal: auroc_cls_maha=0.6603 tpr5=0.0897 reps=['cls', 'concat', 'gap', 'penult'] (103.1s)
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/observer.py:1039: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  super().__init__(
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/fx/utils.py:990: UserWarning: QConfig must specify a FixedQParamsObserver or a FixedQParamsFakeQuantize for fixed qparams ops, ignoring QConfig(activation=functools.partial(<class 'torch.ao.quantization.observer.HistogramObserver'>, reduce_range=True){'factory_kwargs': <function _add_module_to_qconfig_obs_ctr.<locals>.get_factory_kwargs_based_on_module_device at 0x739aa0094e00>}, weight=functools.partial(<class 'torch.ao.quantization.observer.PerChannelMinMaxObserver'>, dtype=torch.qint8, qscheme=torch.per_channel_symmetric){'factory_kwargs': <function _add_module_to_qconfig_obs_ctr.<locals>.get_factory_kwargs_based_on_module_device at 0x739aa0094e00>}).
+Please use torch.ao.quantization.get_default_qconfig_mapping or torch.ao.quantization.get_default_qat_qconfig_mapping. Example:
+    qconfig_mapping = get_default_qconfig_mapping("fbgemm")
+    model = prepare_fx(model, qconfig_mapping, example_inputs)
+  _activation_post_process_satisfies_dtype_config_constraints(
+[p3 15:24:59] fx_full/Random: auroc_cls_maha=0.9382 tpr5=0.9231 reps=['cls', 'concat', 'gap', 'penult'] (100.8s)
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/observer.py:1039: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  super().__init__(
+/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/fx/utils.py:990: UserWarning: QConfig must specify a FixedQParamsObserver or a FixedQParamsFakeQuantize for fixed qparams ops, ignoring QConfig(activation=functools.partial(<class 'torch.ao.quantization.observer.HistogramObserver'>, reduce_range=True){'factory_kwargs': <function _add_module_to_qconfig_obs_ctr.<locals>.get_factory_kwargs_based_on_module_device at 0x739a998e7c40>}, weight=functools.partial(<class 'torch.ao.quantization.observer.PerChannelMinMaxObserver'>, dtype=torch.qint8, qscheme=torch.per_channel_symmetric){'factory_kwargs': <function _add_module_to_qconfig_obs_ctr.<locals>.get_factory_kwargs_based_on_module_device at 0x739a998e7c40>}).
+Please use torch.ao.quantization.get_default_qconfig_mapping or torch.ao.quantization.get_default_qat_qconfig_mapping. Example:
+    qconfig_mapping = get_default_qconfig_mapping("fbgemm")
+    model = prepare_fx(model, qconfig_mapping, example_inputs)
+  _activation_post_process_satisfies_dtype_config_constraints(
+[p3 15:26:36] fx_full/Scratch: auroc_cls_maha=0.8245 tpr5=0.2308 reps=['cls', 'concat', 'gap', 'penult'] (97.3s)
+[p3 15:26:36] == fx_full: verdict=FAIL auroc_cls_maha=0.8445 tpr5_cls_maha=0.4103 (min 0.8698/0.5754)
+[p3 15:26:36] OOD evaluation complete -> results/ood/p3_ood_results.json

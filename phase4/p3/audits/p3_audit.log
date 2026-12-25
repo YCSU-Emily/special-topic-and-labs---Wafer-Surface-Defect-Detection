@@ -1,0 +1,21 @@
+[PASS] A1a original checkpoint SHA256 (64 files): 64/64 match; mismatches=[]
+[PASS] A1b P3 variant checkpoint SHA256: mismatches=[]
+[PASS] A3 Phase 1-3 + src untouched (git porcelain): tracked modifications outside allowed dirs: [] (untracked-outside: ['?? phase4/results/p2_feats_Center.npz', '?? phase4/results/p2_feats_Donut.npz', '?? phase4/results/p2_feats_Edge-Loc.npz', '?? phase4/results/p2_feats_
+[PASS] A2 original models unmodified: covered by A1a (phase3/models hashes reverified)
+[PASS] A4 calibration: train-only + seed 42 + hashes: n=1026 non_train=0 seed=42 manifest_sha_match=True spot_bad=[]
+[PASS] A7 test accessed ONLY post-freeze: test entries=90 pre-freeze=0 (frozen_at=2026-12-25T14:04:48)
+[PASS] A4b calibration access logged as train: calibration entries=46
+[PASS] A5 fine-tuning used train split only (pre-freeze): pre-freeze train-access scripts=['calibration', 'p3_e3_pruning'] (E3/E5 FT + calibration; valid for selection, test never pre-freeze per A7)
+[PASS] A8 parameter counts / rebuild reproducibility: 12/12 ok; bad=[]; float variants match E0/E3 refs (646953/619587); quantized variants rebuilt+strict-loaded (structural identity)
+[PASS] A9 checkpoint sizes match manifest: mismatches=[]
+[PASS] A13a classification metrics recomputed from saved logits: bad=[]; sample=[('fp32_baseline', {'acc_diff': 4.5e-05, 'f1_diff': 3e-06, 'worst_diff': 3e-06}), ('e1a_fp16_cast', {'acc_diff': 4.5e-05, 'f1_diff': 3e-06, 'worst_diff': 3e-06})]
+[PASS] A13b OOD metrics + valid-q95 thresholds recomputed from score dumps: bad=[]; n=72
+[PASS] A11 OOD fold mapping (held_idx/keep/n): folds checked=81 bad=[]
+[PASS] A14 no NaN/Inf in OOD scores: bad=[]
+[PASS] A12 feature dims/shapes (sampled all saved npz): files=72 bad=[]
+[PASS] A15 no missing experiments (12 cls + OOD matrix + documented NOT RUN/NOT SUPPORTED): cls missing=[] ood fold files=81 E5={'kd_decision': 'NOT RUN', 'qat_decision': 'NOT RUN'} E2c documented in probe json=True
+[PASS] A16 no model/split mixing (variant/fold identity fields): bad=[]
+[PASS] A17 results have corresponding logs/configs: stage logs=['p3_classification_eval.log', 'p3_benchmark.log', 'p3_e0_baseline.log', 'p3_e3_pruning.log', 'p3_ood_eval.log', 'p3_inventory.log', 'p3_ood_eval_pruned.log', 'p3_e2_quantization.log', 'p3_ood_eval_pruned_comb
+[PASS] A10 latency protocol (compile_s separate, zones recorded): bench files=21; compile_s recorded per row, never merged into steady latency; issues=[]
+[PASS] A18 failed/not-run/not-supported experiments all documented: {'e2c_gpu_int8_not_supported_documented': True, 'e5_not_run_documented': True, 'canary_cache_diffs_recorded': True, 'pre_ft_pruning_diagnostics_kept': True}
+AUDIT VERDICT: PASS | PASS=20 FAIL=0 WARN=0

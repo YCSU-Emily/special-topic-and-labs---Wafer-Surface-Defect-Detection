@@ -1,0 +1,304 @@
+{
+ "stage": "p3_audit",
+ "script": "phase4/p3/scripts/p3_audit.py",
+ "audited_at": "2026-12-25T16:30:15",
+ "git_head": "2e63778",
+ "frozen_at": "2026-12-25T14:04:48",
+ "counts": {
+  "PASS": 20,
+  "FAIL": 0,
+  "WARN": 0
+ },
+ "verdict": "PASS",
+ "checks": [
+  {
+   "id": "A1a",
+   "name": "original checkpoint SHA256 (64 files)",
+   "status": "PASS",
+   "detail": "64/64 match; mismatches=[]"
+  },
+  {
+   "id": "A1b",
+   "name": "P3 variant checkpoint SHA256",
+   "status": "PASS",
+   "detail": "mismatches=[]"
+  },
+  {
+   "id": "A3",
+   "name": "Phase 1-3 + src untouched (git porcelain)",
+   "status": "PASS",
+   "detail": "tracked modifications outside allowed dirs: [] (untracked-outside: ['?? phase4/results/p2_feats_Center.npz', '?? phase4/results/p2_feats_Donut.npz', '?? phase4/results/p2_feats_Edge-Loc.npz', '?? phase4/results/p2_feats_Edge-Ring.npz', '?? phase4/results/p2_feats_Local.npz'])"
+  },
+  {
+   "id": "A2",
+   "name": "original models unmodified",
+   "status": "PASS",
+   "detail": "covered by A1a (phase3/models hashes reverified)"
+  },
+  {
+   "id": "A4",
+   "name": "calibration: train-only + seed 42 + hashes",
+   "status": "PASS",
+   "detail": "n=1026 non_train=0 seed=42 manifest_sha_match=True spot_bad=[]"
+  },
+  {
+   "id": "A7",
+   "name": "test accessed ONLY post-freeze",
+   "status": "PASS",
+   "detail": "test entries=90 pre-freeze=0 (frozen_at=2026-12-25T14:04:48)"
+  },
+  {
+   "id": "A4b",
+   "name": "calibration access logged as train",
+   "status": "PASS",
+   "detail": "calibration entries=46"
+  },
+  {
+   "id": "A5",
+   "name": "fine-tuning used train split only (pre-freeze)",
+   "status": "PASS",
+   "detail": "pre-freeze train-access scripts=['calibration', 'p3_e3_pruning'] (E3/E5 FT + calibration; valid for selection, test never pre-freeze per A7)"
+  },
+  {
+   "id": "A8",
+   "name": "parameter counts / rebuild reproducibility",
+   "status": "PASS",
+   "detail": "12/12 ok; bad=[]; float variants match E0/E3 refs (646953/619587); quantized variants rebuilt+strict-loaded (structural identity)"
+  },
+  {
+   "id": "A9",
+   "name": "checkpoint sizes match manifest",
+   "status": "PASS",
+   "detail": "mismatches=[]"
+  },
+  {
+   "id": "A13a",
+   "name": "classification metrics recomputed from saved logits",
+   "status": "PASS",
+   "detail": "bad=[]; sample=[('fp32_baseline', {'acc_diff': 4.5e-05, 'f1_diff': 3e-06, 'worst_diff': 3e-06}), ('e1a_fp16_cast', {'acc_diff': 4.5e-05, 'f1_diff': 3e-06, 'worst_diff': 3e-06})]"
+  },
+  {
+   "id": "A13b",
+   "name": "OOD metrics + valid-q95 thresholds recomputed from score dumps",
+   "status": "PASS",
+   "detail": "bad=[]; n=72"
+  },
+  {
+   "id": "A11",
+   "name": "OOD fold mapping (held_idx/keep/n)",
+   "status": "PASS",
+   "detail": "folds checked=81 bad=[]"
+  },
+  {
+   "id": "A14",
+   "name": "no NaN/Inf in OOD scores",
+   "status": "PASS",
+   "detail": "bad=[]"
+  },
+  {
+   "id": "A12",
+   "name": "feature dims/shapes (sampled all saved npz)",
+   "status": "PASS",
+   "detail": "files=72 bad=[]"
+  },
+  {
+   "id": "A15",
+   "name": "no missing experiments (12 cls + OOD matrix + documented NOT RUN/NOT SUPPORTED)",
+   "status": "PASS",
+   "detail": "cls missing=[] ood fold files=81 E5={'kd_decision': 'NOT RUN', 'qat_decision': 'NOT RUN'} E2c documented in probe json=True"
+  },
+  {
+   "id": "A16",
+   "name": "no model/split mixing (variant/fold identity fields)",
+   "status": "PASS",
+   "detail": "bad=[]"
+  },
+  {
+   "id": "A17",
+   "name": "results have corresponding logs/configs",
+   "status": "PASS",
+   "detail": "stage logs=['p3_classification_eval.log', 'p3_benchmark.log', 'p3_e0_baseline.log', 'p3_e3_pruning.log', 'p3_ood_eval.log', 'p3_inventory.log', 'p3_ood_eval_pruned.log', 'p3_e2_quantization.log', 'p3_ood_eval_pruned_combo.log', 'p3_ood_probe.log', 'p3_e3_stdout.log', 'p3_e4_combined.log', 'p3_e5_training.log', 'p3_e1_precision.log'] config files=0 (configs also embedded in freeze manifest + per-result JSONs)"
+  },
+  {
+   "id": "A10",
+   "name": "latency protocol (compile_s separate, zones recorded)",
+   "status": "PASS",
+   "detail": "bench files=21; compile_s recorded per row, never merged into steady latency; issues=[]"
+  },
+  {
+   "id": "A18",
+   "name": "failed/not-run/not-supported experiments all documented",
+   "status": "PASS",
+   "detail": {
+    "e2c_gpu_int8_not_supported_documented": true,
+    "e5_not_run_documented": true,
+    "canary_cache_diffs_recorded": true,
+    "pre_ft_pruning_diagnostics_kept": true
+   }
+  }
+ ],
+ "detail": {
+  "a8": {
+   "fp32_baseline": {
+    "params": 646953,
+    "ref": 646953,
+    "ok": true,
+    "quantized_modules": 0
+   },
+   "e1a_fp16_cast": {
+    "params": 646953,
+    "ref": 646953,
+    "ok": true,
+    "quantized_modules": 0
+   },
+   "e1b_bf16_cast": {
+    "params": 646953,
+    "ref": 646953,
+    "ok": true,
+    "quantized_modules": 0
+   },
+   "e1a_fp16_autocast": {
+    "params": 646953,
+    "ref": 646953,
+    "ok": true,
+    "quantized_modules": 0
+   },
+   "e1b_bf16_autocast": {
+    "params": 646953,
+    "ref": 646953,
+    "ok": true,
+    "quantized_modules": 0
+   },
+   "e3_pruned_conv_10pct_ft": {
+    "params": 619587,
+    "ref": 619587,
+    "ok": true,
+    "quantized_modules": 0
+   },
+   "e4a_pruned_fp16": {
+    "params": 619587,
+    "ref": 619587,
+    "ok": true,
+    "quantized_modules": 0
+   },
+   "e2a_dynamic_int8": {
+    "params": 431520,
+    "ref": null,
+    "ok": true,
+    "quantized_modules": 8
+   },
+   "e2b_static_fx_full": {
+    "params": 423040,
+    "ref": null,
+    "ok": true,
+    "quantized_modules": 8
+   },
+   "e2b_static_fx_conv_only": {
+    "params": 440713,
+    "ref": null,
+    "ok": true,
+    "quantized_modules": 6
+   },
+   "e4b_pruned_dynint8": {
+    "params": 404154,
+    "ref": null,
+    "ok": true,
+    "quantized_modules": 8
+   },
+   "e4c_pruned_fxstatic": {
+    "params": 423040,
+    "ref": null,
+    "ok": true,
+    "quantized_modules": 8
+   }
+  },
+  "a13a": {
+   "fp32_baseline": {
+    "acc_diff": 4.5e-05,
+    "f1_diff": 3e-06,
+    "worst_diff": 3e-06
+   },
+   "e1a_fp16_cast": {
+    "acc_diff": 4.5e-05,
+    "f1_diff": 3e-06,
+    "worst_diff": 3e-06
+   },
+   "e1b_bf16_cast": {
+    "acc_diff": 4.5e-05,
+    "f1_diff": 3e-06,
+    "worst_diff": 3e-06
+   },
+   "e1a_fp16_autocast": {
+    "acc_diff": 4.5e-05,
+    "f1_diff": 3e-06,
+    "worst_diff": 3e-06
+   },
+   "e1b_bf16_autocast": {
+    "acc_diff": 4.5e-05,
+    "f1_diff": 3e-06,
+    "worst_diff": 3e-06
+   },
+   "e2a_dynamic_int8": {
+    "acc_diff": 4.5e-05,
+    "f1_diff": 3e-06,
+    "worst_diff": 3e-06
+   },
+   "e2b_static_fx_full": {
+    "acc_diff": 3e-05,
+    "f1_diff": 2.7e-05,
+    "worst_diff": 3e-06
+   },
+   "e2b_static_fx_conv_only": {
+    "acc_diff": 3e-05,
+    "f1_diff": 2.7e-05,
+    "worst_diff": 3e-06
+   },
+   "e3_pruned_conv_10pct_ft": {
+    "acc_diff": 2.3e-05,
+    "f1_diff": 2.4e-05,
+    "worst_diff": 3.8e-05
+   },
+   "e4a_pruned_fp16": {
+    "acc_diff": 2.3e-05,
+    "f1_diff": 2.4e-05,
+    "worst_diff": 3.8e-05
+   },
+   "e4b_pruned_dynint8": {
+    "acc_diff": 2.3e-05,
+    "f1_diff": 2.4e-05,
+    "worst_diff": 3.8e-05
+   },
+   "e4c_pruned_fxstatic": {
+    "acc_diff": 4.7e-05,
+    "f1_diff": 4.9e-05,
+    "worst_diff": 3.8e-05
+   }
+  },
+  "a13b_sample": {
+   "bf16__Center": {
+    "max_diff": 4.9e-05,
+    "nan": false
+   },
+   "bf16__Donut": {
+    "max_diff": 4.9e-05,
+    "nan": false
+   },
+   "bf16__Edge-Loc": {
+    "max_diff": 4.9e-05,
+    "nan": false
+   },
+   "bf16__Edge-Ring": {
+    "max_diff": 5e-05,
+    "nan": false
+   },
+   "bf16__Local": {
+    "max_diff": 4.9e-05,
+    "nan": false
+   },
+   "bf16__Near-Full": {
+    "max_diff": 4.6e-05,
+    "nan": false
+   }
+  }
+ }
+}
