@@ -1,0 +1,53 @@
+[p2p3post] === A: raw matrix completeness ===
+[PASS] A1 all matrices present with expected shapes | {'tpr': (45, 9, 8), 'dprime': (45, 9, 8), 'thr': (45, 9, 8), 'n_unknown': (9, 8), 'n_known': (9, 8), 'hard_mask': (9, 8), 'real_class_idx': (9, 8)}
+[PASS] A2 no NaN/Inf in tpr/dprime/thr
+[PASS] A3 no missing cells (tpr/dprime fully populated)
+[PASS] A4 tpr within [0,1] | [0.1282, 1.0000]
+[PASS] A5 thresholds non-negative (maha scores >= 0) | min thr=3.163308
+[PASS] A6 hard_mask has exactly 4 slots per fold | [4, 4, 4, 4, 4, 4, 4, 4, 4]
+[PASS] A7 real_class_idx: 8 distinct per fold, held class absent
+[PASS] A8 n_unknown == 78 and n_known == 546 everywhere | unk set=[78] kwn set=[546]
+[p2p3post] === B: selection score recompute from raw matrices ===
+[PASS] B1 S recompute matches for all 4 protocols x 45 configs | {'A_CBT': '4.96e-07', 'B_HC': '4.96e-07', 'C_WCR': '4.84e-07', 'D_MGN': '4.78e-07'}
+[PASS] B2 min_fold recompute matches (all protocols) | see B1 details if any mismatch printed above
+[PASS] B3 ranking order re-derivation A_CBT
+[PASS] B3 ranking order re-derivation B_HC
+[PASS] B3 ranking order re-derivation C_WCR
+[PASS] B3 ranking order re-derivation D_MGN
+[p2p3post] === C: criteria recompute ===
+[PASS] C2 A_CBT std recompute | 0.010051 vs 0.010051
+[PASS] C3 A_CBT mean fold-std recompute | 0.005994
+[PASS] C2 B_HC std recompute | 0.020391 vs 0.020391
+[PASS] C3 B_HC mean fold-std recompute | 0.011477
+[PASS] C2 C_WCR std recompute | 0.063966 vs 0.063966
+[PASS] C3 C_WCR mean fold-std recompute | 0.037048
+[PASS] C2 D_MGN std recompute | 1.487848 vs 1.487848
+[PASS] C3 D_MGN mean fold-std recompute | 1.000056
+[PASS] C1a A ceiling frac recompute | 0.742901
+[PASS] C1b B ceiling frac recompute | 0.620988
+[PASS] C1c C ceiling frac recompute (W units) | 0.017284
+[PASS] C1d A frac(==1.0) recompute | 0.742901
+[PASS] C4a A max class dev recompute | 0.011978
+[PASS] C4b A_CBT max influence recompute | 0.001882
+[PASS] C4b B_HC max influence recompute | 0.003375
+[PASS] C4b C_WCR max influence recompute | 0.010351
+[PASS] C4b D_MGN max influence recompute | 0.286724
+[p2p3post] === D: ACCESS_LOG ===
+[PASS] D1 logged keys subset of whitelist | 10 distinct keys
+[PASS] D2 zero test keys in access log | 0 test keys
+[PASS] D3 read count == 99 (90 loader + 9 freeze-verify) | 99
+[p2p3post] === E: hardness freeze consistency ===
+[PASS] E1 results echo == frozen snapshot file | dict equality
+[PASS] E2 anchor sha256 in results matches snapshot | 690a289a6bf25aaa
+[PASS] E3 hard_mask matches snapshot hardest-four per fold
+[p2p3post] === F: artifact non-modification ===
+[PASS] F1 baseline artifacts unmodified (sha256) | 17 files
+[PASS] F2 no tracked-file modifications after run | clean
+[p2p3post] === G: d' affected cells ===
+[PASS] G1 affected count consistent
+[PASS] G2 affected records complete | 0 records
+[p2p3post] no d' affected cells (pooled_std >= D_EPS everywhere)
+[p2p3post] === H: pairwise kendall tau ===
+[PASS] H1 pairwise kendall taus recompute (all 6 pairs)
+[p2p3post] === VERDICT: PASS (42 PASS / 0 FAIL / 0 WARN) ===
+[p2p3post] saved /home/emily/Wafer_Defect_Project/project/phase4/src/../results/p2_phase3_postaudit.json

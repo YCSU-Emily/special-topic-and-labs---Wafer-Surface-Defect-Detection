@@ -1,0 +1,227 @@
+{
+  "verdict": "PASS",
+  "n_pass": 42,
+  "n_fail": 0,
+  "n_warn": 0,
+  "checks": [
+    {
+      "name": "A1 all matrices present with expected shapes",
+      "ok": true,
+      "detail": "{'tpr': (45, 9, 8), 'dprime': (45, 9, 8), 'thr': (45, 9, 8), 'n_unknown': (9, 8), 'n_known': (9, 8), 'hard_mask': (9, 8), 'real_class_idx': (9, 8)}"
+    },
+    {
+      "name": "A2 no NaN/Inf in tpr/dprime/thr",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A3 no missing cells (tpr/dprime fully populated)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A4 tpr within [0,1]",
+      "ok": true,
+      "detail": "[0.1282, 1.0000]"
+    },
+    {
+      "name": "A5 thresholds non-negative (maha scores >= 0)",
+      "ok": true,
+      "detail": "min thr=3.163308"
+    },
+    {
+      "name": "A6 hard_mask has exactly 4 slots per fold",
+      "ok": true,
+      "detail": "[4, 4, 4, 4, 4, 4, 4, 4, 4]"
+    },
+    {
+      "name": "A7 real_class_idx: 8 distinct per fold, held class absent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A8 n_unknown == 78 and n_known == 546 everywhere",
+      "ok": true,
+      "detail": "unk set=[78] kwn set=[546]"
+    },
+    {
+      "name": "B1 S recompute matches for all 4 protocols x 45 configs",
+      "ok": true,
+      "detail": "{'A_CBT': '4.96e-07', 'B_HC': '4.96e-07', 'C_WCR': '4.84e-07', 'D_MGN': '4.78e-07'}"
+    },
+    {
+      "name": "B2 min_fold recompute matches (all protocols)",
+      "ok": true,
+      "detail": "see B1 details if any mismatch printed above"
+    },
+    {
+      "name": "B3 ranking order re-derivation A_CBT",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B3 ranking order re-derivation B_HC",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B3 ranking order re-derivation C_WCR",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B3 ranking order re-derivation D_MGN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C2 A_CBT std recompute",
+      "ok": true,
+      "detail": "0.010051 vs 0.010051"
+    },
+    {
+      "name": "C3 A_CBT mean fold-std recompute",
+      "ok": true,
+      "detail": "0.005994"
+    },
+    {
+      "name": "C2 B_HC std recompute",
+      "ok": true,
+      "detail": "0.020391 vs 0.020391"
+    },
+    {
+      "name": "C3 B_HC mean fold-std recompute",
+      "ok": true,
+      "detail": "0.011477"
+    },
+    {
+      "name": "C2 C_WCR std recompute",
+      "ok": true,
+      "detail": "0.063966 vs 0.063966"
+    },
+    {
+      "name": "C3 C_WCR mean fold-std recompute",
+      "ok": true,
+      "detail": "0.037048"
+    },
+    {
+      "name": "C2 D_MGN std recompute",
+      "ok": true,
+      "detail": "1.487848 vs 1.487848"
+    },
+    {
+      "name": "C3 D_MGN mean fold-std recompute",
+      "ok": true,
+      "detail": "1.000056"
+    },
+    {
+      "name": "C1a A ceiling frac recompute",
+      "ok": true,
+      "detail": "0.742901"
+    },
+    {
+      "name": "C1b B ceiling frac recompute",
+      "ok": true,
+      "detail": "0.620988"
+    },
+    {
+      "name": "C1c C ceiling frac recompute (W units)",
+      "ok": true,
+      "detail": "0.017284"
+    },
+    {
+      "name": "C1d A frac(==1.0) recompute",
+      "ok": true,
+      "detail": "0.742901"
+    },
+    {
+      "name": "C4a A max class dev recompute",
+      "ok": true,
+      "detail": "0.011978"
+    },
+    {
+      "name": "C4b A_CBT max influence recompute",
+      "ok": true,
+      "detail": "0.001882"
+    },
+    {
+      "name": "C4b B_HC max influence recompute",
+      "ok": true,
+      "detail": "0.003375"
+    },
+    {
+      "name": "C4b C_WCR max influence recompute",
+      "ok": true,
+      "detail": "0.010351"
+    },
+    {
+      "name": "C4b D_MGN max influence recompute",
+      "ok": true,
+      "detail": "0.286724"
+    },
+    {
+      "name": "D1 logged keys subset of whitelist",
+      "ok": true,
+      "detail": "10 distinct keys"
+    },
+    {
+      "name": "D2 zero test keys in access log",
+      "ok": true,
+      "detail": "0 test keys"
+    },
+    {
+      "name": "D3 read count == 99 (90 loader + 9 freeze-verify)",
+      "ok": true,
+      "detail": "99"
+    },
+    {
+      "name": "E1 results echo == frozen snapshot file",
+      "ok": true,
+      "detail": "dict equality"
+    },
+    {
+      "name": "E2 anchor sha256 in results matches snapshot",
+      "ok": true,
+      "detail": "690a289a6bf25aaa"
+    },
+    {
+      "name": "E3 hard_mask matches snapshot hardest-four per fold",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F1 baseline artifacts unmodified (sha256)",
+      "ok": true,
+      "detail": "17 files"
+    },
+    {
+      "name": "F2 no tracked-file modifications after run",
+      "ok": true,
+      "detail": "clean"
+    },
+    {
+      "name": "G1 affected count consistent",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "G2 affected records complete",
+      "ok": true,
+      "detail": "0 records"
+    },
+    {
+      "name": "H1 pairwise kendall taus recompute (all 6 pairs)",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "warnings": [],
+  "environment": {
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "seed": 42,
+    "python": "3.11.17"
+  },
+  "runtime_min": 0.28
+}

@@ -1,0 +1,16 @@
+[p2p3] env: torch=2.14.1+cu130 cuda=13.0 gpu=NVIDIA GeForce RTX 5090 seed=42 scoring=CPU float32 (Phase-1/2 path)
+[p2p3] hardness freeze verified (re-derived == snapshot)
+[p2p3] [Center] cells done (0.0 min) | TPR mean=0.9947 d' mean=5.799
+[p2p3] [Donut] cells done (0.0 min) | TPR mean=0.9932 d' mean=6.711
+[p2p3] [Edge-Loc] cells done (0.0 min) | TPR mean=0.9921 d' mean=6.661
+[p2p3] [Edge-Ring] cells done (0.0 min) | TPR mean=0.9960 d' mean=5.869
+[p2p3] [Local] cells done (0.0 min) | TPR mean=0.9903 d' mean=5.930
+[p2p3] [Near-Full] cells done (0.0 min) | TPR mean=0.9901 d' mean=5.503
+[p2p3] [Normal] cells done (0.0 min) | TPR mean=0.9871 d' mean=5.416
+[p2p3] [Random] cells done (0.0 min) | TPR mean=0.9869 d' mean=8.480
+[p2p3] [Scratch] cells done (0.0 min) | TPR mean=0.9970 d' mean=5.862
+[p2p3] C1 gates: A_CBT=FAIL_saturated, B_HC=FAIL_saturated, C_WCR=pass, D_MGN=auto_pass_no_ceiling
+[p2p3] recommendation order (most credible first): D_MGN > C_WCR
+[p2p3] raw matrices saved -> /home/emily/Wafer_Defect_Project/project/phase4/src/../results/p2_phase3_protocols_cells.npz
+[p2p3] results saved -> /home/emily/Wafer_Defect_Project/project/phase4/src/../results/p2_phase3_protocols_results.json
+[p2p3] total 0.3 min
