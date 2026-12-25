@@ -3,7 +3,7 @@
 > Research on rotation-robust and computation-efficient deep learning for
 > wafer surface defect recognition.
 
-**Master's-level research project** on wafer surface defect classification
+wafer surface defect classification
 from optical microscopy images, spanning two experiment phases:
 
 - **Phase 1** — baseline optimization and an E0–E7 ablation study that
