@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WAFER AI — Intelligent Surface Defect Detection System</title>
+<link rel="stylesheet" href="style.css">
+<script src="vendor/chart.umd.min.js"></script>
+</head>
+<body>
+<div class="bg-glow bg-glow-1"></div>
+<div class="bg-glow bg-glow-2"></div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="logo">
+    <div class="logo-mark">
+      <svg viewBox="0 0 48 48" width="34" height="34">
+        <circle cx="24" cy="24" r="20" fill="none" stroke="url(#lg)" stroke-width="2.5"/>
+        <circle cx="24" cy="24" r="13" fill="none" stroke="url(#lg)" stroke-width="1.2" opacity="0.6"/>
+        <circle cx="24" cy="24" r="4" fill="url(#lg)"/>
+        <path d="M24 4 v8 M24 36 v8 M4 24 h8 M36 24 h8" stroke="url(#lg)" stroke-width="2" stroke-linecap="round"/>
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#38bdf8"/><stop offset="0.5" stop-color="#6366f1"/><stop offset="1" stop-color="#a855f7"/>
+        </linearGradient></defs>
+      </svg>
+    </div>
+    <div class="logo-text">
+      <span class="logo-title">WAFER AI</span>
+      <span class="logo-sub">Surface Defect Detection</span>
+    </div>
+  </div>
+  <nav class="nav">
+    <a href="#/dashboard" class="nav-item" data-page="dashboard"><span class="nav-ico">◧</span>Dashboard</a>
+    <a href="#/inspection" class="nav-item" data-page="inspection"><span class="nav-ico">◎</span>Inspection</a>
+    <a href="#/rotation" class="nav-item" data-page="rotation"><span class="nav-ico">⟳</span>Rotation Test</a>
+    <a href="#/compare" class="nav-item" data-page="compare"><span class="nav-ico">⫸</span>Model Compare</a>
+    <a href="#/history" class="nav-item" data-page="history"><span class="nav-ico">☰</span>History</a>
+    <a href="#/models" class="nav-item" data-page="models"><span class="nav-ico">⬢</span>Models</a>
+  </nav>
+  <div class="sidebar-foot">
+    <div class="sys-dot" id="sysDot"></div>
+    <span id="sysStatus">connecting…</span>
+  </div>
+</aside>
+
+<div class="main">
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <div>
+      <h1 class="page-title" id="pageTitle">Dashboard</h1>
+      <p class="page-sub" id="pageSub">Intelligent Semiconductor Surface Defect Detection System</p>
+    </div>
+    <div class="topbar-right">
+      <span class="chip" id="chipDevice">…</span>
+      <span class="chip chip-accent" id="chipModels">…</span>
+    </div>
+  </header>
+
+  <main class="content" id="content">
+
+    <!-- ============================ DASHBOARD ============================ -->
+    <section class="page" id="page-dashboard">
+      <div class="stat-grid">
+        <div class="card stat-card"><div class="stat-label">Total Inspections</div><div class="stat-value" id="stTotal">—</div></div>
+        <div class="card stat-card ok"><div class="stat-label">Normal Wafers</div><div class="stat-value" id="stNormal">—</div></div>
+        <div class="card stat-card bad"><div class="stat-label">Defective Wafers</div><div class="stat-value" id="stDefect">—</div></div>
+        <div class="card stat-card"><div class="stat-label">Last Inspection</div><div class="stat-value stat-time" id="stLast">—</div></div>
+      </div>
+      <div class="dash-grid">
+        <div class="card">
+          <div class="card-head"><h2>Recent Inspections</h2><a class="link" href="#/history">view all →</a></div>
+          <div class="table-wrap"><table class="tbl" id="recentTbl">
+            <thead><tr><th>Time</th><th>Image</th><th>Model</th><th>Prediction</th><th>Conf.</th><th>Angle</th></tr></thead>
+            <tbody><tr><td colspan="6" class="muted">Loading…</td></tr></tbody>
+          </table></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h2>Primary Model</h2><span class="badge" id="pmStatus">…</span></div>
+          <div id="pmInfo" class="kv-list"><p class="muted">Loading…</p></div>
+          <p class="foot-note">Metrics: P3 post-freeze single-pass TEST evaluation (n=702). Dataset-level results — not single-image confidence.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h2>Experiment Data Summary</h2><span class="badge badge-dim">dataset-level · P3 artifacts</span></div>
+        <div class="chart-box"><canvas id="dashAccChart"></canvas></div>
+        <p class="foot-note">Test accuracy / macro-F1 of every registered model, read from <code>phase4/p3/results/classification/p3_test_evaluation.json</code>. Single-image confidences are shown separately on each result page.</p>
+      </div>
+    </section>
+
+    <!-- =========================== INSPECTION ============================ -->
+    <section class="page hidden" id="page-inspection">
+      <div class="insp-grid">
+        <div class="card">
+          <div class="card-head"><h2>1 · Wafer Image</h2><span class="badge badge-dim">PNG / JPG / JPEG</span></div>
+          <div class="dropzone" id="dropzone">
+            <input type="file" id="fileInput" accept=".png,.jpg,.jpeg" hidden>
+            <div class="dz-inner" id="dzInner">
+              <div class="dz-ico">⬆</div>
+              <p>Drag &amp; drop a wafer image here<br><span class="muted">or click to browse</span></p>
+            </div>
+            <img id="previewImg" class="hidden" alt="preview">
+          </div>
+          <div class="file-meta hidden" id="fileMeta"></div>
+          <div class="row-btns hidden" id="fileBtns">
+            <button class="btn btn-ghost" id="btnReplace">Replace Image</button>
+            <button class="btn btn-ghost danger" id="btnClear">Clear</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h2>2 · Rotation</h2><span class="badge" id="rotBadge">0°</span></div>
+          <p class="hint">Rotation is applied <b>server-side with PIL to the actual pixels</b> sent to the model. The on-screen preview below is display-only. The original image is never modified.</p>
+          <div class="rot-preview-wrap"><img id="rotPreview" class="hidden" alt="rotation preview"></div>
+          <div class="rot-btns">
+            <button class="btn btn-ghost" data-rot="-90">⟲ 90°</button>
+            <button class="btn btn-ghost" data-rot="90">⟳ 90°</button>
+            <button class="btn btn-ghost" data-rot="180">⟲⟳ 180°</button>
+            <button class="btn btn-ghost" data-rot="reset">Reset</button>
+          </div>
+          <div class="slider-row">
+            <input type="range" id="rotSlider" min="0" max="360" step="1" value="0">
+            <span class="mono" id="rotVal">0°</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h2>3 · Model &amp; Run</h2></div>
+          <label class="field-label">Model</label>
+          <select id="modelSelect" class="select"></select>
+          <div id="modelMiniInfo" class="mini-info"></div>
+          <label class="check-row"><input type="checkbox" id="saveImageChk"> Save image with this record (optional; off by default)</label>
+          <button class="btn btn-primary btn-big" id="btnRun">▶ RUN AI INSPECTION</button>
+          <div class="run-status hidden" id="runStatus">
+            <div class="loader-bar"><div class="loader-fill"></div></div>
+            <span id="runStatusText">Running real model inference…</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card hidden" id="resultCard">
+        <div class="card-head"><h2>Inspection Result</h2><span class="badge" id="resBadge">—</span></div>
+        <div class="verdict" id="verdict"></div>
+        <div class="res-grid">
+          <div class="res-cell"><span class="res-k">Predicted Class</span><span class="res-v" id="rClass">—</span></div>
+          <div class="res-cell"><span class="res-k">Confidence</span><span class="res-v accent" id="rConf">—</span></div>
+          <div class="res-cell"><span class="res-k">Inference Time</span><span class="res-v" id="rTime">—</span></div>
+          <div class="res-cell"><span class="res-k">Device / Dtype</span><span class="res-v" id="rDev">—</span></div>
+          <div class="res-cell"><span class="res-k">Rotation Angle</span><span class="res-v" id="rAngle">—</span></div>
+          <div class="res-cell"><span class="res-k">Model Input</span><span class="res-v" id="rInput">—</span></div>
+          <div class="res-cell"><span class="res-k">Model</span><span class="res-v" id="rModel">—</span></div>
+          <div class="res-cell"><span class="res-k">Inspection ID</span><span class="res-v" id="rId">—</span></div>
+        </div>
+        <div class="res-charts">
+          <div class="chart-box"><canvas id="probChart"></canvas></div>
+          <div class="img-panel">
+            <h3>Images</h3>
+            <div class="img-row">
+              <figure><figcaption>Original (uploaded)</figcaption><img id="resOriginal" alt="original"></figure>
+              <figure><figcaption>Model input — rotated server-side (PIL)</figcaption><img id="resRotated" alt="rotated preview"></figure>
+            </div>
+            <p class="foot-note">Classification model only — no defect localization / segmentation is claimed. Probabilities are softmax of the model's real 9-class logits.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================== ROTATION TEST =========================== -->
+    <section class="page hidden" id="page-rotation">
+      <div class="card">
+        <div class="card-head"><h2>Rotation Robustness Test</h2><span class="badge badge-dim">measured — invariance NOT assumed</span></div>
+        <p class="hint">The same image is pushed through the selected model at 0° / 90° / 180° / 270°. Every row is a real forward pass. The baseline model was trained with ±180° rotation augmentation — this page shows what that actually delivers.</p>
+        <div class="rot-ctrl">
+          <div class="dropzone small" id="rotDropzone">
+            <input type="file" id="rotFileInput" accept=".png,.jpg,.jpeg" hidden>
+            <div class="dz-inner" id="rotDzInner"><div class="dz-ico">⬆</div><p>Drop image / click</p></div>
+            <img id="rotPreviewImg" class="hidden" alt="preview">
+          </div>
+          <div class="rot-ctrl-right">
+            <label class="field-label">Model</label>
+            <select id="rotModelSelect" class="select"></select>
+            <button class="btn btn-primary" id="btnRotRun">▶ RUN ROTATION TEST</button>
+            <div class="run-status hidden" id="rotRunStatus"><div class="loader-bar"><div class="loader-fill"></div></div><span>Running 4 real inferences…</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="card hidden" id="rotResultCard">
+        <div class="card-head"><h2>Results</h2><span class="badge" id="rotConsistency">—</span></div>
+        <div class="table-wrap"><table class="tbl" id="rotTbl">
+          <thead><tr><th>Angle</th><th>Predicted Class</th><th>Confidence</th><th>Inference (ms)</th><th>Status</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+        <div class="chart-box"><canvas id="rotChart"></canvas></div>
+      </div>
+    </section>
+
+    <!-- ============================ COMPARE ============================== -->
+    <section class="page hidden" id="page-compare">
+      <div class="card">
+        <div class="card-head"><h2>Multi-Model Comparison</h2><span class="badge badge-dim">single image · real inference</span></div>
+        <div class="rot-ctrl">
+          <div class="dropzone small" id="cmpDropzone">
+            <input type="file" id="cmpFileInput" accept=".png,.jpg,.jpeg" hidden>
+            <div class="dz-inner" id="cmpDzInner"><div class="dz-ico">⬆</div><p>Drop image / click</p></div>
+            <img id="cmpPreviewImg" class="hidden" alt="preview">
+          </div>
+          <div class="rot-ctrl-right">
+            <label class="field-label">Models (multi-select)</label>
+            <div class="chip-multi" id="cmpModelChips"></div>
+            <label class="field-label">Rotation</label>
+            <select id="cmpAngle" class="select">
+              <option value="0">0°</option><option value="90">90°</option>
+              <option value="180">180°</option><option value="270">270°</option>
+            </select>
+            <button class="btn btn-primary" id="btnCmpRun">▶ RUN COMPARISON</button>
+            <div class="run-status hidden" id="cmpRunStatus"><div class="loader-bar"><div class="loader-fill"></div></div><span>Running real inferences…</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="card hidden" id="cmpResultCard">
+        <div class="card-head"><h2>B · Single-Image Inference Results</h2><span class="badge badge-dim">measured on this image</span></div>
+        <div class="table-wrap"><table class="tbl" id="cmpTbl">
+          <thead><tr><th>Model</th><th>Predicted Class</th><th>Confidence</th><th>Inference (ms)</th><th>Parameters</th><th>Model Size</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+        <div class="cmp-charts">
+          <div class="chart-box"><canvas id="cmpConfChart"></canvas></div>
+          <div class="chart-box"><canvas id="cmpTimeChart"></canvas></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h2>A · Dataset-Level Evaluation Metrics</h2><span class="badge badge-dim">P3 TEST n=702 · frozen artifacts</span></div>
+        <div class="cmp-charts">
+          <div class="chart-box"><canvas id="cmpAccChart"></canvas></div>
+          <div class="chart-box"><canvas id="cmpSizeChart"></canvas></div>
+        </div>
+        <p class="foot-note">Accuracy / Macro-F1 from the frozen P3 test evaluation; model size from checkpoint files on disk. These are dataset-level numbers — they are <b>not</b> the confidence of any single image above.</p>
+      </div>
+    </section>
+
+    <!-- ============================ HISTORY ============================== -->
+    <section class="page hidden" id="page-history">
+      <div class="card">
+        <div class="card-head"><h2>Inspection History</h2>
+          <div class="hist-ctrl">
+            <select id="histClassFilter" class="select slim"><option value="">All classes</option></select>
+            <select id="histSort" class="select slim"><option value="desc">Newest first</option><option value="asc">Oldest first</option></select>
+            <button class="btn btn-ghost" id="btnCsv">⬇ Export CSV</button>
+            <button class="btn btn-ghost danger" id="btnClearAll">Clear All</button>
+          </div>
+        </div>
+        <div class="table-wrap"><table class="tbl" id="histTbl">
+          <thead><tr><th>#</th><th>Time</th><th>Image</th><th>Model</th><th>Prediction</th><th>Conf.</th><th>ms</th><th>Angle</th><th>Img Saved</th><th></th></tr></thead>
+          <tbody><tr><td colspan="10" class="muted">Loading…</td></tr></tbody>
+        </table></div>
+      </div>
+    </section>
+
+    <!-- ============================= MODELS ============================== -->
+    <section class="page hidden" id="page-models">
+      <div class="card">
+        <div class="card-head"><h2>Model Registry</h2><span class="badge badge-dim">real checkpoints · real P3 metrics</span></div>
+        <p class="hint">Every model below is a real checkpoint in this repository, rebuilt with the frozen P3 recipe. Metrics come from the P3 post-freeze TEST evaluation (n=702); fields without recorded data show <b>N/A</b> — nothing is fabricated.</p>
+      </div>
+      <div class="model-grid" id="modelGrid"></div>
+    </section>
+
+  </main>
+</div>
+
+<!-- detail modal -->
+<div class="modal-backdrop hidden" id="modalBackdrop">
+  <div class="modal card" id="modalBox">
+    <div class="card-head"><h2 id="modalTitle">Inspection Detail</h2><button class="btn btn-ghost" id="modalClose">✕</button></div>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap"></div>
+<script src="app.js"></script>
+</body>
+</html>

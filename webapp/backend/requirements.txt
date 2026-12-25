@@ -1,0 +1,20 @@
+# WAFER AI webapp — Python dependencies.
+#
+# The research environment (conda env `mmipVLM`, Python 3.11,
+# torch 2.14.1+cu130, CUDA 13.0) already provides torch, torchvision,
+# numpy, pillow and opencv — DO NOT reinstall those (research rule).
+# Only the web-layer packages below were added:
+#
+#   pip install fastapi uvicorn python-multipart
+#
+# Pinned to the versions verified working in this repo (2026-12-25):
+fastapi>=0.133,<0.140
+uvicorn>=0.54,<0.60
+python-multipart>=0.0.32
+
+# NOTE: pydantic-core must match the installed pydantic (2.14.1 ->
+# pydantic-core 2.50.1). If `import pydantic` fails with
+# "cannot import name 'ArgsKwargs'", run:
+#   pip install --force-reinstall --no-deps pydantic-core==2.50.1
+# (this was required in the mmipVLM env; the stale binary predated the
+# pydantic upgrade).
