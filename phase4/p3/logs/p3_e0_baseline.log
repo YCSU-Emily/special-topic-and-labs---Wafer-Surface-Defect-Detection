@@ -1,0 +1,6 @@
+FLOPs bs1 = 1,301,350,656 (torch FlopCounterMode)
+GPU peak mem bs32 = 444.8 MiB; ref latency bs1 = 0.7637 ms (fastpath OFF)
+CPU peak RSS delta: bs1 x10 = 0.0 MiB, bs32 x3 = 0.0 MiB
+CPU ref latency bs1 = 8.61 ms
+VALID acc = 0.9886 (ckpt meta 0.9886039886039886, match=True) macroF1 = 0.9886 worst-recall = 0.9744
+E0 COMPLETE

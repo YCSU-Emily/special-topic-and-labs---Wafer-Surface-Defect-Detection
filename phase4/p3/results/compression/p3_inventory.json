@@ -1,0 +1,219 @@
+{
+ "stage": "1_inventory",
+ "seed": 42,
+ "git": {
+  "head": "2e6377848ed3555bdd7a5a29a37a0c79ed6c6c81",
+  "head_short": "2e63778",
+  "branch": "main",
+  "status_tracked": [
+   "?? phase4/p3/",
+   "?? phase4/results/p2_feats_Center.npz",
+   "?? phase4/results/p2_feats_Donut.npz",
+   "?? phase4/results/p2_feats_Edge-Loc.npz",
+   "?? phase4/results/p2_feats_Edge-Ring.npz",
+   "?? phase4/results/p2_feats_Local.npz",
+   "?? phase4/results/p2_feats_Near-Full.npz",
+   "?? phase4/results/p2_feats_Normal.npz",
+   "?? phase4/results/p2_feats_Random.npz",
+   "?? phase4/results/p2_feats_Scratch.npz"
+  ],
+  "tracked_modifications": []
+ },
+ "environment": {
+  "python": "3.11.17",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "gpu_capability": [
+   12,
+   0
+  ],
+  "driver": "580.196.07",
+  "cpu_count": 20,
+  "conda_env": null
+ },
+ "baseline_sha256": {
+  "phase3/models/ms_nose_rot_caug_best.pth": "80560da85838042ed965dd7a0ac2c4e41527c04811cea1379fb8027bc062b40b",
+  "phase3/models/e7_caug_best.pth": "1b1a3b511069f08ba485dfb0314dd5c0031662ebbcd0e74b6d6db1bee2f97f7b",
+  "phase3/models/loco_v3_Center_best.pth": "b125efd45a98e4b5f83585c25a53dcf72868f9bb45b9a683d41c487aab66f773",
+  "phase3/models/loco_v3_Donut_best.pth": "1f077c0d565eae95cc812bfb5240cf1379cb43b0b20c6fce5fb4e93b590be1d4",
+  "phase3/models/loco_v3_Edge-Loc_best.pth": "9d63ee5c6d407cd5671e3e5b032f6dbf057799ced5a96e95b27a9ce515ab690a",
+  "phase3/models/loco_v3_Edge-Ring_best.pth": "32822cc3aac81b58624bb676300a35d542f1b4bf795cb4387e9d0309b61b084d",
+  "phase3/models/loco_v3_Local_best.pth": "06b5b8bfdb4daf111019958da90709877a6b75190c9166e98743e89482bbecb6",
+  "phase3/models/loco_v3_Near-Full_best.pth": "0d60cf49acac08abef459f84270b4ea4ee1cef29059e14fccc2a0d6d3c5d142e",
+  "phase3/models/loco_v3_Normal_best.pth": "a6eebfb225f3507755edaccee4a10b08029de3cd35d1801d050c2b6b56f3e7b5",
+  "phase3/models/loco_v3_Random_best.pth": "238634e7fe75e38a867dbb22b1a2665691102587203ad11f67606a5ad5f66ae9",
+  "phase3/models/loco_v3_Scratch_best.pth": "0e73ad91a4e040b749267517f4edd336d88cb3d59afeebbae491641603b55996",
+  "phase4/results/p1_consistency.json": "f001878f508261d66b0e7b729b59687933c7b31d8c2b4b999fef4af972a30901",
+  "phase4/results/p1_inference_validation.csv": "198e4c87d07203cd9cb4bbd6a3f29fab4a93df8620914c4649d4252a08d51656",
+  "phase4/results/p1_inference_validation.json": "ab2ea05e5507007436323c4db4023d7f9db4fc4e1c943d4d6b974a1be505f520",
+  "phase4/results/p1_input_sizes.json": "fc5a411d09f4562c8f10e4c46ff4048e91214e4aa5a59f9ce2f20924cba731c3",
+  "phase4/results/p1_input_sizes_hook_contaminated_v1.json": "9b3474cc99d400775a0412df353d925af2a59a856854471b2ca925b23ee22b8d",
+  "phase4/results/p1_input_sizes_v2_clockartifact.json": "74355e4a8712306f92b4ec4048713a9d8612bf1b5ddb5742308eaa010af23c7f",
+  "phase4/results/p1_session1_latency.json": "de07075f08fbfd5e6021c5b051931c7138136afb2e22575b5951aaf3bc02c93d",
+  "phase4/results/p1_session2_latency.json": "387972758f6865bf494d77d1770e6cf56947e46c8715db79afe7abd7b965c21d",
+  "phase4/results/p1_session3_latency.json": "986c578834e28a524570c5263321af3001498ee9fc7889b09df31c1671a331fb",
+  "phase4/results/p2_feats_Center.npz": "2b9ab8d83257ca5b3a8a388f2a40f0244dabb8ec009996c19e69e0fb45abca89",
+  "phase4/results/p2_feats_Donut.npz": "7979ce98c1fff83197e9f81f8b50e494003f3a2f0b99f7f9e75cf5c0305ab483",
+  "phase4/results/p2_feats_Edge-Loc.npz": "103cafd2206d6aa216bfa262e8a51013f113c5e70ba9db4bd32f0d19a0bec706",
+  "phase4/results/p2_feats_Edge-Ring.npz": "2e54dfc4a57ce242e48fe19b4c928a8e32a0c558281bc3393b35ba9f7ee234de",
+  "phase4/results/p2_feats_Local.npz": "3562b55a6f38c41146a9b8001887efc9734699a377c9d1c446edec30ef5fa15c",
+  "phase4/results/p2_feats_Near-Full.npz": "b1649ec2899dde39c5d842c29bfd66bb4403df8238c75cf70db9ad0a69e69311",
+  "phase4/results/p2_feats_Normal.npz": "05e44f2b4d40ed0c6691c2477a986b1438f60c0c460ed39cd11addf9e92f3448",
+  "phase4/results/p2_feats_Random.npz": "560a52bfd841b6cdb3d729f5911c9fc03a2bc52eeb59bd6e5c1d7e425bc37f8d",
+  "phase4/results/p2_feats_Scratch.npz": "fa3d4ae204c6a7b718746f2ec41b5863d1458e7909a5f9c616bbccb4afa2c0fc",
+  "phase4/results/p2_phase1_audit.json": "d0bb085145cc297553ee998956e99a8c55d38ccb9ee96a048542df3beaf866aa",
+  "phase4/results/p2_phase1_results.csv": "5c20b6ed2d3364a3c74dc29e192f7a450ef10b709d96ebde4c73fc2dc849c108",
+  "phase4/results/p2_phase1_results.json": "980503f1149b5d9c8d6a88fd598bf21990071482b8660f5e505712e9d61c5775",
+  "phase4/results/p2_phase1_scores_Center.npz": "4211761eccb2bf917107998db1a62f67575051c700015ec4eeb438f99abca8a1",
+  "phase4/results/p2_phase1_scores_Donut.npz": "4269ff9e4c071f96c2acb4e11f8f4d413e19ec89990427b30597e3a102d85403",
+  "phase4/results/p2_phase1_scores_Edge-Loc.npz": "d56cd4023761c31a46cd418383cf803866de7228b06a455355918a3aa175c4e3",
+  "phase4/results/p2_phase1_scores_Edge-Ring.npz": "d281be9eca456890f3e61e8f9e47c83e1078920b5774547d40c2c42fd935b15f",
+  "phase4/results/p2_phase1_scores_Local.npz": "abe22fb8866da3718b31be9c8aa33001ca829763101eb03dfc18882418407b06",
+  "phase4/results/p2_phase1_scores_Near-Full.npz": "c2fe63269ffa605c7c75bea9ac1fc93e3a90bb55c113db8ee6695e8dd96bf60e",
+  "phase4/results/p2_phase1_scores_Normal.npz": "fcb9ba7a078f79e53f0490bae9bbf910d97bc16a2a16f26edaf725b545dc0f3d",
+  "phase4/results/p2_phase1_scores_Random.npz": "fee9ba171a9af967081ebb3ebd3c5ae3ab9aca5a1c590681f6601f3240d9b658",
+  "phase4/results/p2_phase1_scores_Scratch.npz": "31aee4bdc98c011db1d4a165d55a83abca0650a3ce67bb0cc308b22cb5c3c5de",
+  "phase4/results/p2_phase2_audit.json": "6aa0ccf910012084949c3267aa6937f2d3439b95bde6887a68cfe50b22439a0d",
+  "phase4/results/p2_phase2_results.csv": "d001b6cbcde3638fdd61ec9fd879f0cf87099670ad12b5140a2fa53b9e0b47e6",
+  "phase4/results/p2_phase2_results.json": "1d30033805f00605c305de0d9b363837f9e33feee5ae3422acfccea3c6970149",
+  "phase4/results/p2_phase2_scores_Center.npz": "4a041e8681592a25daf621fbeaf9eb57ae4e323f53ab772da630e406297b2e13",
+  "phase4/results/p2_phase2_scores_Donut.npz": "211804a967d61904f4a2f65d0e4ad6b72c54ded14b53b4d1c86a65e254d02696",
+  "phase4/results/p2_phase2_scores_Edge-Loc.npz": "593d75cd7b50a0c228d06e811790d09a9a9688b1d19fee906a7b69c5e1f9260c",
+  "phase4/results/p2_phase2_scores_Edge-Ring.npz": "60f6c43e9b467b66e7e6d097e9af6205833f4d6e6f0e18c45dde6e91cba02e77",
+  "phase4/results/p2_phase2_scores_Local.npz": "fa98d20f379a0cf8c3a3b60df0fb6fac6af68706193b46c75d30293c522f403a",
+  "phase4/results/p2_phase2_scores_Near-Full.npz": "f4842ccbab127b556a75d5540c76845d713f1048424a86d099686a9e06a31844",
+  "phase4/results/p2_phase2_scores_Normal.npz": "44ab73295f6d1b019a97582352fbf48e8203616e1f40b1b378cb2365a1f34622",
+  "phase4/results/p2_phase2_scores_Random.npz": "574eb995284622e88b8e6f44a4250e4b55f7883d9e942dbf83ac7c74a82f08c0",
+  "phase4/results/p2_phase2_scores_Scratch.npz": "d6ae7bc292dbe6ce5224ae7b27feaee74c7201da468b5ff8d8f985d1df857782",
+  "phase4/results/p2_phase2_selection.json": "690a289a6bf25aaaf1af0234848baee2ecf3d4eeb645d43ae1dac373ac0c1e09",
+  "phase4/results/p2_phase3_analysis.json": "a9b6ec65b458764b34d4e09ce058d74e821e6ddf7cbaa1c08f5d413a0bc1d6bd",
+  "phase4/results/p2_phase3_frozen_hardness.json": "534cdf42427a1fe3875f5c17ba402968385a515504744a79ba80e014ee311a83",
+  "phase4/results/p2_phase3_postaudit.json": "79b04f7e8baefbd8710f805521f3ca13940e799a635a610c02d905c384996d21",
+  "phase4/results/p2_phase3_prerun_audit.json": "77d6e2d36a917820c3e4c27b9e575c741c3eae2635c870fb3c2fdddcdef32fa8",
+  "phase4/results/p2_phase3_protocols_cells.npz": "aca05c9d8e43b75ff8aae264dd45b9ade8ef8b299a18a80b1dc13052be7d86f1",
+  "phase4/results/p2_phase3_protocols_results.json": "1f87711cc89feb89860b665c7660d7cf879a703981958aa9d75c036c019757ab",
+  "phase4/results/p2_selection.json": "3a247fde7ff85e3edd38b508c22ab8507dc23e3efc0ae8c005e01ebc021bf0ba",
+  "phase3/results/openset_loco_v3.json": "08a17d719df7e325bbec153473f91d3afb078d66a61406cdf287bd21b42b5b6e",
+  "phase3/results/phase3_final_summary.json": "e087e8a7bfecf68c2fc0da5ff50943b6ae5719d2b341b6c5a780f0ae7bf182ab",
+  "phase3/results/inference_opt_results.json": "13f83949971c0e342dc5c1078c3f639cf529ae4c0077a7fd721cc21e547edc55"
+ },
+ "n_baseline_files": 64,
+ "data": {
+  "train": {
+   "n": 5607,
+   "classes": [
+    "Center",
+    "Donut",
+    "Edge-Loc",
+    "Edge-Ring",
+    "Local",
+    "Near-Full",
+    "Normal",
+    "Random",
+    "Scratch"
+   ],
+   "per_class": {
+    "Center": 623,
+    "Donut": 623,
+    "Edge-Loc": 623,
+    "Edge-Ring": 623,
+    "Local": 623,
+    "Near-Full": 623,
+    "Normal": 623,
+    "Random": 623,
+    "Scratch": 623
+   },
+   "balanced": true
+  },
+  "valid": {
+   "n": 702,
+   "classes": [
+    "Center",
+    "Donut",
+    "Edge-Loc",
+    "Edge-Ring",
+    "Local",
+    "Near-Full",
+    "Normal",
+    "Random",
+    "Scratch"
+   ],
+   "per_class": {
+    "Center": 78,
+    "Donut": 78,
+    "Edge-Loc": 78,
+    "Edge-Ring": 78,
+    "Local": 78,
+    "Near-Full": 78,
+    "Normal": 78,
+    "Random": 78,
+    "Scratch": 78
+   },
+   "balanced": true
+  },
+  "test": {
+   "n": 702,
+   "classes": [
+    "Center",
+    "Donut",
+    "Edge-Loc",
+    "Edge-Ring",
+    "Local",
+    "Near-Full",
+    "Normal",
+    "Random",
+    "Scratch"
+   ],
+   "per_class": {
+    "Center": 78,
+    "Donut": 78,
+    "Edge-Loc": 78,
+    "Edge-Ring": 78,
+    "Local": 78,
+    "Near-Full": 78,
+    "Normal": 78,
+    "Random": 78,
+    "Scratch": 78
+   },
+   "balanced": true
+  }
+ },
+ "artifacts_readable": {
+  "n": 53,
+  "failed": 0
+ },
+ "calibration_manifest_sha256": "452c720fc93bf3a7c71581f3e58ea9670c1ab29e19a5714039c834807d174f19",
+ "calibration_n_total": 1026,
+ "design_consistency": {
+  "cls_model": {
+   "model_type": "hybrid_ms",
+   "num_classes": 9,
+   "use_se": false,
+   "params": 646953,
+   "file_bytes": 2610079
+  },
+  "loco_fold_example": {
+   "model_type": "hybrid_ms",
+   "num_classes": 8,
+   "use_se": true,
+   "held_out": "Center",
+   "params": 651064
+  },
+  "expected_from_design": {
+   "cls_params": 646953,
+   "loco_params": 651064,
+   "cls_test_acc": 0.9858,
+   "cls_macro_f1": 0.9857,
+   "ood_maha_auroc": 0.8798
+  },
+  "matches_design": true
+ },
+ "pre_registered_thresholds": {
+  "cls_degradation_pp_max": 0.5,
+  "ood_auroc_min": 0.8698,
+  "ood_tpr_fpr5_min": 0.5754,
+  "latency_degradation_max_pct": 5,
+  "found_in_design": true
+ }
+}

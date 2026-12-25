@@ -1,0 +1,528 @@
+{
+ "experiment": "E1_precision",
+ "git_head": "2e63778",
+ "seed": 42,
+ "variants": {
+  "e1a_fp16_cast": {
+   "accuracy": 0.9886,
+   "macro_f1": 0.9886,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9744,
+    "Edge-Ring": 0.9744,
+    "Local": 0.9744,
+    "Near-Full": 0.9872,
+    "Normal": 1.0,
+    "Random": 1.0,
+    "Scratch": 0.9872
+   },
+   "worst_class_recall": 0.9744,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     76,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2,
+     76,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     76,
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     77,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     77
+    ]
+   ],
+   "n": 702,
+   "prediction_agreement_with_ref": 1.0,
+   "logit_mae_vs_ref": 0.00143,
+   "logit_max_abs_diff_vs_ref": 0.012213,
+   "execution_dtype": "torch.float16",
+   "param_dtype_histogram": {
+    "torch.float16": 646953
+   },
+   "nan_inf_logits": 0,
+   "checkpoint": {
+    "path": "phase4/p3/checkpoints/fp16/ms_nose_rot_caug_fp16.pth",
+    "size_bytes": 1312543,
+    "sha256": "6db60b31a2ab7914ace1643418f1181bbb17c774c79da41491119a1ba4fba6cd",
+    "state_params": 646953,
+    "dtype_note": "torch.float16",
+    "roundtrip_max_abs_logit_diff": 0.0
+   },
+   "gpu_peak_mem_bs32_mib": 282.5
+  },
+  "e1a_fp16_autocast": {
+   "accuracy": 0.9886,
+   "macro_f1": 0.9886,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9744,
+    "Edge-Ring": 0.9744,
+    "Local": 0.9744,
+    "Near-Full": 0.9872,
+    "Normal": 1.0,
+    "Random": 1.0,
+    "Scratch": 0.9872
+   },
+   "worst_class_recall": 0.9744,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     76,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2,
+     76,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     76,
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     77,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     77
+    ]
+   ],
+   "n": 702,
+   "prediction_agreement_with_ref": 1.0,
+   "logit_mae_vs_ref": 0.001286,
+   "logit_max_abs_diff_vs_ref": 0.01425,
+   "method": "autocast(torch.float16) on FP32 weights",
+   "nan_inf_logits": 0
+  },
+  "e1b_bf16_cast": {
+   "accuracy": 0.9886,
+   "macro_f1": 0.9886,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9744,
+    "Edge-Ring": 0.9744,
+    "Local": 0.9744,
+    "Near-Full": 0.9872,
+    "Normal": 1.0,
+    "Random": 1.0,
+    "Scratch": 0.9872
+   },
+   "worst_class_recall": 0.9744,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     76,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2,
+     76,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     76,
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     77,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     77
+    ]
+   ],
+   "n": 702,
+   "prediction_agreement_with_ref": 1.0,
+   "logit_mae_vs_ref": 0.008326,
+   "logit_max_abs_diff_vs_ref": 0.116292,
+   "execution_dtype": "torch.bfloat16",
+   "param_dtype_histogram": {
+    "torch.bfloat16": 646953
+   },
+   "nan_inf_logits": 0,
+   "checkpoint": {
+    "path": "phase4/p3/checkpoints/bf16/ms_nose_rot_caug_bf16.pth",
+    "size_bytes": 1312543,
+    "sha256": "2ad3114d26a1e84adfe3e504d135a57bfeb1361bd5f63ad2aa1225a26357aa2c",
+    "state_params": 646953,
+    "dtype_note": "torch.bfloat16",
+    "roundtrip_max_abs_logit_diff": 0.0
+   },
+   "gpu_peak_mem_bs32_mib": 285.0
+  },
+  "e1b_bf16_autocast": {
+   "accuracy": 0.9886,
+   "macro_f1": 0.9886,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9744,
+    "Edge-Ring": 0.9744,
+    "Local": 0.9744,
+    "Near-Full": 0.9872,
+    "Normal": 1.0,
+    "Random": 1.0,
+    "Scratch": 0.9872
+   },
+   "worst_class_recall": 0.9744,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     76,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     2,
+     76,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     76,
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     77,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     77
+    ]
+   ],
+   "n": 702,
+   "prediction_agreement_with_ref": 1.0,
+   "logit_mae_vs_ref": 0.007549,
+   "logit_max_abs_diff_vs_ref": 0.077229,
+   "method": "autocast(torch.bfloat16) on FP32 weights",
+   "nan_inf_logits": 0
+  }
+ },
+ "notes": [
+  "cast checkpoints keep FP32 original untouched",
+  "BF16 vs FP16 dynamic range differs; both reported separately, no cross-inference",
+  "test split NOT touched"
+ ]
+}

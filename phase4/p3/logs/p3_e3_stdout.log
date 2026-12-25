@@ -1,0 +1,82 @@
+[p3 13:11:51] ROUND-TRIP: PrunedHybridMS@original-dims vs HybridMS max|d|=0.0 (must be 0.0)
+[p3 13:11:51] head importance analysis: [3054.3, 3048.1, 3243.1, 2970.1]
+[p3 13:11:51] === conv_10pct ===
+[p3 13:12:01]   params=619,587 (95.8% of FP32) FLOPs=1,180,051,712 pre-FT acc=0.9573
+[p3 13:12:12]     ep1/10 train_loss=0.0227 valid_acc=0.9886 best=0.9886 (11s)
+[p3 13:12:22]     ep2/10 train_loss=0.0135 valid_acc=0.9858 best=0.9886 (21s)
+[p3 13:12:33]     ep3/10 train_loss=0.0137 valid_acc=0.9943 best=0.9943 (32s)
+[p3 13:12:42]     ep4/10 train_loss=0.0119 valid_acc=0.9929 best=0.9943 (41s)
+[p3 13:12:53]     ep5/10 train_loss=0.0113 valid_acc=0.9929 best=0.9943 (52s)
+[p3 13:13:03]     ep6/10 train_loss=0.0114 valid_acc=0.9943 best=0.9943 (62s)
+[p3 13:13:13]     ep7/10 train_loss=0.0118 valid_acc=0.9972 best=0.9972 (72s)
+[p3 13:13:23]     ep8/10 train_loss=0.0104 valid_acc=0.9929 best=0.9972 (82s)
+[p3 13:13:34]     ep9/10 train_loss=0.0093 valid_acc=0.9943 best=0.9972 (92s)
+[p3 13:13:43]     ep10/10 train_loss=0.0097 valid_acc=0.9943 best=0.9972 (102s)
+[p3 13:13:44]   post-FT acc=0.9972 (best_val=0.9971509971509972) f1=0.9971 agree=0.9915 ckpt=2497499B
+[p3 13:13:44] === conv_20pct ===
+[p3 13:13:54]   params=594,318 (91.9% of FP32) FLOPs=1,007,966,848 pre-FT acc=0.9573
+[p3 13:14:04]     ep1/10 train_loss=0.0227 valid_acc=0.9886 best=0.9886 (10s)
+[p3 13:14:14]     ep2/10 train_loss=0.0135 valid_acc=0.9858 best=0.9886 (20s)
+[p3 13:14:24]     ep3/10 train_loss=0.0139 valid_acc=0.9943 best=0.9943 (31s)
+[p3 13:14:34]     ep4/10 train_loss=0.0115 valid_acc=0.9900 best=0.9943 (40s)
+[p3 13:14:44]     ep5/10 train_loss=0.0112 valid_acc=0.9929 best=0.9943 (50s)
+[p3 13:14:54]     ep6/10 train_loss=0.0104 valid_acc=0.9957 best=0.9957 (60s)
+[p3 13:15:03]     ep7/10 train_loss=0.0123 valid_acc=0.9943 best=0.9957 (69s)
+[p3 13:15:14]     ep8/10 train_loss=0.0099 valid_acc=0.9929 best=0.9957 (80s)
+[p3 13:15:24]     ep9/10 train_loss=0.0098 valid_acc=0.9943 best=0.9957 (90s)
+[p3 13:15:34]     ep10/10 train_loss=0.0097 valid_acc=0.9943 best=0.9957 (100s)
+[p3 13:15:35]   post-FT acc=0.9957 (best_val=0.9957264957264957) f1=0.9957 agree=0.9929 ckpt=2396443B
+[p3 13:15:35] === conv_30pct ===
+[p3 13:15:43]   params=569,390 (88.0% of FP32) FLOPs=844,894,848 pre-FT acc=0.2735
+[p3 13:15:53]     ep1/10 train_loss=0.5194 valid_acc=0.9672 best=0.9672 (10s)
+[p3 13:16:03]     ep2/10 train_loss=0.0436 valid_acc=0.9801 best=0.9801 (20s)
+[p3 13:16:14]     ep3/10 train_loss=0.0235 valid_acc=0.9858 best=0.9858 (31s)
+[p3 13:16:24]     ep4/10 train_loss=0.0173 valid_acc=0.9858 best=0.9858 (41s)
+[p3 13:16:34]     ep5/10 train_loss=0.0158 valid_acc=0.9900 best=0.9900 (52s)
+[p3 13:16:44]     ep6/10 train_loss=0.0145 valid_acc=0.9886 best=0.9900 (61s)
+[p3 13:16:54]     ep7/10 train_loss=0.0177 valid_acc=0.9900 best=0.9900 (71s)
+[p3 13:17:05]     ep8/10 train_loss=0.0125 valid_acc=0.9915 best=0.9915 (82s)
+[p3 13:17:15]     ep9/10 train_loss=0.0144 valid_acc=0.9900 best=0.9915 (92s)
+[p3 13:17:25]     ep10/10 train_loss=0.0129 valid_acc=0.9900 best=0.9915 (102s)
+[p3 13:17:26]   post-FT acc=0.9915 (best_val=0.9914529914529915) f1=0.9915 agree=0.9915 ckpt=2296731B
+[p3 13:17:26] === ffn_10pct ===
+[p3 13:17:37]   params=626,907 (96.9% of FP32) FLOPs=1,353,093,888 pre-FT acc=0.9915
+[p3 13:17:47]     ep1/10 train_loss=0.0187 valid_acc=0.9886 best=0.9886 (11s)
+[p3 13:17:57]     ep2/10 train_loss=0.0144 valid_acc=0.9858 best=0.9886 (21s)
+[p3 13:18:07]     ep3/10 train_loss=0.0136 valid_acc=0.9900 best=0.9900 (31s)
+[p3 13:18:18]     ep4/10 train_loss=0.0111 valid_acc=0.9929 best=0.9929 (41s)
+[p3 13:18:28]     ep5/10 train_loss=0.0105 valid_acc=0.9886 best=0.9929 (52s)
+[p3 13:18:38]     ep6/10 train_loss=0.0099 valid_acc=0.9943 best=0.9943 (61s)
+[p3 13:18:48]     ep7/10 train_loss=0.0113 valid_acc=0.9943 best=0.9943 (71s)
+[p3 13:18:57]     ep8/10 train_loss=0.0104 valid_acc=0.9943 best=0.9943 (81s)
+[p3 13:19:08]     ep9/10 train_loss=0.0096 valid_acc=0.9943 best=0.9943 (91s)
+[p3 13:19:17]     ep10/10 train_loss=0.0099 valid_acc=0.9943 best=0.9943 (101s)
+[p3 13:19:18]   post-FT acc=0.9943 (best_val=0.9943019943019943) f1=0.9943 agree=0.9943 ckpt=2526813B
+[p3 13:19:18] === ffn_20pct ===
+[p3 13:19:29]   params=607,632 (93.9% of FP32) FLOPs=1,345,529,088 pre-FT acc=0.9915
+[p3 13:19:39]     ep1/10 train_loss=0.0191 valid_acc=0.9886 best=0.9886 (10s)
+[p3 13:19:49]     ep2/10 train_loss=0.0142 valid_acc=0.9872 best=0.9886 (20s)
+[p3 13:19:59]     ep3/10 train_loss=0.0128 valid_acc=0.9915 best=0.9915 (30s)
+[p3 13:20:08]     ep4/10 train_loss=0.0114 valid_acc=0.9929 best=0.9929 (40s)
+[p3 13:20:19]     ep5/10 train_loss=0.0113 valid_acc=0.9943 best=0.9943 (51s)
+[p3 13:20:29]     ep6/10 train_loss=0.0098 valid_acc=0.9957 best=0.9957 (60s)
+[p3 13:20:38]     ep7/10 train_loss=0.0110 valid_acc=0.9943 best=0.9957 (70s)
+[p3 13:20:49]     ep8/10 train_loss=0.0097 valid_acc=0.9943 best=0.9957 (80s)
+[p3 13:20:59]     ep9/10 train_loss=0.0096 valid_acc=0.9957 best=0.9957 (90s)
+[p3 13:21:08]     ep10/10 train_loss=0.0091 valid_acc=0.9943 best=0.9957 (100s)
+[p3 13:21:09]   post-FT acc=0.9957 (best_val=0.9957264957264957) f1=0.9957 agree=0.9929 ckpt=2449757B
+[p3 13:21:09] === ffn_30pct ===
+[p3 13:21:20]   params=587,586 (90.8% of FP32) FLOPs=1,337,661,696 pre-FT acc=0.9886
+[p3 13:21:31]     ep1/10 train_loss=0.0187 valid_acc=0.9886 best=0.9886 (11s)
+[p3 13:21:40]     ep2/10 train_loss=0.0144 valid_acc=0.9858 best=0.9886 (21s)
+[p3 13:21:50]     ep3/10 train_loss=0.0133 valid_acc=0.9915 best=0.9915 (31s)
+[p3 13:22:00]     ep4/10 train_loss=0.0123 valid_acc=0.9929 best=0.9929 (41s)
+[p3 13:22:10]     ep5/10 train_loss=0.0108 valid_acc=0.9915 best=0.9929 (50s)
+[p3 13:22:20]     ep6/10 train_loss=0.0099 valid_acc=0.9943 best=0.9943 (60s)
+[p3 13:22:30]     ep7/10 train_loss=0.0113 valid_acc=0.9943 best=0.9943 (70s)
+[p3 13:22:40]     ep8/10 train_loss=0.0109 valid_acc=0.9886 best=0.9943 (80s)
+[p3 13:22:50]     ep9/10 train_loss=0.0097 valid_acc=0.9929 best=0.9943 (90s)
+[p3 13:22:59]     ep10/10 train_loss=0.0097 valid_acc=0.9943 best=0.9943 (100s)
+[p3 13:23:00]   post-FT acc=0.9943 (best_val=0.9943019943019943) f1=0.9943 agree=0.9943 ckpt=2369437B
+[p3 13:23:00] E3 COMPLETE
+E3_EXIT=0

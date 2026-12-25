@@ -1,0 +1,150 @@
+{
+ "experiment": "E0_fp32_baseline",
+ "git_head": "2e63778",
+ "fastpath_off": true,
+ "seed": 42,
+ "checkpoint": {
+  "path": "phase3/models/ms_nose_rot_caug_best.pth",
+  "sha256": "80560da85838042ed965dd7a0ac2c4e41527c04811cea1379fb8027bc062b40b",
+  "size_bytes": 2610079
+ },
+ "parameters": {
+  "trainable": 646953,
+  "state_dict": 646953
+ },
+ "flops_bs1": 1301350656,
+ "gpu_peak_mem_bs32_mib": 444.8,
+ "gpu_latency_ref_bs1_ms": 0.7637,
+ "cpu_peak_mem_bs1_mib_rss_delta": 0.0,
+ "cpu_peak_mem_bs32_mib_rss_delta": 0.0,
+ "cpu_peak_mem_method": "subprocess ru_maxrss delta vs load-only control; bs1 delta may be below RSS resolution (activations fit in already-reserved arenas) — bs32 delta reported as the reliable CPU memory indicator; tracemalloc N/A (cannot see torch native allocs)",
+ "cpu_latency_ref_bs1_ms": 8.61,
+ "valid_metrics": {
+  "accuracy": 0.9886,
+  "macro_f1": 0.9886,
+  "per_class_recall": {
+   "Center": 1.0,
+   "Donut": 1.0,
+   "Edge-Loc": 0.9744,
+   "Edge-Ring": 0.9744,
+   "Local": 0.9744,
+   "Near-Full": 0.9872,
+   "Normal": 1.0,
+   "Random": 1.0,
+   "Scratch": 0.9872
+  },
+  "worst_class_recall": 0.9744,
+  "confusion_matrix": [
+   [
+    78,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    78,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    76,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    2,
+    76,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    76,
+    0,
+    0,
+    0,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    77,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    78,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    78,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    77
+   ]
+  ],
+  "n": 702
+ },
+ "ckpt_meta_val_accuracy": 0.9886039886039886,
+ "valid_acc_matches_ckpt_meta": true,
+ "cited_references": {
+  "test_acc_phase3": 0.9858,
+  "test_macro_f1_phase3": 0.9857,
+  "source": "phase3/results/phase3_final_summary.json (frozen)",
+  "p1_eager_bs1_ms": 0.688,
+  "p1_source": "phase4/results/p1_inference_validation.json",
+  "note": "P1 latency measured WITH MHA fastpath ON; P3 runs all variants with fastpath OFF for internal fairness."
+ }
+}

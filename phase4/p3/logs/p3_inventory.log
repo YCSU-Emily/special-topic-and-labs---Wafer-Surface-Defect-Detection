@@ -1,0 +1,12 @@
+git HEAD=2e63778 branch=main
+tracked modifications: 0 (must be 0)
+env: torch 2.14.1+cu130 cuda 13.0 gpu NVIDIA GeForce RTX 5090 cap [12, 0]
+baseline sha256 recorded: 64 files (11 checkpoints + 53 artifacts)
+data train: n=5607 classes=9 balanced=True
+data valid: n=702 classes=9 balanced=True
+data test: n=702 classes=9 balanced=True
+P1/P2 artifacts readable: 53/53
+calibration manifest: 1026 train images (9x114), sha256=452c720fc93bf3a7
+design consistency: cls_model params=646953 use_se=False; loco params=651064 -> matches=True
+pre-registered thresholds present in design doc: True
+Stage 1 COMPLETE

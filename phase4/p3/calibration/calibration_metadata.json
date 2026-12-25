@@ -1,0 +1,5 @@
+{
+ "manifest_sha256": "452c720fc93bf3a7c71581f3e58ea9670c1ab29e19a5714039c834807d174f19",
+ "created": null,
+ "rule": "TRAIN split only; valid/test never used for calibration; fold variants use the 8 known classes of that fold (subset of the same manifest)"
+}

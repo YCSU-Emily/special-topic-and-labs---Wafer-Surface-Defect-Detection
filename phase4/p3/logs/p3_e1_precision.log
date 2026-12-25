@@ -1,0 +1,9 @@
+=== e1a_fp16_cast ===
+saved phase4/p3/checkpoints/fp16/ms_nose_rot_caug_fp16.pth size=1312543 sha256=6db60b31a2ab7914 roundtrip_max_diff=0.0
+  acc=0.9886 f1=0.9886 agree=1.0 logit_MAE=0.00143 max|d|=0.012213 nan_inf=0
+  autocast: acc=0.9886 agree=1.0 max|d|=0.01425
+=== e1b_bf16_cast ===
+saved phase4/p3/checkpoints/bf16/ms_nose_rot_caug_bf16.pth size=1312543 sha256=2ad3114d26a1e84a roundtrip_max_diff=0.0
+  acc=0.9886 f1=0.9886 agree=1.0 logit_MAE=0.008326 max|d|=0.116292 nan_inf=0
+  autocast: acc=0.9886 agree=1.0 max|d|=0.077229
+E1 COMPLETE

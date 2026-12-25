@@ -1,0 +1,147 @@
+{
+ "accuracy": 0.9915,
+ "macro_f1": 0.9915,
+ "per_class_recall": {
+  "Center": 1.0,
+  "Donut": 1.0,
+  "Edge-Loc": 0.9744,
+  "Edge-Ring": 1.0,
+  "Local": 0.9744,
+  "Near-Full": 0.9872,
+  "Normal": 1.0,
+  "Random": 1.0,
+  "Scratch": 0.9872
+ },
+ "worst_class_recall": 0.9744,
+ "confusion_matrix": [
+  [
+   78,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   78,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   76,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   0,
+   0,
+   78,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   76,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   77,
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   78,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   78,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   77
+  ]
+ ],
+ "n": 702,
+ "prediction_agreement_with_ref": 0.9972,
+ "logit_mae_vs_ref": 0.026572,
+ "logit_max_abs_diff_vs_ref": 0.33995,
+ "nan_inf_logits": 0,
+ "cpu_latency_ref_bs1_ms": 7.71,
+ "quantized_modules": 8,
+ "quantized_module_names": [
+  "proj",
+  "encoder.layers.0.linear1",
+  "encoder.layers.0.linear2",
+  "encoder.layers.1.linear1",
+  "encoder.layers.1.linear2",
+  "encoder.layers.2.linear1",
+  "encoder.layers.2.linear2",
+  "head"
+ ],
+ "state_dict_dtype_histogram": {
+  "histogram": {
+   "torch.float32": 431528,
+   "torch.int64": 8
+  },
+  "int8_numel": 0,
+  "float_numel": 431536,
+  "int8_param_fraction": 0.0
+ },
+ "roundtrip_max_abs_logit_diff": 0.0,
+ "checkpoint_size_bytes": 1972409,
+ "checkpoint_sha256": "1ff3a4c118a101e7e6767af79859bfeaaa2b86931d38ac52e8e43372cf897fff",
+ "method": "torch.ao.quantization.quantize_dynamic {nn.Linear}, qint8, CPU backend"
+}

@@ -1,0 +1,86 @@
+{
+ "minimal_conv_x86_eager": {
+  "ok": false,
+  "error": "TypeError",
+  "message": "'bool' object is not callable",
+  "traceback_tail": [
+   "    \"param_is_quantized\": conv.weight().is_quantized(),",
+   "                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "TypeError: 'bool' object is not callable"
+  ]
+ },
+ "minimal_linear_x86_eager": {
+  "ok": false,
+  "error": "TypeError",
+  "message": "'bool' object is not callable",
+  "traceback_tail": [
+   "    \"param_is_quantized\": lin.weight().is_quantized(),",
+   "                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "TypeError: 'bool' object is not callable"
+  ]
+ },
+ "full_fx_global_static": {
+  "ok": true,
+  "result": {
+   "forward": true,
+   "finite": true,
+   "max_abs_diff_vs_fp32": 0.1034
+  }
+ },
+ "full_fx_linear_only_static": {
+  "ok": false,
+  "error": "ValueError",
+  "message": "QConfig received observer instance, please pass observer class instead. Use MyObserver.with_args(x=1) to override arguments to constructor if needed",
+  "traceback_tail": [
+   "  File \"/home/emily/miniconda3/envs/mmipVLM/lib/python3.11/site-packages/torch/ao/quantization/qconfig.py\", line 112, in __new__",
+   "    raise ValueError(",
+   "ValueError: QConfig received observer instance, please pass observer class instead. Use MyObserver.with_args(x=1) to override arguments to constructor if needed"
+  ]
+ },
+ "gpu_dynamic_int8": {
+  "ok": false,
+  "error": "NotImplementedError",
+  "message": "Could not run 'quantized::linear_dynamic' with arguments from the 'CUDA' backend. This could be because the operator doesn't exist for this backend, or was omitted during the selective/custom build process (if using custom build). If you are a Facebook employee using PyTorch on mobile, please visit https://fburl.com/ptmfixes for possible resolutions. 'quantized::linear_dynamic' is only available f",
+  "traceback_tail": [
+   "PreDispatch: registered at /__w/pytorch/pytorch/aten/src/ATen/core/PythonFallbackKernel.cpp:204 [backend fallback]",
+   "PythonDispatcher: registered at /__w/pytorch/pytorch/aten/src/ATen/core/PythonFallbackKernel.cpp:196 [backend fallback]",
+   ""
+  ]
+ },
+ "gpu_static_int8_eager": {
+  "ok": false,
+  "error": "NotImplementedError",
+  "message": "Could not run 'quantized::conv2d.new' with arguments from the 'CUDA' backend. This could be because the operator doesn't exist for this backend, or was omitted during the selective/custom build process (if using custom build). If you are a Facebook employee using PyTorch on mobile, please visit https://fburl.com/ptmfixes for possible resolutions. 'quantized::conv2d.new' is only available for these",
+  "traceback_tail": [
+   "PreDispatch: registered at /__w/pytorch/pytorch/aten/src/ATen/core/PythonFallbackKernel.cpp:204 [backend fallback]",
+   "PythonDispatcher: registered at /__w/pytorch/pytorch/aten/src/ATen/core/PythonFallbackKernel.cpp:196 [backend fallback]",
+   ""
+  ]
+ },
+ "gpu_autocast_fp16": {
+  "ok": true,
+  "result": {
+   "forward": true,
+   "finite": true,
+   "out_dtype": "torch.float16"
+  }
+ },
+ "gpu_autocast_bf16": {
+  "ok": true,
+  "result": {
+   "forward": true,
+   "finite": true,
+   "out_dtype": "torch.bfloat16"
+  }
+ },
+ "cpu_bf16_cast": {
+  "ok": true,
+  "result": {
+   "forward": true,
+   "finite": true,
+   "out_dtype": "torch.bfloat16"
+  }
+ },
+ "engine": "x86",
+ "fastpath_off": true
+}

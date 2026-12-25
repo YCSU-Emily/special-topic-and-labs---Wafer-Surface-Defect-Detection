@@ -1,0 +1,403 @@
+{
+ "experiment": "E4_combined",
+ "git_head": "2e63778",
+ "selection_rule": "highest post-FT valid acc within FP32-0.5pp band; tie-break: lower param fraction (pre-registered, no test input)",
+ "selected": "conv_10pct",
+ "within_acceptance_band": true,
+ "selected_post_ft_valid_acc": 0.9972,
+ "combos": {
+  "e4a_pruned_fp16": {
+   "accuracy": 0.9972,
+   "macro_f1": 0.9971,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9744,
+    "Edge-Ring": 1.0,
+    "Local": 1.0,
+    "Near-Full": 1.0,
+    "Normal": 1.0,
+    "Random": 1.0,
+    "Scratch": 1.0
+   },
+   "worst_class_recall": 0.9744,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     76,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78
+    ]
+   ],
+   "n": 702,
+   "prediction_agreement_with_ref": 0.9915,
+   "logit_mae_vs_ref": 0.611274,
+   "logit_max_abs_diff_vs_ref": 4.069406,
+   "checkpoint": {
+    "path": "phase4/p3/checkpoints/combined/ms_pruned_conv_10pct_fp16.pth",
+    "size_bytes": 1258007,
+    "sha256": "f0b20ba29018902e1bdf9e587484ac69f8866cd8578f84c8134f742ddfe4ff32",
+    "state_params": 619587,
+    "dtype_note": null
+   },
+   "nan_inf_logits": 0
+  },
+  "e4b_pruned_dynint8": {
+   "accuracy": 0.9972,
+   "macro_f1": 0.9971,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9744,
+    "Edge-Ring": 1.0,
+    "Local": 1.0,
+    "Near-Full": 1.0,
+    "Normal": 1.0,
+    "Random": 1.0,
+    "Scratch": 1.0
+   },
+   "worst_class_recall": 0.9744,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     76,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78
+    ]
+   ],
+   "n": 702,
+   "prediction_agreement_with_ref": 0.9915,
+   "logit_mae_vs_ref": 0.612756,
+   "logit_max_abs_diff_vs_ref": 4.046025,
+   "nan_inf_logits": 0,
+   "quantized_modules": 8,
+   "checkpoint_size_bytes": 1863217,
+   "checkpoint_sha256": "8a560eb490f4d4857e250fa4c71b703e0136e92d4e85e48c84a1fbc132814a8b",
+   "method": "pruned + dynamic INT8 (Linear-only, CPU)"
+  },
+  "e4c_pruned_fx_static": {
+   "accuracy": 0.9972,
+   "macro_f1": 0.9971,
+   "per_class_recall": {
+    "Center": 1.0,
+    "Donut": 1.0,
+    "Edge-Loc": 0.9744,
+    "Edge-Ring": 1.0,
+    "Local": 1.0,
+    "Near-Full": 1.0,
+    "Normal": 1.0,
+    "Random": 1.0,
+    "Scratch": 1.0
+   },
+   "worst_class_recall": 0.9744,
+   "confusion_matrix": [
+    [
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     76,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     78
+    ]
+   ],
+   "n": 702,
+   "prediction_agreement_with_ref": 0.9915,
+   "logit_mae_vs_ref": 0.614511,
+   "logit_max_abs_diff_vs_ref": 4.217278,
+   "nan_inf_logits": 0,
+   "qdq": {
+    "quantize_nodes": 6,
+    "dequantize_nodes": 3,
+    "graph_nodes": 65
+   },
+   "checkpoint_size_bytes": 1938971,
+   "checkpoint_sha256": "5eb6708c0d86cc64c117239bbd1391fc1409251827a92e43200d8016c6de590f",
+   "method": "pruned + FX static full INT8 (CPU)"
+  }
+ },
+ "individual_vs_combined": {
+  "e0_fp32_valid_acc": 0.9886,
+  "e3_best_post_ft_valid_acc": 0.9972,
+  "e2a_dynamic_valid_acc": 0.9915,
+  "e2b_fx_full_valid_acc": 0.9872,
+  "e4a_pruned_fp16_valid_acc": 0.9972,
+  "note": "individual effects (E1/E2/E3) vs combined (E4); no test-based selection was performed"
+ }
+}

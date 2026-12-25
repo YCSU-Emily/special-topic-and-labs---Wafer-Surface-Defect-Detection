@@ -1,0 +1,126 @@
+{
+ "accuracy": 0.9972,
+ "macro_f1": 0.9971,
+ "per_class_recall": {
+  "Center": 1.0,
+  "Donut": 1.0,
+  "Edge-Loc": 0.9744,
+  "Edge-Ring": 1.0,
+  "Local": 1.0,
+  "Near-Full": 1.0,
+  "Normal": 1.0,
+  "Random": 1.0,
+  "Scratch": 1.0
+ },
+ "worst_class_recall": 0.9744,
+ "confusion_matrix": [
+  [
+   78,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   78,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   76,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   0,
+   0,
+   78,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   78,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   78,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   78,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   78,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   78
+  ]
+ ],
+ "n": 702,
+ "prediction_agreement_with_ref": 0.9915,
+ "logit_mae_vs_ref": 0.612756,
+ "logit_max_abs_diff_vs_ref": 4.046025,
+ "nan_inf_logits": 0,
+ "quantized_modules": 8,
+ "checkpoint_size_bytes": 1863217,
+ "checkpoint_sha256": "8a560eb490f4d4857e250fa4c71b703e0136e92d4e85e48c84a1fbc132814a8b",
+ "method": "pruned + dynamic INT8 (Linear-only, CPU)"
+}

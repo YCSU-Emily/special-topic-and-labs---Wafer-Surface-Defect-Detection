@@ -1,0 +1,8 @@
+selection: best=conv_10pct post-FT valid acc=0.9972 params=619,587 within_band=True
+=== E4a pruned + FP16 cast ===
+  acc=0.9972 f1=0.9971 agree=0.9915 ckpt=1258007B
+=== E4b pruned + dynamic INT8 ===
+  e4b_pruned_conv_10pct_dynint8: acc=0.9972 f1=0.9971 agree=0.9915 max|d|=4.046025
+=== E4c pruned + FX static full ===
+  e4c_pruned_conv_10pct_fxstatic: acc=0.9972 f1=0.9971 agree=0.9915 max|d|=4.217278
+E4 COMPLETE

@@ -1,0 +1,147 @@
+{
+ "accuracy": 0.9872,
+ "macro_f1": 0.9872,
+ "per_class_recall": {
+  "Center": 1.0,
+  "Donut": 1.0,
+  "Edge-Loc": 0.9744,
+  "Edge-Ring": 0.9744,
+  "Local": 0.9744,
+  "Near-Full": 0.9872,
+  "Normal": 1.0,
+  "Random": 1.0,
+  "Scratch": 0.9744
+ },
+ "worst_class_recall": 0.9744,
+ "confusion_matrix": [
+  [
+   78,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   78,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   76,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   0,
+   2,
+   76,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   76,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   77,
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   78,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   78,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   76
+  ]
+ ],
+ "n": 702,
+ "prediction_agreement_with_ref": 0.9986,
+ "logit_mae_vs_ref": 0.072533,
+ "logit_max_abs_diff_vs_ref": 0.836908,
+ "nan_inf_logits": 0,
+ "cpu_latency_ref_bs1_ms": 4.64,
+ "graph_op_kinds": {
+  "quantize_per_tensor": 6,
+  "dequantize": 3
+ },
+ "qdq": {
+  "quantize_nodes": 6,
+  "dequantize_nodes": 3,
+  "graph_nodes": 65
+ },
+ "state_dict_dtype_histogram": {
+  "histogram": {
+   "torch.float32": 423635,
+   "torch.int64": 19,
+   "torch.qint8": 205664
+  },
+  "int8_numel": 205664,
+  "float_numel": 423654,
+  "int8_param_fraction": 0.3268
+ },
+ "rebuild_determinism_max_diff": 0.0,
+ "state_dict_reload_max_diff": 0.0,
+ "checkpoint_size_bytes": 1968343,
+ "checkpoint_sha256": "e7b72fe605387138956db13e005b91f103d36579803c3dfcedd090ce052ffb47",
+ "method": "FX graph-mode static PTQ (full), x86 qconfig, calibration=1026 train images"
+}
