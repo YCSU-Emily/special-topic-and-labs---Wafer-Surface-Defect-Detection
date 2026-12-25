@@ -3,7 +3,7 @@
 > Research on rotation-robust and computation-efficient deep learning for
 > wafer surface defect recognition.
 
-**Master's-level research project** on wafer surface defect classification
+wafer surface defect classification
 from optical microscopy images, spanning two experiment phases:
 
 - **Phase 1** — baseline optimization and an E0–E7 ablation study that
@@ -397,23 +397,6 @@ $PY make_plots.py && $PY make_plots_c.py && $PY make_plots_d.py
 $PY finalize_p3.py                        # Step 5: final CSV + summary JSON
 ```
 
-## Reports
-
-**Phase 1** (root `reports/`): `research_upgrade_zh_TW.md` (main research
-report, 繁體中文), `final_report.md` / `final_report_zh_TW.md`,
-`tutorial_zh_TW.md`, `README_phase1_original.md` (archived original README).
-
-**Phase 2** (`phase2/reports/`, 繁體中文): `phase2_final_report_zh_TW.md`
-(final report — audit, statistics, equivariance, DTP, open-set, proxy shift,
-conclusions), `research_audit_zh_TW.md` (26-check audit),
-`cross_dataset_feasibility_zh_TW.md` (WM-811K / cross-fab feasibility).
-
-**Phase 3** (`phase3/reports/`, 繁體中文): `phase3_final_report_zh_TW.md`
-(最終報告 — 四大 priority、Step 4 模型選擇、負面結果索引、限制),
-`phase3_research_plan_zh_TW.md` (執行前計畫), 週期報告
-`phase3A_contrast_report_zh_TW.md` / `phase3B_openset_report_zh_TW.md` /
-`phase3C_acceleration_report_zh_TW.md` / `phase3D_domain_report_zh_TW.md`,
-`domain_dataset_search_zh_TW.md` (D0 資料集搜索證據).
 
 **Final evidence tables**: `phase2/results/phase2_final_results.csv` (442
 rows, every row carries its evidence file) and
