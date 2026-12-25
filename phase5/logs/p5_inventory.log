@@ -1,0 +1,8 @@
+[p5 2026-12-25T18:09:19+08:00 (CST, UTC+8)] git HEAD=d9a5b19 branch=main tracked_mods=0 untracked=10 head_ok=True
+[p5 2026-12-25T18:09:19+08:00 (CST, UTC+8)] baseline SHA256: 64/64 checked, 0 mismatch
+[p5 2026-12-25T18:09:19+08:00 (CST, UTC+8)] P3 variant SHA256: 9 checked, 0 mismatch
+[p5 2026-12-25T18:09:19+08:00 (CST, UTC+8)] directories missing=[]
+[p5 2026-12-25T18:09:19+08:00 (CST, UTC+8)] dataset: train=5607 valid=702 test=702 classes=9
+[p5 2026-12-25T18:09:19+08:00 (CST, UTC+8)] P3 audit verdict=PASS {'PASS': 20, 'FAIL': 0, 'WARN': 0}
+[p5 2026-12-25T18:09:19+08:00 (CST, UTC+8)] spot-reads: 10/10 readable
+[p5 2026-12-25T18:09:19+08:00 (CST, UTC+8)] experiment index: 25 rows

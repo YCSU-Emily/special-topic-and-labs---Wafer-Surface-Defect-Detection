@@ -1,0 +1,11 @@
+[p5 2026-12-25T18:41:12+08:00 (CST, UTC+8)] C1 [SUPPORTED] 原始 Hybrid CNN-Transformer 模型具有良好的分類能力
+[p5 2026-12-25T18:41:12+08:00 (CST, UTC+8)] C2 [SUPPORTED] FP16/BF16 能在維持分類表現的情況下提供低精度推論選項
+[p5 2026-12-25T18:41:12+08:00 (CST, UTC+8)] C3 [SUPPORTED] INT8 的效益取決於量化方式與 backend
+[p5 2026-12-25T18:41:34+08:00 (CST, UTC+8)] C1 [SUPPORTED] 原始 Hybrid CNN-Transformer 模型具有良好的分類能力
+[p5 2026-12-25T18:41:34+08:00 (CST, UTC+8)] C2 [SUPPORTED] FP16/BF16 能在維持分類表現的情況下提供低精度推論選項
+[p5 2026-12-25T18:41:34+08:00 (CST, UTC+8)] C3 [SUPPORTED] INT8 的效益取決於量化方式與 backend
+[p5 2026-12-25T18:41:34+08:00 (CST, UTC+8)] C4 [SUPPORTED] Structured Pruning 能透過實際 tensor shape reduction 降低模型參數量
+[p5 2026-12-25T18:41:34+08:00 (CST, UTC+8)] C5 [SUPPORTED] 剪枝後 fine-tuning 對模型性能恢復具有重要作用
+[p5 2026-12-25T18:41:34+08:00 (CST, UTC+8)] C6 [SUPPORTED] 分類準確率維持不代表 OOD Detection 能力一定維持
+[p5 2026-12-25T18:41:34+08:00 (CST, UTC+8)] C7 [SUPPORTED] Pruning 與 FP16 組合具有部署上的整體效益
+[p5 2026-12-25T18:41:34+08:00 (CST, UTC+8)] C8 [SUPPORTED] Pruning 與 Dynamic INT8 的組合在本次實驗中取得最高 OOD AUROC

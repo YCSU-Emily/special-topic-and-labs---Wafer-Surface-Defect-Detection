@@ -1,0 +1,2 @@
+[p5 2026-12-25T18:37:55+08:00 (CST, UTC+8)] AUROC matrix: fp32_cache=0.8798, fp16=0.8798, bf16=0.8791, dyn_int8=0.8817, fx_full=0.8445, pruned_ft=0.8875, pruned_fp16=0.8874, pruned_dynint8=0.8891, pruned_fxstatic=0.8706
+[p5 2026-12-25T18:37:55+08:00 (CST, UTC+8)] stability dynint8-vs-fp32: {'n_folds': 9, 'wins_a': 5, 'ties': 0, 'losses_a': 4, 'mean_diff': 0.0093, 'std_diff': 0.0325, 'min_diff': -0.029, 'max_diff': 0.0892}

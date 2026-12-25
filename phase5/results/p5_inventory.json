@@ -1,0 +1,680 @@
+{
+  "stage": "p5_inventory",
+  "generated_at": "2026-12-25T18:09:19+08:00 (CST, UTC+8)",
+  "script": "phase5/scripts/p5_inventory.py",
+  "git": {
+    "branch": "main",
+    "head": "d9a5b191ad4b5a5734e7d8184c72de50aca26849",
+    "head_short": "d9a5b19",
+    "tracked_modifications": [],
+    "n_tracked_modifications": 0,
+    "n_untracked": 10,
+    "log5": [
+      "d9a5b19 P3 模型壓縮與量化：E0–E5 完整執行 + 凍結後評估 + 獨立 Audit + 最終報告",
+      "c369a7d P3.4 freeze: E0-E5 valid-phase results + variant registry + preregistered thresholds (phase4/p3)",
+      "2e63778 Phase 4 P3: compression design & feasibility analysis (design-only, no execution)",
+      "f89c4d9 Phase 4 P2 Phase-3: experiment results + raw cells + post-audit PASS (42/0/0) + final report",
+      "9f95817 Phase 4 P2 Phase-3: frozen spec v2 + runner + PRE-RUN AUDIT PASS (59/0)"
+    ],
+    "head_matches_expected": true
+  },
+  "baseline_sha256": {
+    "n_recorded": 64,
+    "n_checked": 64,
+    "n_mismatch": 0,
+    "mismatches": [],
+    "evidence_status": "MEASURED"
+  },
+  "key_checkpoints": {
+    "phase3/models/ms_nose_rot_caug_best.pth": {
+      "sha256": "80560da85838042ed965dd7a0ac2c4e41527c04811cea1379fb8027bc062b40b",
+      "size_bytes": 2610079,
+      "evidence_status": "MEASURED"
+    },
+    "phase3/models/e7_caug_best.pth": {
+      "sha256": "1b1a3b511069f08ba485dfb0314dd5c0031662ebbcd0e74b6d6db1bee2f97f7b",
+      "size_bytes": 2627833,
+      "evidence_status": "MEASURED"
+    },
+    "phase3/models/loco_v3_Center_best.pth": {
+      "sha256": "b125efd45a98e4b5f83585c25a53dcf72868f9bb45b9a683d41c487aab66f773",
+      "size_bytes": 2623879,
+      "evidence_status": "MEASURED"
+    },
+    "phase3/models/loco_v3_Donut_best.pth": {
+      "sha256": "1f077c0d565eae95cc812bfb5240cf1379cb43b0b20c6fce5fb4e93b590be1d4",
+      "size_bytes": 2623813,
+      "evidence_status": "MEASURED"
+    },
+    "phase3/models/loco_v3_Edge-Loc_best.pth": {
+      "sha256": "9d63ee5c6d407cd5671e3e5b032f6dbf057799ced5a96e95b27a9ce515ab690a",
+      "size_bytes": 2624011,
+      "evidence_status": "MEASURED"
+    },
+    "phase3/models/loco_v3_Edge-Ring_best.pth": {
+      "sha256": "32822cc3aac81b58624bb676300a35d542f1b4bf795cb4387e9d0309b61b084d",
+      "size_bytes": 2624141,
+      "evidence_status": "MEASURED"
+    },
+    "phase3/models/loco_v3_Local_best.pth": {
+      "sha256": "06b5b8bfdb4daf111019958da90709877a6b75190c9166e98743e89482bbecb6",
+      "size_bytes": 2623813,
+      "evidence_status": "MEASURED"
+    },
+    "phase3/models/loco_v3_Near-Full_best.pth": {
+      "sha256": "0d60cf49acac08abef459f84270b4ea4ee1cef29059e14fccc2a0d6d3c5d142e",
+      "size_bytes": 2624141,
+      "evidence_status": "MEASURED"
+    },
+    "phase3/models/loco_v3_Normal_best.pth": {
+      "sha256": "a6eebfb225f3507755edaccee4a10b08029de3cd35d1801d050c2b6b56f3e7b5",
+      "size_bytes": 2623879,
+      "evidence_status": "MEASURED"
+    },
+    "phase3/models/loco_v3_Random_best.pth": {
+      "sha256": "238634e7fe75e38a867dbb22b1a2665691102587203ad11f67606a5ad5f66ae9",
+      "size_bytes": 2623879,
+      "evidence_status": "MEASURED"
+    },
+    "phase3/models/loco_v3_Scratch_best.pth": {
+      "sha256": "0e73ad91a4e040b749267517f4edd336d88cb3d59afeebbae491641603b55996",
+      "size_bytes": 2623945,
+      "evidence_status": "MEASURED"
+    }
+  },
+  "p3_variant_sha256": {
+    "n": 9,
+    "n_mismatch": 0,
+    "mismatches": [],
+    "evidence_status": "MEASURED"
+  },
+  "directories": {
+    "phase4/results": "PRESENT",
+    "phase4/src": "PRESENT",
+    "phase4/p3": "PRESENT",
+    "phase4/p3/scripts": "PRESENT",
+    "phase4/p3/results": "PRESENT",
+    "phase4/p3/checkpoints": "PRESENT",
+    "phase4/p3/calibration": "PRESENT",
+    "phase4/p3/logs": "PRESENT",
+    "phase4/p3/audits": "PRESENT",
+    "phase4/reports": "PRESENT",
+    "phase1": "PRESENT",
+    "phase2": "PRESENT",
+    "phase3": "PRESENT",
+    "data": "PRESENT"
+  },
+  "reports": {
+    "P1 report": {
+      "path": "phase4/reports/p1_inference_validation_zh_TW.md",
+      "status": "PRESENT"
+    },
+    "P2 protocol design": {
+      "path": "phase4/reports/p2_phase3_protocol_design_zh_TW.md",
+      "status": "PRESENT"
+    },
+    "P2 final report": {
+      "path": "phase4/reports/p2_phase3_final_report_zh_TW.md",
+      "status": "PRESENT"
+    },
+    "P3 design": {
+      "path": "phase4/reports/p3_compression_design_zh_TW.md",
+      "status": "PRESENT"
+    },
+    "P3 results": {
+      "path": "phase4/reports/p3_compression_results_zh_TW.md",
+      "status": "PRESENT"
+    }
+  },
+  "missing_artifacts": [],
+  "dataset": {
+    "train": {
+      "per_class": {
+        "Center": 623,
+        "Donut": 623,
+        "Edge-Loc": 623,
+        "Edge-Ring": 623,
+        "Local": 623,
+        "Near-Full": 623,
+        "Normal": 623,
+        "Random": 623,
+        "Scratch": 623
+      },
+      "total": 5607,
+      "n_classes": 9
+    },
+    "valid": {
+      "per_class": {
+        "Center": 78,
+        "Donut": 78,
+        "Edge-Loc": 78,
+        "Edge-Ring": 78,
+        "Local": 78,
+        "Near-Full": 78,
+        "Normal": 78,
+        "Random": 78,
+        "Scratch": 78
+      },
+      "total": 702,
+      "n_classes": 9
+    },
+    "test": {
+      "per_class": {
+        "Center": 78,
+        "Donut": 78,
+        "Edge-Loc": 78,
+        "Edge-Ring": 78,
+        "Local": 78,
+        "Near-Full": 78,
+        "Normal": 78,
+        "Random": 78,
+        "Scratch": 78
+      },
+      "total": 702,
+      "n_classes": 9
+    }
+  },
+  "architecture_mapping": {
+    "classification_model": {
+      "architecture": "HybridMS (CNN backbone b1-b4 + 3-layer Transformer encoder d128/4h/FFN256 + head; use_se=False, 9 classes)",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "roles": [
+        "P1 inference validation",
+        "P3 E0-E5 classification",
+        "P3 E0/E1/E2 compression variants"
+      ],
+      "sha256": "80560da85838042ed965dd7a0ac2c4e41527c04811cea1379fb8027bc062b40b"
+    },
+    "ood_fold_models": {
+      "architecture": "HybridMS with use_se=True, 8 classes (LOCO: held-out class removed, labels remapped)",
+      "checkpoints": [
+        "phase3/models/loco_v3_Center_best.pth",
+        "phase3/models/loco_v3_Donut_best.pth",
+        "phase3/models/loco_v3_Edge-Loc_best.pth",
+        "phase3/models/loco_v3_Edge-Ring_best.pth",
+        "phase3/models/loco_v3_Local_best.pth",
+        "phase3/models/loco_v3_Near-Full_best.pth",
+        "phase3/models/loco_v3_Normal_best.pth",
+        "phase3/models/loco_v3_Random_best.pth",
+        "phase3/models/loco_v3_Scratch_best.pth"
+      ],
+      "roles": [
+        "P2 OOD 9-fold LOCO",
+        "P3 OOD matrix (fp32 cache re-extraction + precision/quant/pruned variants)"
+      ],
+      "evidence": "phase4/results/p2_phase1_results.json (folds[].held_out)"
+    },
+    "alternative_model": {
+      "checkpoint": "phase3/models/e7_caug_best.pth",
+      "roles": [
+        "P3 design backup (not used for P3 results)"
+      ],
+      "sha256": "1b1a3b511069f08ba485dfb0314dd5c0031662ebbcd0e74b6d6db1bee2f97f7b"
+    },
+    "evidence_status": "QUOTED (phase3/models listing + P2/P3 records)"
+  },
+  "p3_freeze_audit": {
+    "freeze_manifest": "phase4/p3/results/freeze_manifest.json",
+    "freeze_frozen_at": "2026-12-25T14:04:48",
+    "freeze_git": "2e63778",
+    "n_variants": 12,
+    "preregistered_thresholds": {
+      "source": "design doc §13 (P3.2/P3.3) + authorization §12; frozen BEFORE any test evaluation",
+      "classification_accuracy_min_drop_pp": 0.5,
+      "classification_macro_f1_min_drop": 0.005,
+      "classification_worst_recall_min_drop": 0.01,
+      "ood_maha_cls_auroc_mean_min": 0.8698,
+      "ood_maha_cls_tpr_at_fpr5_mean_min": 0.5754,
+      "latency_degradation_max_pct": 5.0,
+      "e0_test_consistency_targets": {
+        "accuracy": 0.9858,
+        "macro_f1": 0.9857,
+        "ood_auroc_mean": 0.8798,
+        "ood_tpr_fpr5_mean": 0.5954,
+        "source": "p1_input_sizes.json / Phase 3 / P2 aggregate"
+      }
+    },
+    "audit_verdict": "PASS",
+    "audit_counts": {
+      "PASS": 20,
+      "FAIL": 0,
+      "WARN": 0
+    },
+    "evidence_status": "MEASURED"
+  },
+  "artifact_readability": {
+    "phase4/results/p1_consistency.json": "READABLE",
+    "phase4/results/p2_phase1_results.json": "READABLE",
+    "phase4/p3/results/freeze_manifest.json": "READABLE",
+    "phase4/p3/results/classification/p3_test_evaluation.json": "READABLE",
+    "phase4/p3/results/ood/p3_ood_results.json": "READABLE",
+    "phase4/p3/results/benchmark/p3_benchmark_results.json": "READABLE",
+    "phase4/p3/audits/p3_audit.json": "READABLE",
+    "phase4/results/p2_phase1_scores_Center.npz": "READABLE (28 keys)",
+    "phase4/p3/results/ood/p3_ood_scores_Center_fp16.npz": "READABLE (29 keys)",
+    "phase4/results/p2_feats_Center.npz": "READABLE (17 keys)"
+  },
+  "experiment_index": [
+    {
+      "experiment_id": "P1-CONSIST",
+      "phase": "P1",
+      "model": "ms_nose_rot_caug_best.pth",
+      "dataset": "wafer_surface_9class",
+      "split": "test",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "checkpoint_sha256": "80560da85838042ed965dd7a0ac2c4e41527c04811cea1379fb8027bc062b40b",
+      "metrics": {
+        "accuracy": 0.9857549857549858,
+        "macro_f1": 0.9856974137685641,
+        "n_test": 702
+      },
+      "result_path": "phase4/results/p1_consistency.json",
+      "execution_status": "EXECUTED",
+      "note": "eager-vs-compile consistency; MHA fastpath ON (P1 condition)"
+    },
+    {
+      "experiment_id": "P1-LAT-S1",
+      "phase": "P1",
+      "model": "ms_nose_rot_caug_best.pth",
+      "dataset": "wafer_surface_9class",
+      "split": "n/a (timing)",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "checkpoint_sha256": "80560da85838042ed965dd7a0ac2c4e41527c04811cea1379fb8027bc062b40b",
+      "metrics": {
+        "sessions": 1
+      },
+      "result_path": "phase4/results/p1_session1_latency.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P1-LAT-S2",
+      "phase": "P1",
+      "model": "ms_nose_rot_caug_best.pth",
+      "dataset": "wafer_surface_9class",
+      "split": "n/a (timing)",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "checkpoint_sha256": "80560da85838042ed965dd7a0ac2c4e41527c04811cea1379fb8027bc062b40b",
+      "metrics": {
+        "sessions": 2
+      },
+      "result_path": "phase4/results/p1_session2_latency.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P1-LAT-S3",
+      "phase": "P1",
+      "model": "ms_nose_rot_caug_best.pth",
+      "dataset": "wafer_surface_9class",
+      "split": "n/a (timing)",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "checkpoint_sha256": "80560da85838042ed965dd7a0ac2c4e41527c04811cea1379fb8027bc062b40b",
+      "metrics": {
+        "sessions": 3
+      },
+      "result_path": "phase4/results/p1_session3_latency.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P1-VAL",
+      "phase": "P1",
+      "model": "ms_nose_rot_caug_best.pth",
+      "dataset": "wafer_surface_9class",
+      "split": "n/a (validation)",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "checkpoint_sha256": "80560da85838042ed965dd7a0ac2c4e41527c04811cea1379fb8027bc062b40b",
+      "metrics": {
+        "verdicts": "see artifact"
+      },
+      "result_path": "phase4/results/p1_inference_validation.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P2-PH1-OOD",
+      "phase": "P2",
+      "model": "loco_v3_{fold}_best.pth (9 fold models)",
+      "dataset": "wafer_surface_9class",
+      "split": "test (per-fold known/unknown)",
+      "checkpoint": "phase3/models/loco_v3_*_best.pth",
+      "checkpoint_sha256": null,
+      "metrics": {
+        "auroc_cls_maha_per_fold": [
+          0.9124,
+          0.9666,
+          0.8079,
+          0.7336,
+          0.9863,
+          0.9472,
+          0.6366,
+          0.9421,
+          0.9854
+        ],
+        "n_folds": 9
+      },
+      "result_path": "phase4/results/p2_phase1_results.json",
+      "execution_status": "EXECUTED",
+      "note": "LOCO 9-fold; thresholds valid-known q95; P3 fp32_cache parity reference"
+    },
+    {
+      "experiment_id": "P2-PH2",
+      "phase": "P2",
+      "model": "loco_v3_{fold}_best.pth",
+      "dataset": "wafer_surface_9class",
+      "split": "per-fold",
+      "checkpoint": "phase3/models/loco_v3_*_best.pth",
+      "checkpoint_sha256": null,
+      "metrics": {
+        "see artifact": ""
+      },
+      "result_path": "phase4/results/p2_phase2_results.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P2-PH3",
+      "phase": "P2",
+      "model": "loco_v3_{fold}_best.pth",
+      "dataset": "wafer_surface_9class",
+      "split": "per-fold",
+      "checkpoint": "phase3/models/loco_v3_*_best.pth",
+      "checkpoint_sha256": null,
+      "metrics": {
+        "see artifact": ""
+      },
+      "result_path": "phase4/results/p2_phase3_protocols_results.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P3-CLS-_fp32_consistency",
+      "phase": "P3",
+      "model": "ms_nose_rot_caug_best.pth (frozen variant)",
+      "dataset": "wafer_surface_9class",
+      "split": "test (single frozen pass)",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "checkpoint_sha256": "80560da85838042ed965dd7a0ac2c4e41527c04811cea1379fb8027bc062b40b",
+      "metrics": {
+        "accuracy": null,
+        "macro_f1": null,
+        "worst_class_recall": null
+      },
+      "result_path": "phase4/p3/results/classification/_fp32_consistency_test.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P3-CLS-e1a_fp16_autocast",
+      "phase": "P3",
+      "model": "ms_nose_rot_caug_best.pth (frozen variant)",
+      "dataset": "wafer_surface_9class",
+      "split": "test (single frozen pass)",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "checkpoint_sha256": "80560da85838042ed965dd7a0ac2c4e41527c04811cea1379fb8027bc062b40b",
+      "metrics": {
+        "accuracy": 0.9858,
+        "macro_f1": 0.9857,
+        "worst_class_recall": 0.9359
+      },
+      "result_path": "phase4/p3/results/classification/e1a_fp16_autocast_test.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P3-CLS-e1a_fp16_cast",
+      "phase": "P3",
+      "model": "ms_nose_rot_caug_best.pth (frozen variant)",
+      "dataset": "wafer_surface_9class",
+      "split": "test (single frozen pass)",
+      "checkpoint": "phase4/p3/checkpoints/fp16/ms_nose_rot_caug_fp16.pth",
+      "checkpoint_sha256": null,
+      "metrics": {
+        "accuracy": 0.9858,
+        "macro_f1": 0.9857,
+        "worst_class_recall": 0.9359
+      },
+      "result_path": "phase4/p3/results/classification/e1a_fp16_cast_test.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P3-CLS-e1b_bf16_autocast",
+      "phase": "P3",
+      "model": "ms_nose_rot_caug_best.pth (frozen variant)",
+      "dataset": "wafer_surface_9class",
+      "split": "test (single frozen pass)",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "checkpoint_sha256": "80560da85838042ed965dd7a0ac2c4e41527c04811cea1379fb8027bc062b40b",
+      "metrics": {
+        "accuracy": 0.9858,
+        "macro_f1": 0.9857,
+        "worst_class_recall": 0.9359
+      },
+      "result_path": "phase4/p3/results/classification/e1b_bf16_autocast_test.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P3-CLS-e1b_bf16_cast",
+      "phase": "P3",
+      "model": "ms_nose_rot_caug_best.pth (frozen variant)",
+      "dataset": "wafer_surface_9class",
+      "split": "test (single frozen pass)",
+      "checkpoint": "phase4/p3/checkpoints/bf16/ms_nose_rot_caug_bf16.pth",
+      "checkpoint_sha256": null,
+      "metrics": {
+        "accuracy": 0.9858,
+        "macro_f1": 0.9857,
+        "worst_class_recall": 0.9359
+      },
+      "result_path": "phase4/p3/results/classification/e1b_bf16_cast_test.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P3-CLS-e2a_dynamic_int8",
+      "phase": "P3",
+      "model": "ms_nose_rot_caug_best.pth (frozen variant)",
+      "dataset": "wafer_surface_9class",
+      "split": "test (single frozen pass)",
+      "checkpoint": "phase4/p3/checkpoints/int8/ms_nose_rot_caug_dynint8.pth",
+      "checkpoint_sha256": null,
+      "metrics": {
+        "accuracy": 0.9858,
+        "macro_f1": 0.9857,
+        "worst_class_recall": 0.9359
+      },
+      "result_path": "phase4/p3/results/classification/e2a_dynamic_int8_test.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P3-CLS-e2b_static_fx_conv_only",
+      "phase": "P3",
+      "model": "ms_nose_rot_caug_best.pth (frozen variant)",
+      "dataset": "wafer_surface_9class",
+      "split": "test (single frozen pass)",
+      "checkpoint": "phase4/p3/checkpoints/int8/ms_nose_rot_caug_e2b_static_int8_fx_conv_only.pth",
+      "checkpoint_sha256": null,
+      "metrics": {
+        "accuracy": 0.9843,
+        "macro_f1": 0.9843,
+        "worst_class_recall": 0.9359
+      },
+      "result_path": "phase4/p3/results/classification/e2b_static_fx_conv_only_test.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P3-CLS-e2b_static_fx_full",
+      "phase": "P3",
+      "model": "ms_nose_rot_caug_best.pth (frozen variant)",
+      "dataset": "wafer_surface_9class",
+      "split": "test (single frozen pass)",
+      "checkpoint": "phase4/p3/checkpoints/int8/ms_nose_rot_caug_e2b_static_int8_fx_full.pth",
+      "checkpoint_sha256": null,
+      "metrics": {
+        "accuracy": 0.9843,
+        "macro_f1": 0.9843,
+        "worst_class_recall": 0.9359
+      },
+      "result_path": "phase4/p3/results/classification/e2b_static_fx_full_test.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P3-CLS-e3_pruned_conv_10pct_ft",
+      "phase": "P3",
+      "model": "ms_nose_rot_caug_best.pth (frozen variant)",
+      "dataset": "wafer_surface_9class",
+      "split": "test (single frozen pass)",
+      "checkpoint": "phase4/p3/checkpoints/pruning/ms_pruned_conv_10pct_ft.pth",
+      "checkpoint_sha256": null,
+      "metrics": {
+        "accuracy": 0.9929,
+        "macro_f1": 0.9929,
+        "worst_class_recall": 0.9615
+      },
+      "result_path": "phase4/p3/results/classification/e3_pruned_conv_10pct_ft_test.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P3-CLS-e4a_pruned_fp16",
+      "phase": "P3",
+      "model": "ms_nose_rot_caug_best.pth (frozen variant)",
+      "dataset": "wafer_surface_9class",
+      "split": "test (single frozen pass)",
+      "checkpoint": "phase4/p3/checkpoints/combined/ms_pruned_conv_10pct_fp16.pth",
+      "checkpoint_sha256": null,
+      "metrics": {
+        "accuracy": 0.9929,
+        "macro_f1": 0.9929,
+        "worst_class_recall": 0.9615
+      },
+      "result_path": "phase4/p3/results/classification/e4a_pruned_fp16_test.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P3-CLS-e4b_pruned_dynint8",
+      "phase": "P3",
+      "model": "ms_nose_rot_caug_best.pth (frozen variant)",
+      "dataset": "wafer_surface_9class",
+      "split": "test (single frozen pass)",
+      "checkpoint": "phase4/p3/checkpoints/combined/ms_pruned_conv_10pct_dynint8.pth",
+      "checkpoint_sha256": null,
+      "metrics": {
+        "accuracy": 0.9929,
+        "macro_f1": 0.9929,
+        "worst_class_recall": 0.9615
+      },
+      "result_path": "phase4/p3/results/classification/e4b_pruned_dynint8_test.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P3-CLS-e4c_pruned_fxstatic",
+      "phase": "P3",
+      "model": "ms_nose_rot_caug_best.pth (frozen variant)",
+      "dataset": "wafer_surface_9class",
+      "split": "test (single frozen pass)",
+      "checkpoint": "phase4/p3/checkpoints/combined/ms_pruned_conv_10pct_fxstatic.pth",
+      "checkpoint_sha256": null,
+      "metrics": {
+        "accuracy": 0.9915,
+        "macro_f1": 0.9915,
+        "worst_class_recall": 0.9615
+      },
+      "result_path": "phase4/p3/results/classification/e4c_pruned_fxstatic_test.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P3-CLS-fp32_baseline",
+      "phase": "P3",
+      "model": "ms_nose_rot_caug_best.pth",
+      "dataset": "wafer_surface_9class",
+      "split": "test (single frozen pass)",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "checkpoint_sha256": "80560da85838042ed965dd7a0ac2c4e41527c04811cea1379fb8027bc062b40b",
+      "metrics": {
+        "accuracy": 0.9858,
+        "macro_f1": 0.9857,
+        "worst_class_recall": 0.9359
+      },
+      "result_path": "phase4/p3/results/classification/fp32_baseline_test.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    },
+    {
+      "experiment_id": "P3-E2C-GPU-INT8",
+      "phase": "P3",
+      "model": "ms_nose_rot_caug_best.pth",
+      "dataset": "wafer_surface_9class",
+      "split": "n/a",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "checkpoint_sha256": "80560da85838042ed965dd7a0ac2c4e41527c04811cea1379fb8027bc062b40b",
+      "metrics": {},
+      "result_path": "phase4/p3/results/compression/p3_quant_probe.json",
+      "execution_status": "NOT_SUPPORTED",
+      "note": "eager kernels compiled out; FX-on-GPU segfault"
+    },
+    {
+      "experiment_id": "P3-E5-KD-QAT",
+      "phase": "P3",
+      "model": "ms_nose_rot_caug_best.pth",
+      "dataset": "wafer_surface_9class",
+      "split": "n/a",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "checkpoint_sha256": "80560da85838042ed965dd7a0ac2c4e41527c04811cea1379fb8027bc062b40b",
+      "metrics": {},
+      "result_path": "phase4/p3/results/classification/e5_training_decision.json",
+      "execution_status": "NOT_EXECUTED",
+      "note": "trigger not fired (max primary drop 0.0086pp < 0.5pp band)"
+    },
+    {
+      "experiment_id": "P3-E3-HEAD-PRUNE",
+      "phase": "P3",
+      "model": "ms_nose_rot_caug_best.pth",
+      "dataset": "wafer_surface_9class",
+      "split": "n/a",
+      "checkpoint": "phase3/models/ms_nose_rot_caug_best.pth",
+      "checkpoint_sha256": "80560da85838042ed965dd7a0ac2c4e41527c04811cea1379fb8027bc062b40b",
+      "metrics": {},
+      "result_path": "phase4/p3/results/compression/p3_e3_pruning.json",
+      "execution_status": "NOT_EXECUTED",
+      "note": "head pruning architecturally incompatible (d_model=128)"
+    },
+    {
+      "experiment_id": "P3-AUDIT",
+      "phase": "P3",
+      "model": "n/a",
+      "dataset": "wafer_surface_9class",
+      "split": "n/a",
+      "checkpoint": "n/a",
+      "checkpoint_sha256": null,
+      "metrics": {
+        "verdict": "PASS",
+        "counts": {
+          "PASS": 20,
+          "FAIL": 0,
+          "WARN": 0
+        }
+      },
+      "result_path": "phase4/p3/audits/p3_audit.json",
+      "execution_status": "EXECUTED",
+      "note": ""
+    }
+  ],
+  "experiment_index_summary": {
+    "n_experiments": 25,
+    "by_status": {
+      "EXECUTED": 22,
+      "NOT_EXECUTED": 2,
+      "NOT_SUPPORTED": 1
+    }
+  }
+}

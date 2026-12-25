@@ -1,0 +1,297 @@
+{
+  "stage": "p5_cross_phase_consistency",
+  "generated_at": "2026-12-25T18:22:09+08:00 (CST, UTC+8)",
+  "script": "phase5/scripts/p5_cross_phase_check.py",
+  "checks": [
+    {
+      "id": "X1",
+      "name": "class-to-index mapping identical (P1 vs P3)",
+      "status": "CONSISTENT",
+      "detail": {
+        "P1_classes": [
+          "Center",
+          "Donut",
+          "Edge-Loc",
+          "Edge-Ring",
+          "Local",
+          "Near-Full",
+          "Normal",
+          "Random",
+          "Scratch"
+        ],
+        "P3_classes": [
+          "Center",
+          "Donut",
+          "Edge-Loc",
+          "Edge-Ring",
+          "Local",
+          "Near-Full",
+          "Normal",
+          "Random",
+          "Scratch"
+        ]
+      },
+      "evidence": [
+        "phase4/results/p1_consistency.json",
+        "phase5/scripts/p5_lib.py (CLASSES, from P2/P3 frozen records)"
+      ]
+    },
+    {
+      "id": "X2",
+      "name": "test split size identical",
+      "status": "CONSISTENT",
+      "detail": {
+        "P1_n_test": 702,
+        "P3_n_test": 702
+      },
+      "evidence": [
+        "phase4/results/p1_consistency.json",
+        "phase4/p3/results/compression/fp32_baseline_test_logits.pt"
+      ]
+    },
+    {
+      "id": "X3",
+      "name": "test accuracy recomputed from raw logits (P1 vs P3)",
+      "status": "CONSISTENT",
+      "detail": {
+        "P1_acc_recomputed": 0.985755,
+        "P3_acc_recomputed": 0.985755,
+        "P1_recorded": 0.9857549857549858,
+        "P3_recorded": 0.9858,
+        "P1_recorded_vs_recomputed_diff": 0.0
+      },
+      "evidence": [
+        "phase4/results/p1_eager_logits.npy",
+        "phase4/p3/results/compression/fp32_baseline_test_logits.pt",
+        "phase4/results/p1_consistency.json",
+        "phase4/p3/results/classification/fp32_baseline_test.json"
+      ]
+    },
+    {
+      "id": "X4",
+      "name": "macro F1 recomputed (P1 vs P3)",
+      "status": "CONSISTENT",
+      "detail": {
+        "P1_f1_recomputed": 0.985697,
+        "P3_f1_recomputed": 0.985697,
+        "P1_recorded": 0.9856974137685641,
+        "P3_recorded": 0.9857
+      },
+      "evidence": [
+        "phase4/results/p1_eager_logits.npy",
+        "phase4/p3/results/compression/fp32_baseline_test_logits.pt"
+      ]
+    },
+    {
+      "id": "X5",
+      "name": "logit-level diff P1(eager, MHA-fastpath ON) vs P3(E0, fastpath OFF) — backend numerical difference",
+      "status": "CONSISTENT_EXPECTED_NUMERICAL_DIFF",
+      "detail": {
+        "logit_mae": 0.00014476695673757808,
+        "logit_max_abs_diff": 0.0010726749897003174,
+        "prediction_agreement": 1.0,
+        "note": "P1 ran with MHA fastpath ON; P3 disabled it globally (E2a requirement). Fastpath is a numerically-different kernel path; agreement=1.0 shows predictions unaffected."
+      },
+      "evidence": [
+        "phase4/results/p1_eager_logits.npy",
+        "phase4/p3/results/compression/fp32_baseline_test_logits.pt",
+        "phase4/p3/results/freeze_manifest.json (test_protocol_declaration)"
+      ]
+    },
+    {
+      "id": "X6",
+      "name": "per-class recall / worst-class (P3 recomputed vs recorded)",
+      "status": "CONSISTENT",
+      "detail": {
+        "recomputed": [
+          1.0,
+          1.0,
+          0.9744,
+          1.0,
+          0.9872,
+          0.9744,
+          1.0,
+          0.9359,
+          1.0
+        ],
+        "recorded_keys": "class names",
+        "recorded": {
+          "Center": 1.0,
+          "Donut": 1.0,
+          "Edge-Loc": 0.9744,
+          "Edge-Ring": 1.0,
+          "Local": 0.9872,
+          "Near-Full": 0.9744,
+          "Normal": 1.0,
+          "Random": 0.9359,
+          "Scratch": 1.0
+        },
+        "worst_recomputed": 0.9359,
+        "worst_recorded": 0.9359
+      },
+      "evidence": [
+        "phase4/p3/results/compression/fp32_baseline_test_logits.pt",
+        "phase4/p3/results/classification/fp32_baseline_test.json"
+      ]
+    },
+    {
+      "id": "X7",
+      "name": "P1 per-class recall availability",
+      "status": "NOT_AVAILABLE",
+      "detail": {
+        "note": "P1 consistency artifact records accuracy/macro-F1 only; per-class recall was not recorded in P1 — NOT fabricated here. P3 E0 records full per-class recall."
+      },
+      "evidence": [
+        "phase4/results/p1_consistency.json"
+      ]
+    },
+    {
+      "id": "X8",
+      "name": "LOCO 9-fold mapping identical (P2 vs P3 fp32_cache)",
+      "status": "CONSISTENT",
+      "detail": {
+        "P2_order": [
+          "Center",
+          "Donut",
+          "Edge-Loc",
+          "Edge-Ring",
+          "Local",
+          "Near-Full",
+          "Normal",
+          "Random",
+          "Scratch"
+        ],
+        "P3_order": [
+          "Center",
+          "Donut",
+          "Edge-Loc",
+          "Edge-Ring",
+          "Local",
+          "Near-Full",
+          "Normal",
+          "Random",
+          "Scratch"
+        ]
+      },
+      "evidence": [
+        "phase4/results/p2_phase1_results.json",
+        "phase4/p3/results/ood/folds/fp32_cache__*.json"
+      ]
+    },
+    {
+      "id": "X9",
+      "name": "known/unknown test counts identical per fold",
+      "status": "CONSISTENT",
+      "detail": {
+        "mismatched_folds": [],
+        "example_Center": {
+          "known": 624,
+          "unknown": 78
+        }
+      },
+      "evidence": [
+        "phase4/results/p2_phase1_results.json",
+        "phase4/p3/results/ood/folds/fp32_cache__Center.json"
+      ]
+    },
+    {
+      "id": "X10",
+      "name": "feature representation dimensions (P2 cache vs P3 re-extract)",
+      "status": "CONSISTENT",
+      "detail": {
+        "dims": {
+          "cls": {
+            "P2": 128,
+            "P3_fp16": 128
+          },
+          "gap": {
+            "P2": 128,
+            "P3_fp16": 128
+          },
+          "penult": {
+            "P2": 128,
+            "P3_fp16": 128
+          },
+          "concat": {
+            "P2": 256,
+            "P3_fp16": 256
+          }
+        },
+        "mismatched": [],
+        "rep_definitions_P2": {
+          "cls": "head input = norm(x[:,0,:]) (Phase-3 anchor)",
+          "gap": "spatial mean of fused map (post-SE, pre-proj)",
+          "penult": "norm input = raw cls pre-LayerNorm",
+          "concat": "[cls; gap] 256-d"
+        }
+      },
+      "evidence": [
+        "phase4/results/p2_feats_Center.npz",
+        "phase4/p3/results/ood/p3_ood_feats_Center_fp16.npz"
+      ]
+    },
+    {
+      "id": "X11",
+      "name": "P2 internal: metrics recomputed from RAW score dumps vs P2 recorded fold values (rounding-floor check)",
+      "status": "CONSISTENT",
+      "detail": {
+        "n_comparisons": 540,
+        "max_diff": 4.96582031246362e-05,
+        "beyond_1e-3": [],
+        "expected": "<=5e-5 (P2 fold jsons are round(x,4)); observed differences at rounding granularity confirm the raw dumps and recorded values agree"
+      },
+      "evidence": [
+        "phase4/results/p2_phase1_scores_*.npz",
+        "phase4/results/p2_phase1_results.json"
+      ]
+    },
+    {
+      "id": "X12",
+      "name": "P3 fp32_cache recorded vs P2 recorded (parity at recorded precision; P3-reported 3.33e-05 traced to raw data)",
+      "status": "CONSISTENT",
+      "detail": {
+        "max_metric_diff_P3_vs_P2": 0.0,
+        "max_thr_diff": 0.0,
+        "P3_reported_parity": 3.333333333332966e-05,
+        "n_comparisons": 432,
+        "note": "P3's 3.33e-05 parity was computed against UNROUNDED recomputed values; P3's unrounded intermediates were not saved, so exact reproduction is bounded by the 4-decimal recorded precision. Observed recorded-vs-recorded max diff = 0.0 is consistent with that bound."
+      },
+      "evidence": [
+        "phase4/results/p2_phase1_results.json",
+        "phase4/p3/results/ood/folds/fp32_cache__*.json",
+        "phase4/p3/results/ood/p3_ood_results.json (parity_vs_p2)"
+      ]
+    },
+    {
+      "id": "X13",
+      "name": "OOD score direction (higher = more unknown)",
+      "status": "CONSISTENT",
+      "detail": {
+        "Center_cls_maha_AUROC_recomputed": 0.9124,
+        "note": "AUROC>0.5 on raw dumps confirms direction; P2/P3 share the sign convention (score = distance-like)"
+      },
+      "evidence": [
+        "phase4/results/p2_phase1_scores_Center.npz"
+      ]
+    },
+    {
+      "id": "X14",
+      "name": "known-class accuracy per fold (P2 vs P3)",
+      "status": "CONSISTENT",
+      "detail": {
+        "mismatched": []
+      },
+      "evidence": [
+        "phase4/results/p2_phase1_results.json",
+        "phase4/p3/results/ood/folds/fp32_cache__*.json"
+      ]
+    }
+  ],
+  "summary": {
+    "total": 14,
+    "consistent": 13,
+    "inconsistent_or_review": 0,
+    "not_available": 1,
+    "verdict": "CONSISTENT"
+  }
+}

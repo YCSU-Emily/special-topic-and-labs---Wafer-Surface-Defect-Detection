@@ -1,0 +1,255 @@
+{
+  "stage": "p5_independent_audit",
+  "generated_at": "2026-12-25T19:07:23+08:00 (CST, UTC+8)",
+  "script": "phase5/scripts/p5_audit.py",
+  "checks": [
+    {
+      "id": "A01",
+      "name": "P1–P3 原始 artifacts 未被修改",
+      "status": "PASS",
+      "detail": {
+        "tracked_modifications": [],
+        "untracked_outside_phase5": [
+          "phase4/results/p2_feats_Center.npz",
+          "phase4/results/p2_feats_Donut.npz",
+          "phase4/results/p2_feats_Edge-Loc.npz",
+          "phase4/results/p2_feats_Edge-Ring.npz",
+          "phase4/results/p2_feats_Local.npz",
+          "phase4/results/p2_feats_Near-Full.npz",
+          "phase4/results/p2_feats_Normal.npz",
+          "phase4/results/p2_feats_Random.npz",
+          "phase4/results/p2_feats_Scratch.npz"
+        ],
+        "note": "untracked p2_feats_*.npz 为 P2 既有快取（先例：不提交），非 P5 产物"
+      }
+    },
+    {
+      "id": "A02",
+      "name": "Baseline SHA256 一致（P3 inventory 64 檔重算）",
+      "status": "PASS",
+      "detail": {
+        "n": 64,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "A03",
+      "name": "P3 九個變體 checkpoint SHA256 一致",
+      "status": "PASS",
+      "detail": {
+        "n_variants_with_path": 9,
+        "mismatches": []
+      }
+    },
+    {
+      "id": "A04",
+      "name": "Dataset 數量與類別資訊一致",
+      "status": "PASS",
+      "detail": {
+        "train": 5607,
+        "valid": 702,
+        "test": 702,
+        "classes": 9
+      }
+    },
+    {
+      "id": "A05",
+      "name": "P5 Inventory 完整（HEAD/索引/SHA/缺漏）",
+      "status": "PASS",
+      "detail": {
+        "head_ok": true,
+        "n_index": 25,
+        "missing": []
+      }
+    },
+    {
+      "id": "A06",
+      "name": "Cross-phase consistency 結果一致（含 X3 独立重算）",
+      "status": "PASS",
+      "detail": {
+        "n_checks": 14,
+        "consistent": 13,
+        "not_available": 1,
+        "acc_recomputed": 0.985755,
+        "acc_p3_recomputed": 0.985755
+      }
+    },
+    {
+      "id": "A07",
+      "name": "Model selection 結果可重現",
+      "status": "PASS",
+      "detail": {
+        "top_acc_tied": [
+          "e3_pruned_conv_10pct_ft",
+          "e4a_pruned_fp16",
+          "e4b_pruned_dynint8"
+        ],
+        "smallest_accepting": "e4a_pruned_fp16",
+        "acc": 0.9929
+      }
+    },
+    {
+      "id": "A08",
+      "name": "Best Accuracy 選擇規則正確（valid-based、無 test 输入）",
+      "status": "PASS",
+      "detail": {
+        "rule": "pre-registered: highest post-FT valid acc within FP32-0.5pp band; tie-break lower param fraction; no test input",
+        "selected": "conv_10pct",
+        "rule_pick_matches_recorded": true
+      }
+    },
+    {
+      "id": "A09",
+      "name": "Best Compression 數據正確（CR 自 disk 重算）",
+      "status": "PASS",
+      "detail": {
+        "cr_recomputed": 2.0748,
+        "cr_recorded": 2.0748,
+        "e4a_bytes": 1258007,
+        "manifest_match": true
+      }
+    },
+    {
+      "id": "A10",
+      "name": "Best Deployment 選擇有證據支持（cls+OOD+latency 全 PASS）",
+      "status": "PASS",
+      "detail": {
+        "cls": true,
+        "ood_auroc": 0.8874,
+        "ood_tpr": 0.6097,
+        "gpu_bs1_speedup": 0.9691
+      }
+    },
+    {
+      "id": "A11",
+      "name": "Benchmark 數據與原始結果一致（含 B8 P1 引用核對）",
+      "status": "PASS",
+      "detail": {
+        "median_mismatches": [],
+        "B8": "CONSISTENT"
+      }
+    },
+    {
+      "id": "A12",
+      "name": "OOD AUROC 數據一致（aggregate + fold-mean 重算）",
+      "status": "PASS",
+      "detail": {
+        "mismatches": []
+      }
+    },
+    {
+      "id": "A13",
+      "name": "Research Claim Registry 完整（C1–C8、verdict/證據/限制）",
+      "status": "PASS",
+      "detail": {
+        "ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "C7",
+          "C8"
+        ],
+        "summary": {
+          "SUPPORTED": 8,
+          "PARTIALLY SUPPORTED": 0,
+          "NOT SUPPORTED": 0,
+          "INSUFFICIENT EVIDENCE": 0
+        }
+      }
+    },
+    {
+      "id": "A14",
+      "name": "最終研究報告章節完整（27 節）",
+      "status": "PASS",
+      "detail": {
+        "sections_found": 27
+      }
+    },
+    {
+      "id": "A15",
+      "name": "報告表格與數據引用正確（表 1–20、關鍵數字、無 nan/None）",
+      "status": "PASS",
+      "detail": {
+        "tables": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "nums_ok": true,
+        "clean": true
+      }
+    },
+    {
+      "id": "A16",
+      "name": "圖表檔案存在且可讀（8 張 PNG + 報告引用）",
+      "status": "PASS",
+      "detail": {
+        "bad": [],
+        "all_referenced": true
+      }
+    },
+    {
+      "id": "A17",
+      "name": "Git 狀態與最終交付檔案完整",
+      "status": "PASS",
+      "detail": {
+        "missing": [],
+        "head": "d9a5b19",
+        "tracked_mods": 0,
+        "note": "p5_final_audit_report / p5_audit.json / .log 由本稽核此次執行產生（自查時尚未落盤，故不列入 missing）"
+      }
+    },
+    {
+      "id": "A18",
+      "name": "P5 results JSON 無 NaN/Infinity（補充檢查）",
+      "status": "PASS",
+      "detail": {
+        "bad": []
+      }
+    },
+    {
+      "id": "A19",
+      "name": "P5 新檔案僅位於 phase5/（補充檢查）",
+      "status": "PASS",
+      "detail": {
+        "new_outside_phase5": [],
+        "known_preexisting_untracked": [
+          "phase4/results/p2_feats_Center.npz",
+          "phase4/results/p2_feats_Donut.npz",
+          "phase4/results/p2_feats_Edge-Loc.npz",
+          "phase4/results/p2_feats_Edge-Ring.npz",
+          "phase4/results/p2_feats_Local.npz",
+          "phase4/results/p2_feats_Near-Full.npz",
+          "phase4/results/p2_feats_Normal.npz",
+          "phase4/results/p2_feats_Random.npz",
+          "phase4/results/p2_feats_Scratch.npz"
+        ]
+      }
+    }
+  ],
+  "counts": {
+    "PASS": 19
+  },
+  "verdict": "READY WITH DOCUMENTED LIMITATIONS",
+  "closure_note": "FAIL=0；研究限制已於報告 §24 與各 JSON 如實記錄（NOT_AVAILABLE/NOT_SUPPORTED/ NOT_EXECUTED 項目未偽裝為 PASS）"
+}

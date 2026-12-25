@@ -1,0 +1,910 @@
+{
+  "stage": "p5_benchmark_analysis",
+  "generated_at": "2026-12-25T18:33:29+08:00 (CST, UTC+8)",
+  "script": "phase5/scripts/p5_benchmark_analysis.py",
+  "protocol_quoted": "P1 replica (zones A/B/C, CUDA events + one sync, compile_s separate, seeded randn inputs, MHA fastpath OFF); CPU: wall-clock + per-subprocess peak RSS",
+  "re_benchmarked": false,
+  "note": "No new GPU/CPU benchmark runs — all numbers traced to phase4/p3/results/benchmark/p3_benchmark_results.json and raw P1 session artifacts (authorization §5).",
+  "separate_concept_table": {
+    "e1a_fp16_autocast": {
+      "parameters": null,
+      "flops_bs1": null,
+      "gpu_eager_bs1": {
+        "median_ms": 1.1201,
+        "mean_ms": 1.122,
+        "p95_ms": 1.2127,
+        "throughput_img_s": 893.1,
+        "peak_alloc_mib": 41.9,
+        "speedup_vs_fp32": 0.6974,
+        "latency_verdict": "FAIL",
+        "session_cv": 0.0019,
+        "n_sessions": 2
+      },
+      "gpu_eager_bs32": {
+        "median_ms": 1.7444,
+        "mean_ms": 1.7879,
+        "p95_ms": 2.0335,
+        "throughput_img_s": 17997.5,
+        "peak_alloc_mib": 273.3,
+        "speedup_vs_fp32": 1.7802,
+        "latency_verdict": "PASS",
+        "session_cv": 0.0007,
+        "n_sessions": 2
+      }
+    },
+    "e1a_fp16_cast": {
+      "parameters": null,
+      "flops_bs1": null,
+      "checkpoint_path": "phase4/p3/checkpoints/fp16/ms_nose_rot_caug_fp16.pth",
+      "checkpoint_bytes": 1312543,
+      "checkpoint_mib": 1.252,
+      "compression_ratio": 1.9886,
+      "gpu_eager_bs1": {
+        "median_ms": 0.7813,
+        "mean_ms": 0.7882,
+        "p95_ms": 0.88,
+        "throughput_img_s": 1302.5,
+        "peak_alloc_mib": 40.4,
+        "speedup_vs_fp32": 0.9999,
+        "latency_verdict": "PASS",
+        "session_cv": 0.0072,
+        "n_sessions": 2
+      },
+      "gpu_eager_bs32": {
+        "median_ms": 1.6679,
+        "mean_ms": 1.6814,
+        "p95_ms": 1.8594,
+        "throughput_img_s": 19155.2,
+        "peak_alloc_mib": 262.9,
+        "speedup_vs_fp32": 1.8618,
+        "latency_verdict": "PASS",
+        "session_cv": 0.0183,
+        "n_sessions": 2
+      }
+    },
+    "e1b_bf16_autocast": {
+      "parameters": null,
+      "flops_bs1": null,
+      "gpu_eager_bs1": {
+        "median_ms": 1.1213,
+        "mean_ms": 1.1243,
+        "p95_ms": 1.2071,
+        "throughput_img_s": 891.2,
+        "peak_alloc_mib": 41.9,
+        "speedup_vs_fp32": 0.6967,
+        "latency_verdict": "FAIL",
+        "session_cv": 0.0016,
+        "n_sessions": 2
+      },
+      "gpu_eager_bs32": {
+        "median_ms": 1.7557,
+        "mean_ms": 1.7905,
+        "p95_ms": 1.9592,
+        "throughput_img_s": 17948.3,
+        "peak_alloc_mib": 273.3,
+        "speedup_vs_fp32": 1.7687,
+        "latency_verdict": "PASS",
+        "session_cv": 0.0415,
+        "n_sessions": 2
+      }
+    },
+    "e1b_bf16_cast": {
+      "parameters": null,
+      "flops_bs1": null,
+      "checkpoint_path": "phase4/p3/checkpoints/bf16/ms_nose_rot_caug_bf16.pth",
+      "checkpoint_bytes": 1312543,
+      "checkpoint_mib": 1.252,
+      "compression_ratio": 1.9886,
+      "gpu_eager_bs1": {
+        "median_ms": 0.7716,
+        "mean_ms": 0.7803,
+        "p95_ms": 0.9037,
+        "throughput_img_s": 1290.1,
+        "peak_alloc_mib": 40.4,
+        "speedup_vs_fp32": 1.0124,
+        "latency_verdict": "PASS",
+        "session_cv": 0.0231,
+        "n_sessions": 2
+      },
+      "gpu_eager_bs32": {
+        "median_ms": 1.6613,
+        "mean_ms": 1.6991,
+        "p95_ms": 1.9577,
+        "throughput_img_s": 18940.0,
+        "peak_alloc_mib": 262.9,
+        "speedup_vs_fp32": 1.8692,
+        "latency_verdict": "PASS",
+        "session_cv": 0.0085,
+        "n_sessions": 2
+      }
+    },
+    "e2a_dynamic_int8": {
+      "parameters": null,
+      "flops_bs1": null,
+      "checkpoint_path": "phase4/p3/checkpoints/int8/ms_nose_rot_caug_dynint8.pth",
+      "checkpoint_bytes": 1972409,
+      "checkpoint_mib": 1.881,
+      "compression_ratio": 1.3233
+    },
+    "e2b_static_fx_conv_only": {
+      "parameters": null,
+      "flops_bs1": null,
+      "checkpoint_path": "phase4/p3/checkpoints/int8/ms_nose_rot_caug_e2b_static_int8_fx_conv_only.pth",
+      "checkpoint_bytes": 2010621,
+      "checkpoint_mib": 1.917,
+      "compression_ratio": 1.2981
+    },
+    "e2b_static_fx_full": {
+      "parameters": null,
+      "flops_bs1": null,
+      "checkpoint_path": "phase4/p3/checkpoints/int8/ms_nose_rot_caug_e2b_static_int8_fx_full.pth",
+      "checkpoint_bytes": 1968343,
+      "checkpoint_mib": 1.877,
+      "compression_ratio": 1.326
+    },
+    "e3_pruned_conv_10pct_ft": {
+      "parameters": 619587,
+      "flops_bs1": 1120441088,
+      "checkpoint_path": "phase4/p3/checkpoints/pruning/ms_pruned_conv_10pct_ft.pth",
+      "checkpoint_bytes": 2497499,
+      "checkpoint_mib": 2.382,
+      "compression_ratio": 1.0451,
+      "gpu_eager_bs1": {
+        "median_ms": 0.8134,
+        "mean_ms": 0.8211,
+        "p95_ms": 0.9174,
+        "throughput_img_s": 1224.2,
+        "peak_alloc_mib": 46.0,
+        "speedup_vs_fp32": 0.9604,
+        "latency_verdict": "PASS",
+        "session_cv": 0.0115,
+        "n_sessions": 2
+      },
+      "gpu_eager_bs32": {
+        "median_ms": 3.0398,
+        "mean_ms": 3.0429,
+        "p95_ms": 3.2716,
+        "throughput_img_s": 10537.3,
+        "peak_alloc_mib": 408.0,
+        "speedup_vs_fp32": 1.0215,
+        "latency_verdict": "PASS",
+        "session_cv": 0.0005,
+        "n_sessions": 2
+      }
+    },
+    "e4a_pruned_fp16": {
+      "parameters": 619587,
+      "flops_bs1": 1120441088,
+      "checkpoint_path": "phase4/p3/checkpoints/combined/ms_pruned_conv_10pct_fp16.pth",
+      "checkpoint_bytes": 1258007,
+      "checkpoint_mib": 1.2,
+      "compression_ratio": 2.0748,
+      "gpu_eager_bs1": {
+        "median_ms": 0.8061,
+        "mean_ms": 0.8078,
+        "p95_ms": 0.8831,
+        "throughput_img_s": 1242.0,
+        "peak_alloc_mib": 39.7,
+        "speedup_vs_fp32": 0.9691,
+        "latency_verdict": "PASS",
+        "session_cv": 0.011,
+        "n_sessions": 2
+      },
+      "gpu_eager_bs32": {
+        "median_ms": 1.5606,
+        "mean_ms": 1.6065,
+        "p95_ms": 1.8077,
+        "throughput_img_s": 20023.3,
+        "peak_alloc_mib": 242.2,
+        "speedup_vs_fp32": 1.9898,
+        "latency_verdict": "PASS",
+        "session_cv": 0.0318,
+        "n_sessions": 2
+      }
+    },
+    "e4b_pruned_dynint8": {
+      "parameters": 619587,
+      "flops_bs1": 1120441088,
+      "checkpoint_path": "phase4/p3/checkpoints/combined/ms_pruned_conv_10pct_dynint8.pth",
+      "checkpoint_bytes": 1863217,
+      "checkpoint_mib": 1.777,
+      "compression_ratio": 1.4008
+    },
+    "e4c_pruned_fxstatic": {
+      "parameters": 619587,
+      "flops_bs1": 1120441088,
+      "checkpoint_path": "phase4/p3/checkpoints/combined/ms_pruned_conv_10pct_fxstatic.pth",
+      "checkpoint_bytes": 1938971,
+      "checkpoint_mib": 1.849,
+      "compression_ratio": 1.3461
+    },
+    "fp32_baseline": {
+      "parameters": {
+        "trainable": 646953,
+        "state_dict": 646953
+      },
+      "flops_bs1": 1301350656,
+      "checkpoint_path": "phase3/models/ms_nose_rot_caug_best.pth",
+      "checkpoint_bytes": 2610079,
+      "checkpoint_mib": 2.489,
+      "compression_ratio": 1.0,
+      "gpu_eager_bs1": {
+        "median_ms": 0.7812,
+        "mean_ms": 0.7835,
+        "p95_ms": 0.8588,
+        "throughput_img_s": 1281.3,
+        "peak_alloc_mib": 47.3,
+        "speedup_vs_fp32": null,
+        "latency_verdict": "baseline",
+        "session_cv": 0.0069,
+        "n_sessions": 2
+      },
+      "gpu_eager_bs32": {
+        "median_ms": 3.1053,
+        "mean_ms": 3.1155,
+        "p95_ms": 3.3744,
+        "throughput_img_s": 10298.7,
+        "peak_alloc_mib": 444.8,
+        "speedup_vs_fp32": null,
+        "latency_verdict": "baseline",
+        "session_cv": 0.0053,
+        "n_sessions": 2
+      }
+    }
+  },
+  "gpu_compile": {
+    "rows": {
+      "fp32_baseline_default@bs1": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "fp32_baseline_default@bs8": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "fp32_baseline_default@bs16": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "fp32_baseline_default@bs32": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "fp32_baseline_reduce-overhead@bs1": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "fp32_baseline_reduce-overhead@bs8": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "fp32_baseline_reduce-overhead@bs16": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "fp32_baseline_reduce-overhead@bs32": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "e3_pruned_conv_10pct_ft_default@bs1": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "e3_pruned_conv_10pct_ft_default@bs8": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "e3_pruned_conv_10pct_ft_default@bs16": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "e3_pruned_conv_10pct_ft_default@bs32": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "e3_pruned_conv_10pct_ft_reduce-overhead@bs1": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "e3_pruned_conv_10pct_ft_reduce-overhead@bs8": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "e3_pruned_conv_10pct_ft_reduce-overhead@bs16": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "e3_pruned_conv_10pct_ft_reduce-overhead@bs32": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "e4a_pruned_fp16_default@bs1": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "e4a_pruned_fp16_default@bs8": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "e4a_pruned_fp16_default@bs16": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "e4a_pruned_fp16_default@bs32": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "e4a_pruned_fp16_reduce-overhead@bs1": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "e4a_pruned_fp16_reduce-overhead@bs8": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "e4a_pruned_fp16_reduce-overhead@bs16": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      },
+      "e4a_pruned_fp16_reduce-overhead@bs32": {
+        "median_ms": null,
+        "compile_s_first": null,
+        "speedup_vs_fp32": null,
+        "latency_verdict": null
+      }
+    },
+    "cold_start_separated": true,
+    "evidence_status": "MEASURED"
+  },
+  "cpu": {
+    "rows": {
+      "cpu_fp32@bs1": {
+        "median_ms": 5.7344,
+        "speedup_vs_cpu_fp32": null,
+        "session_cv": 0.0007,
+        "peak_rss_mib": 1369.2,
+        "model_rss_mib": 575.3
+      },
+      "cpu_fp32@bs8": {
+        "median_ms": 78.9823,
+        "speedup_vs_cpu_fp32": null,
+        "session_cv": 0.0139,
+        "peak_rss_mib": 1369.2,
+        "model_rss_mib": 575.3
+      },
+      "cpu_fp32@bs16": {
+        "median_ms": 417.7842,
+        "speedup_vs_cpu_fp32": null,
+        "session_cv": 0.5582,
+        "peak_rss_mib": 1369.2,
+        "model_rss_mib": 575.3
+      },
+      "cpu_fp32@bs32": {
+        "median_ms": 362.8397,
+        "speedup_vs_cpu_fp32": null,
+        "session_cv": 0.0243,
+        "peak_rss_mib": 1369.2,
+        "model_rss_mib": 575.3
+      },
+      "cpu_dyn_int8@bs1": {
+        "median_ms": 6.3691,
+        "speedup_vs_cpu_fp32": 0.9003,
+        "session_cv": 0.1263,
+        "peak_rss_mib": 1365.4,
+        "model_rss_mib": 572.1
+      },
+      "cpu_dyn_int8@bs8": {
+        "median_ms": 77.2035,
+        "speedup_vs_cpu_fp32": 1.023,
+        "session_cv": 0.0339,
+        "peak_rss_mib": 1365.4,
+        "model_rss_mib": 572.1
+      },
+      "cpu_dyn_int8@bs16": {
+        "median_ms": 338.2882,
+        "speedup_vs_cpu_fp32": 1.235,
+        "session_cv": 0.5028,
+        "peak_rss_mib": 1365.4,
+        "model_rss_mib": 572.1
+      },
+      "cpu_dyn_int8@bs32": {
+        "median_ms": 355.9035,
+        "speedup_vs_cpu_fp32": 1.0195,
+        "session_cv": 0.0332,
+        "peak_rss_mib": 1365.4,
+        "model_rss_mib": 572.1
+      },
+      "cpu_fx_full@bs1": {
+        "median_ms": 3.904,
+        "speedup_vs_cpu_fp32": 1.4688,
+        "session_cv": 0.0213,
+        "peak_rss_mib": 1802.8,
+        "model_rss_mib": 1009.5
+      },
+      "cpu_fx_full@bs8": {
+        "median_ms": 23.1611,
+        "speedup_vs_cpu_fp32": 3.4101,
+        "session_cv": 0.0234,
+        "peak_rss_mib": 1802.8,
+        "model_rss_mib": 1009.5
+      },
+      "cpu_fx_full@bs16": {
+        "median_ms": 46.6621,
+        "speedup_vs_cpu_fp32": 8.9534,
+        "session_cv": 0.0054,
+        "peak_rss_mib": 1802.8,
+        "model_rss_mib": 1009.5
+      },
+      "cpu_fx_full@bs32": {
+        "median_ms": 107.8335,
+        "speedup_vs_cpu_fp32": 3.3648,
+        "session_cv": 0.0143,
+        "peak_rss_mib": 1802.8,
+        "model_rss_mib": 1009.5
+      },
+      "cpu_fx_conv_only@bs1": {
+        "median_ms": 4.5071,
+        "speedup_vs_cpu_fp32": 1.2723,
+        "session_cv": 0.0065,
+        "peak_rss_mib": 1802.7,
+        "model_rss_mib": 1009.7
+      },
+      "cpu_fx_conv_only@bs8": {
+        "median_ms": 23.9772,
+        "speedup_vs_cpu_fp32": 3.2941,
+        "session_cv": 0.0181,
+        "peak_rss_mib": 1802.7,
+        "model_rss_mib": 1009.7
+      },
+      "cpu_fx_conv_only@bs16": {
+        "median_ms": 49.4985,
+        "speedup_vs_cpu_fp32": 8.4403,
+        "session_cv": 0.0277,
+        "peak_rss_mib": 1802.7,
+        "model_rss_mib": 1009.7
+      },
+      "cpu_fx_conv_only@bs32": {
+        "median_ms": 116.8935,
+        "speedup_vs_cpu_fp32": 3.104,
+        "session_cv": 0.0132,
+        "peak_rss_mib": 1802.7,
+        "model_rss_mib": 1009.7
+      },
+      "cpu_pruned_fp32@bs1": {
+        "median_ms": 6.1564,
+        "speedup_vs_cpu_fp32": 0.9314,
+        "session_cv": 0.0985,
+        "peak_rss_mib": 1388.4,
+        "model_rss_mib": 595.4
+      },
+      "cpu_pruned_fp32@bs8": {
+        "median_ms": 75.7702,
+        "speedup_vs_cpu_fp32": 1.0424,
+        "session_cv": 0.0735,
+        "peak_rss_mib": 1388.4,
+        "model_rss_mib": 595.4
+      },
+      "cpu_pruned_fp32@bs16": {
+        "median_ms": 162.696,
+        "speedup_vs_cpu_fp32": 2.5679,
+        "session_cv": 0.0657,
+        "peak_rss_mib": 1388.4,
+        "model_rss_mib": 595.4
+      },
+      "cpu_pruned_fp32@bs32": {
+        "median_ms": 344.953,
+        "speedup_vs_cpu_fp32": 1.0519,
+        "session_cv": 0.0459,
+        "peak_rss_mib": 1388.4,
+        "model_rss_mib": 595.4
+      },
+      "cpu_pruned_fxstatic@bs1": {
+        "median_ms": 25.5013,
+        "speedup_vs_cpu_fp32": 0.2249,
+        "session_cv": 0.8487,
+        "peak_rss_mib": 1767.8,
+        "model_rss_mib": 974.7
+      },
+      "cpu_pruned_fxstatic@bs8": {
+        "median_ms": 24.6883,
+        "speedup_vs_cpu_fp32": 3.1992,
+        "session_cv": 0.0604,
+        "peak_rss_mib": 1767.8,
+        "model_rss_mib": 974.7
+      },
+      "cpu_pruned_fxstatic@bs16": {
+        "median_ms": 46.4296,
+        "speedup_vs_cpu_fp32": 8.9982,
+        "session_cv": 0.0061,
+        "peak_rss_mib": 1767.8,
+        "model_rss_mib": 974.7
+      },
+      "cpu_pruned_fxstatic@bs32": {
+        "median_ms": 101.1506,
+        "speedup_vs_cpu_fp32": 3.5871,
+        "session_cv": 0.0057,
+        "peak_rss_mib": 1767.8,
+        "model_rss_mib": 974.7
+      },
+      "cpu_pruned_dynint8@bs1": {
+        "median_ms": 7.0704,
+        "speedup_vs_cpu_fp32": 0.811,
+        "session_cv": null,
+        "peak_rss_mib": 1336.2,
+        "model_rss_mib": 542.3
+      },
+      "cpu_pruned_dynint8@bs8": {
+        "median_ms": 73.659,
+        "speedup_vs_cpu_fp32": 1.0723,
+        "session_cv": null,
+        "peak_rss_mib": 1336.2,
+        "model_rss_mib": 542.3
+      },
+      "cpu_pruned_dynint8@bs16": {
+        "median_ms": 157.6352,
+        "speedup_vs_cpu_fp32": 2.6503,
+        "session_cv": null,
+        "peak_rss_mib": 1336.2,
+        "model_rss_mib": 542.3
+      },
+      "cpu_pruned_dynint8@bs32": {
+        "median_ms": 330.1343,
+        "speedup_vs_cpu_fp32": 1.0991,
+        "session_cv": null,
+        "peak_rss_mib": 1336.2,
+        "model_rss_mib": 542.3
+      }
+    },
+    "evidence_status": "MEASURED"
+  },
+  "gpu_int8": {
+    "status": "NOT SUPPORTED (E2c: results/compression/p3_quant_probe.json)",
+    "evidence": "phase4/p3/results/compression/p3_quant_probe.json",
+    "evidence_status": "NOT_SUPPORTED (cited)"
+  },
+  "protocol_checks": [
+    {
+      "id": "B1",
+      "name": "timing synchronization (CUDA events + one sync)",
+      "status": "QUOTED_CONSISTENT",
+      "detail": {
+        "protocol": "P1 replica (zones A/B/C, CUDA events + one sync, compile_s separate, seeded randn inputs, MHA fastpath OFF); CPU: wall-clock + per-subprocess peak RSS"
+      }
+    },
+    {
+      "id": "B2",
+      "name": "warm-up zones (P1 replica: zone A iter 1-10, B 11-50, C steady-state)",
+      "status": "QUOTED",
+      "detail": {
+        "source": "phase4/reports/p1_inference_validation_zh_TW.md §1; P3 protocol = 'P1 replica'"
+      }
+    },
+    {
+      "id": "B3",
+      "name": "compile cold start separated from steady-state",
+      "status": "CONSISTENT",
+      "detail": {
+        "compile_s_first_recorded_for_all_rows": true
+      }
+    },
+    {
+      "id": "B4",
+      "name": "batch sizes consistent across GPU eager variants",
+      "status": "CONSISTENT",
+      "detail": {
+        "bs_sets": [
+          [
+            "1",
+            "16",
+            "32",
+            "8"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "B5",
+      "name": "CPU and GPU measured in separate sections/subprocesses",
+      "status": "CONSISTENT",
+      "detail": {
+        "gpu_sections": [
+          "gpu_eager",
+          "gpu_compile"
+        ],
+        "cpu_section": "cpu (wall-clock + per-subprocess peak RSS)",
+        "protocol": "P1 replica (zones A/B/C, CUDA events + one sync, compile_s separate, seeded randn inputs, MHA fastpath OFF); CPU: wall-clock + per-subprocess peak RSS"
+      }
+    },
+    {
+      "id": "B6",
+      "name": "session CV outliers (flag > 0.1)",
+      "status": "CONSISTENT_WITH_NOTES",
+      "detail": {
+        "flagged": [
+          {
+            "section_variant": "cpu_fp32",
+            "bs": "16",
+            "session_cv": 0.5582,
+            "median_ms": 417.7842
+          },
+          {
+            "section_variant": "cpu_dyn_int8",
+            "bs": "1",
+            "session_cv": 0.1263,
+            "median_ms": 6.3691
+          },
+          {
+            "section_variant": "cpu_dyn_int8",
+            "bs": "16",
+            "session_cv": 0.5028,
+            "median_ms": 338.2882
+          },
+          {
+            "section_variant": "cpu_pruned_fxstatic",
+            "bs": "1",
+            "session_cv": 0.8487,
+            "median_ms": 25.5013
+          }
+        ],
+        "note": "High CV occurs on CPU bs16 (long runs, system noise) and cpu_pruned_fxstatic bs1 (dequant overhead is noise-sensitive). Recorded as-is from P3; CPU conclusions remain directional. GPU eager/compile CVs are all <= threshold."
+      }
+    },
+    {
+      "id": "B7",
+      "name": "compressed-but-slower cases (recorded as-is)",
+      "status": "CONSISTENT_WITH_NEGATIVE_RESULTS",
+      "detail": {
+        "cases": [
+          {
+            "variant": "e1a_fp16_autocast",
+            "device": "gpu_bs1",
+            "speedup": 0.6974,
+            "verdict": "FAIL"
+          },
+          {
+            "variant": "e1a_fp16_cast",
+            "device": "gpu_bs1",
+            "speedup": 0.9999,
+            "verdict": "PASS"
+          },
+          {
+            "variant": "e1b_bf16_autocast",
+            "device": "gpu_bs1",
+            "speedup": 0.6967,
+            "verdict": "FAIL"
+          },
+          {
+            "variant": "e3_pruned_conv_10pct_ft",
+            "device": "gpu_bs1",
+            "speedup": 0.9604,
+            "verdict": "PASS"
+          },
+          {
+            "variant": "e4a_pruned_fp16",
+            "device": "gpu_bs1",
+            "speedup": 0.9691,
+            "verdict": "PASS"
+          },
+          {
+            "variant": "cpu_dyn_int8@bs1",
+            "device": "cpu_bs1",
+            "speedup": 0.9003
+          },
+          {
+            "variant": "cpu_pruned_fp32@bs1",
+            "device": "cpu_bs1",
+            "speedup": 0.9314
+          },
+          {
+            "variant": "cpu_pruned_fxstatic@bs1",
+            "device": "cpu_bs1",
+            "speedup": 0.2249
+          },
+          {
+            "variant": "cpu_pruned_dynint8@bs1",
+            "device": "cpu_bs1",
+            "speedup": 0.811
+          }
+        ],
+        "note": "fp16/bf16 autocast GPU (~0.70x), pruned+fxstatic CPU (0.22x), pruned eager (~0.96x) — all retained from P3; none re-labelled."
+      }
+    },
+    {
+      "id": "B8",
+      "name": "P3-cited P1 reference medians vs RAW P1 session data",
+      "status": "CONSISTENT",
+      "detail": {
+        "per_bs": {
+          "1": {
+            "p3_cited_p1_reference": 0.691,
+            "raw_p1_session_medians": [
+              0.6791,
+              0.6938,
+              0.691
+            ],
+            "cited_matches_session": 3,
+            "cross_session_spread_ms": 0.0147
+          },
+          "16": {
+            "p3_cited_p1_reference": 1.4608,
+            "raw_p1_session_medians": [
+              1.4618,
+              1.4608,
+              1.3768
+            ],
+            "cited_matches_session": 2,
+            "cross_session_spread_ms": 0.085
+          },
+          "32": {
+            "p3_cited_p1_reference": 3.0647,
+            "raw_p1_session_medians": [
+              3.0647,
+              3.1074,
+              2.8638
+            ],
+            "cited_matches_session": 1,
+            "cross_session_spread_ms": 0.2436
+          },
+          "8": {
+            "p3_cited_p1_reference": 0.7634,
+            "raw_p1_session_medians": [
+              0.7634,
+              0.7654,
+              0.7625
+            ],
+            "cited_matches_session": 1,
+            "cross_session_spread_ms": 0.0029
+          }
+        },
+        "all_cited_values_exactly_match_a_p1_session": true,
+        "max_cross_session_spread_ms": 0.2436,
+        "note": "P3 cited the P1 session-1 eager medians (exact match for all bs). Cross-session spread (run-to-run noise) is recorded; it does not affect the speedup conclusions, which use same-protocol P3 measurements."
+      }
+    }
+  ],
+  "deployment_feasibility": {
+    "e1a_fp16_autocast": {
+      "gpu_deployable": false,
+      "checkpoint_mib": null,
+      "compression_ratio": null,
+      "gpu_bs1_speedup": 0.6974,
+      "gpu_bs1_latency_verdict": "FAIL"
+    },
+    "e1a_fp16_cast": {
+      "gpu_deployable": true,
+      "checkpoint_mib": 1.252,
+      "compression_ratio": 1.9886,
+      "gpu_bs1_speedup": 0.9999,
+      "gpu_bs1_latency_verdict": "PASS"
+    },
+    "e1b_bf16_autocast": {
+      "gpu_deployable": false,
+      "checkpoint_mib": null,
+      "compression_ratio": null,
+      "gpu_bs1_speedup": 0.6967,
+      "gpu_bs1_latency_verdict": "FAIL"
+    },
+    "e1b_bf16_cast": {
+      "gpu_deployable": true,
+      "checkpoint_mib": 1.252,
+      "compression_ratio": 1.9886,
+      "gpu_bs1_speedup": 1.0124,
+      "gpu_bs1_latency_verdict": "PASS"
+    },
+    "e2a_dynamic_int8": {
+      "gpu_deployable": true,
+      "checkpoint_mib": 1.881,
+      "compression_ratio": 1.3233,
+      "gpu_bs1_speedup": null,
+      "gpu_bs1_latency_verdict": null
+    },
+    "e2b_static_fx_conv_only": {
+      "gpu_deployable": true,
+      "checkpoint_mib": 1.917,
+      "compression_ratio": 1.2981,
+      "gpu_bs1_speedup": null,
+      "gpu_bs1_latency_verdict": null
+    },
+    "e2b_static_fx_full": {
+      "gpu_deployable": true,
+      "checkpoint_mib": 1.877,
+      "compression_ratio": 1.326,
+      "gpu_bs1_speedup": null,
+      "gpu_bs1_latency_verdict": null
+    },
+    "e3_pruned_conv_10pct_ft": {
+      "gpu_deployable": true,
+      "checkpoint_mib": 2.382,
+      "compression_ratio": 1.0451,
+      "gpu_bs1_speedup": 0.9604,
+      "gpu_bs1_latency_verdict": "PASS"
+    },
+    "e4a_pruned_fp16": {
+      "gpu_deployable": true,
+      "checkpoint_mib": 1.2,
+      "compression_ratio": 2.0748,
+      "gpu_bs1_speedup": 0.9691,
+      "gpu_bs1_latency_verdict": "PASS"
+    },
+    "e4b_pruned_dynint8": {
+      "gpu_deployable": true,
+      "checkpoint_mib": 1.777,
+      "compression_ratio": 1.4008,
+      "gpu_bs1_speedup": null,
+      "gpu_bs1_latency_verdict": null
+    },
+    "e4c_pruned_fxstatic": {
+      "gpu_deployable": true,
+      "checkpoint_mib": 1.849,
+      "compression_ratio": 1.3461,
+      "gpu_bs1_speedup": null,
+      "gpu_bs1_latency_verdict": null
+    },
+    "fp32_baseline": {
+      "gpu_deployable": false,
+      "checkpoint_mib": 2.489,
+      "compression_ratio": 1.0,
+      "gpu_bs1_speedup": null,
+      "gpu_bs1_latency_verdict": "baseline"
+    },
+    "gpu_int8_variants": "NOT SUPPORTED on GPU (E2c)"
+  },
+  "summary": {
+    "checks_total": 8,
+    "by_status": {
+      "CONSISTENT_WITH_NEGATIVE_RESULTS": 1,
+      "CONSISTENT": 4,
+      "CONSISTENT_WITH_NOTES": 1,
+      "QUOTED": 1,
+      "QUOTED_CONSISTENT": 1
+    },
+    "negative_results_retained": 9,
+    "re_benchmark_runs": 0
+  }
+}

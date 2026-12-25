@@ -1,0 +1,224 @@
+{
+  "stage": "p5_claim_registry",
+  "generated_at": "2026-12-25T18:41:34+08:00 (CST, UTC+8)",
+  "script": "phase5/scripts/p5_claim_registry.py",
+  "verdict_scale": [
+    "SUPPORTED",
+    "PARTIALLY SUPPORTED",
+    "NOT SUPPORTED",
+    "INSUFFICIENT EVIDENCE"
+  ],
+  "claims": [
+    {
+      "claim_id": "C1",
+      "research_claim": "原始 Hybrid CNN-Transformer 模型具有良好的分類能力",
+      "verdict": "SUPPORTED",
+      "evidence": {
+        "test_accuracy": 0.9858,
+        "test_macro_f1": 0.9857,
+        "test_worst_class_recall": 0.9359,
+        "parameters": 646953,
+        "flops_bs1": 1301350656,
+        "sources": [
+          "phase4/p3/results/classification/fp32_baseline_test.json",
+          "phase4/p3/results/compression/p3_e0_baseline.json",
+          "phase4/results/p1_consistency.json (P1 獨立重現 0.985755)"
+        ]
+      },
+      "scope": "9 類晶圓表面缺陷、test split (n=702)、FP32 eager、單次凍結協議",
+      "limitations": "單一資料集與單一測試協議；不得外推為跨資料集普遍能力"
+    },
+    {
+      "claim_id": "C2",
+      "research_claim": "FP16/BF16 能在維持分類表現的情況下提供低精度推論選項",
+      "verdict": "SUPPORTED",
+      "evidence": {
+        "cast_prediction_agreement": {
+          "fp16": 1.0,
+          "bf16": 1.0
+        },
+        "cast_ood": {
+          "fp16_auroc": 0.8798,
+          "bf16_auroc": 0.8791
+        },
+        "gpu_bs1_speedup_all_modes": {
+          "e1a_fp16_cast": 0.9999,
+          "e1b_bf16_cast": 1.0124,
+          "e1a_fp16_autocast": 0.6974,
+          "e1b_bf16_autocast": 0.6967
+        },
+        "sources": [
+          "phase4/p3/results/classification/e1_precision.json",
+          "phase4/p3/results/ood/p3_ood_results.json",
+          "phase4/p3/results/benchmark/p3_benchmark_results.json"
+        ]
+      },
+      "scope": "GPU weight-cast 路徑（模型權重轉精度、計算仍 FP32 累加）；分類與 OOD 均通過預登記驗收",
+      "limitations": "autocast 路徑 latency FAIL（speedup ~0.70）— 已排除出可用選項並如實記錄；BF16 與 FP16 動態範圍不同，結論不得互相推論"
+    },
+    {
+      "claim_id": "C3",
+      "research_claim": "INT8 的效益取決於量化方式與 backend",
+      "verdict": "SUPPORTED",
+      "evidence": {
+        "gpu_int8": {
+          "gpu_dynamic_int8_ok": false,
+          "gpu_static_int8_eager_ok": false,
+          "error": "NotImplementedError",
+          "conclusion": "NOT SUPPORTED on GPU (E2c)"
+        },
+        "cpu_dynamic_int8_speedup": 0.9003,
+        "cpu_static_fx_full_speedup": 1.4688,
+        "cpu_pruned_dynint8_speedup": 0.811,
+        "cpu_pruned_fxstatic_speedup": 0.2249,
+        "dyn_int8_ood_auroc": 0.8817,
+        "fx_full_ood_auroc": 0.8445,
+        "sources": [
+          "phase4/p3/results/compression/p3_quant_probe.json",
+          "phase4/p3/results/benchmark/p3_benchmark_results.json",
+          "phase4/p3/results/ood/p3_ood_results.json"
+        ]
+      },
+      "scope": "本環境（RTX 5090 / PyTorch 2.14 / CPU oneDNN）實測：同一 INT8 目標在 dynamic-vs-static、CPU-vs-GPU 間結果方向相反",
+      "limitations": "特定環境與版本的觀察；不構成對其他硬體/版本通用性的結論；GPU INT8 在本環境 NOT SUPPORTED（實測證據，非推測）"
+    },
+    {
+      "claim_id": "C4",
+      "research_claim": "Structured Pruning 能透過實際 tensor shape reduction 降低模型參數量",
+      "verdict": "SUPPORTED",
+      "evidence": {
+        "params_fp32": 646953,
+        "params_pruned_conv_10pct": 619587,
+        "param_fraction": 0.9577,
+        "flops_fp32": 1301350656,
+        "flops_pruned": 1120441088,
+        "ckpt_bytes_fp32": 2610079,
+        "ckpt_bytes_pruned": 2497499,
+        "actual_pruned_dims": {
+          "c1": 29,
+          "c2": 58,
+          "c3": 86
+        },
+        "sources": [
+          "phase4/p3/results/compression/p3_e3_pruning.json",
+          "phase4/p3/checkpoints/pruning/ms_pruned_conv_10pct_ft.pth (disk size)"
+        ]
+      },
+      "scope": "conv 層輸出通道實際縮小（dims c1=29/c2=58/c3=86），非權重歸零 masking；參數/ckpt/FLOPs 三者皆實測下降",
+      "limitations": "仅 conv_10pct 配置；更高剪枝率见 E3 registry；latency 收益另论（CPU pruned fp32 反而 0.93x）"
+    },
+    {
+      "claim_id": "C5",
+      "research_claim": "剪枝後 fine-tuning 對模型性能恢復具有重要作用",
+      "verdict": "SUPPORTED",
+      "evidence": {
+        "valid_acc_pre_ft": 0.9573,
+        "valid_acc_post_ft": 0.9972,
+        "valid_recovery_pp": 3.99,
+        "ood_pre_ft_fold_auroc_mean_diagnostic": 0.8869,
+        "ood_post_ft_auroc": 0.8875,
+        "sources": [
+          "phase4/p3/results/compression/p3_e3_pruning.json",
+          "phase4/p3/results/ood/p3_ood_results_pruned.json"
+        ]
+      },
+      "scope": "分類能力恢復（valid +3.99pp 至 0.9972）；OOD 在 pre-FT 已接近最終水平（diagnostic mean），FT 對 OOD 影響小",
+      "limitations": "恢复幅度以 valid 衡量（選擇協議）；test 為凍結後觀察"
+    },
+    {
+      "claim_id": "C6",
+      "research_claim": "分類準確率維持不代表 OOD Detection 能力一定維持",
+      "verdict": "SUPPORTED",
+      "evidence": {
+        "static_fx_full": {
+          "cls_acc": 0.9843,
+          "ood_auroc": 0.8445,
+          "ood_verdict": "FAIL"
+        },
+        "pruned_fxstatic": {
+          "cls_acc": 0.9915,
+          "ood_auroc": 0.8706,
+          "ood_verdict": "FAIL"
+        },
+        "drift_evidence": {
+          "fx_full": {
+            "label": "Static INT8 (FX full)",
+            "cos_mean_min_over_folds": 0.9009,
+            "spearman_min_over_folds": 0.7693,
+            "score_mean_shift_max": 58.39,
+            "evidence_status": "MEASURED"
+          },
+          "pruned_fxstatic": {
+            "label": "Pruned+StaticINT8",
+            "cos_mean_min_over_folds": 0.8604,
+            "spearman_min_over_folds": 0.7199,
+            "score_mean_shift_max": 62.26,
+            "evidence_status": "MEASURED"
+          }
+        },
+        "sources": [
+          "phase4/p3/results/classification/e2_quantization.json",
+          "phase4/p3/results/ood/p3_ood_results.json",
+          "phase5/results/ood_final_analysis.json"
+        ]
+      },
+      "scope": "兩個獨立实例（full 與 pruned static FX）：分類維持、OOD FAIL；表徵漂移證據（spearman ~0.77、score shift ~62）支持機制解釋",
+      "limitations": "機制解釋為 DERIVED；泛化到其他量化配置需更多实验"
+    },
+    {
+      "claim_id": "C7",
+      "research_claim": "Pruning 與 FP16 組合具有部署上的整體效益",
+      "verdict": "SUPPORTED",
+      "evidence": {
+        "checkpoint_bytes": 1258007,
+        "compression_ratio": 2.0748,
+        "cls_test_acc": 0.9929,
+        "ood": {
+          "auroc": 0.8874,
+          "tpr": 0.6097,
+          "verdict": "PASS"
+        },
+        "gpu_bs1_speedup": 0.9691,
+        "gpu_peak_alloc_mib": 39.7,
+        "sources": [
+          "phase5/results/final_model_selection.json (B/C VERIFIED)",
+          "phase4/p3/results/benchmark/p3_benchmark_results.json"
+        ]
+      },
+      "scope": "最小且全驗收通過的 checkpoint；GPU 原生可部署（fp16 cast）；latency/size/memory 分開報告",
+      "limitations": "部署效益以本環境 protocol 衡量；CPU 路徑未選為部署目標"
+    },
+    {
+      "claim_id": "C8",
+      "research_claim": "Pruning 與 Dynamic INT8 的組合在本次實驗中取得最高 OOD AUROC",
+      "verdict": "SUPPORTED",
+      "evidence": {
+        "auroc": 0.8891,
+        "tpr": 0.5983,
+        "matrix_max_verified": true,
+        "fold_stability_vs_fp32": {
+          "n_folds": 9,
+          "wins_a": 5,
+          "ties": 0,
+          "losses_a": 4,
+          "mean_diff": 0.0093,
+          "std_diff": 0.0325,
+          "min_diff": -0.029,
+          "max_diff": 0.0892
+        },
+        "sources": [
+          "phase4/p3/results/ood/p3_ood_results_pruned_combo.json",
+          "phase5/results/ood_final_analysis.json (fold_level_stability)"
+        ]
+      },
+      "scope": "陳述限於『本次實驗矩陣中的最高值』（MEASURED，9 變體 × 9 folds）",
+      "limitations": "平均最高 ≠ 全面改善：per-fold 5 勝 4 負（std 0.0325，範圍 [-0.029, +0.089]）；不得據此宣稱普遍或穩定優於其他變體；GPU INT8 不可部署限制其實用性"
+    }
+  ],
+  "summary": {
+    "SUPPORTED": 8,
+    "PARTIALLY SUPPORTED": 0,
+    "NOT SUPPORTED": 0,
+    "INSUFFICIENT EVIDENCE": 0
+  }
+}

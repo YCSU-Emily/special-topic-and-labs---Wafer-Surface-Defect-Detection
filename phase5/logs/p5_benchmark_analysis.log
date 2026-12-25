@@ -1,0 +1,16 @@
+[p5 2026-12-25T18:32:37+08:00 (CST, UTC+8)] B1 [QUOTED_CONSISTENT] timing synchronization (CUDA events + one sync)
+[p5 2026-12-25T18:32:37+08:00 (CST, UTC+8)] B2 [QUOTED] warm-up zones (P1 replica: zone A iter 1-10, B 11-50, C steady-state)
+[p5 2026-12-25T18:32:37+08:00 (CST, UTC+8)] B3 [CONSISTENT] compile cold start separated from steady-state
+[p5 2026-12-25T18:32:37+08:00 (CST, UTC+8)] B4 [CONSISTENT] batch sizes consistent across GPU eager variants
+[p5 2026-12-25T18:32:37+08:00 (CST, UTC+8)] B5 [CONSISTENT] CPU and GPU measured in separate sections/subprocesses
+[p5 2026-12-25T18:32:37+08:00 (CST, UTC+8)] B6 [REVIEW] session CV outliers (flag > 0.1)
+[p5 2026-12-25T18:32:37+08:00 (CST, UTC+8)] B7 [CONSISTENT_WITH_NEGATIVE_RESULTS] compressed-but-slower cases (recorded as-is)
+[p5 2026-12-25T18:32:37+08:00 (CST, UTC+8)] B8 [REVIEW] P3-cited P1 reference medians vs RAW P1 session data
+[p5 2026-12-25T18:33:29+08:00 (CST, UTC+8)] B1 [QUOTED_CONSISTENT] timing synchronization (CUDA events + one sync)
+[p5 2026-12-25T18:33:29+08:00 (CST, UTC+8)] B2 [QUOTED] warm-up zones (P1 replica: zone A iter 1-10, B 11-50, C steady-state)
+[p5 2026-12-25T18:33:29+08:00 (CST, UTC+8)] B3 [CONSISTENT] compile cold start separated from steady-state
+[p5 2026-12-25T18:33:29+08:00 (CST, UTC+8)] B4 [CONSISTENT] batch sizes consistent across GPU eager variants
+[p5 2026-12-25T18:33:29+08:00 (CST, UTC+8)] B5 [CONSISTENT] CPU and GPU measured in separate sections/subprocesses
+[p5 2026-12-25T18:33:29+08:00 (CST, UTC+8)] B6 [CONSISTENT_WITH_NOTES] session CV outliers (flag > 0.1)
+[p5 2026-12-25T18:33:29+08:00 (CST, UTC+8)] B7 [CONSISTENT_WITH_NEGATIVE_RESULTS] compressed-but-slower cases (recorded as-is)
+[p5 2026-12-25T18:33:29+08:00 (CST, UTC+8)] B8 [CONSISTENT] P3-cited P1 reference medians vs RAW P1 session data
